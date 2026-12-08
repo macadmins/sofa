@@ -4964,7 +4964,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "11c503fa76de",
@@ -24509,7 +24509,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "abbe0db390c9",
@@ -27373,7 +27373,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "f3962b7ceca6",
@@ -28197,7 +28197,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "7d79bdd93c8f",
@@ -30147,7 +30147,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "135055166797",
@@ -59299,7 +59299,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "bcaee0a8c3c6",
@@ -61461,7 +61461,7 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149043.json",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "95e6e6e5c917",
@@ -61492,7 +61492,7 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149229.json",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "0d33e8dcf108",
@@ -66283,7 +66283,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "f888a648c67d",
@@ -66468,7 +66468,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "71d6c5c6e673",
@@ -66900,7 +66900,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "c429af4b8828",
@@ -72732,6 +72732,12 @@
       "release_date": "2026-10-26",
       "has_cves": true,
       "cves": [
+        "CVE-2026-114025",
+        "CVE-2026-114023",
+        "CVE-2026-114022",
+        "CVE-2026-114021",
+        "CVE-2026-113987",
+        "CVE-2026-113953",
         "CVE-2026-113915",
         "CVE-2026-113913",
         "CVE-2026-113912",
@@ -73785,7 +73791,7 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149522.json",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "82a12cd67e5a",
@@ -93248,7 +93254,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "7d5dd8fb5518",
@@ -108371,7 +108377,7 @@
     }
   ],
   "metadata": {
-    "fetch_timestamp": "2026-12-08T19:10:31.086223217Z",
+    "fetch_timestamp": "2026-12-08T20:11:59.241351044Z",
     "total_releases": 756,
     "cached": 129,
     "fetched": 627,
@@ -108379,22 +108385,12 @@
       "iOS 27.2 and iPadOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-112487,CVE-2026-112662,CVE-2026-113953,CVE-2026-113954,CVE-2026-113987,CVE-2026-114024,CVE-2026-114025,CVE-2026-114026]); kept both",
       "iOS 26.7.2 and iPadOS 26.7.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112487,CVE-2026-113955,CVE-2026-113987,CVE-2026-114025]); kept both",
       "macOS Golden Gate 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-112538,CVE-2026-113953,CVE-2026-113987,CVE-2026-114021,CVE-2026-114023,CVE-2026-114024,CVE-2026-114025,CVE-2026-114026,CVE-2026-114028,CVE-2026-132475]); kept both",
-      "macOS Tahoe 26.7.2: detail page unavailable; 213 CVEs from Apple's CSAF JSON (JSON link from the previous run); notes from the previous run",
+      "macOS Tahoe 26.7.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-113953,CVE-2026-113987,CVE-2026-114021,CVE-2026-114022,CVE-2026-114023,CVE-2026-114025]); kept both",
       "macOS Sequoia 15.8.2: detail page unavailable; 197 CVEs from Apple's CSAF JSON (JSON link from the previous run); notes from the previous run",
       "tvOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-113953,CVE-2026-113987,CVE-2026-114025,CVE-2026-114026]); kept both",
       "watchOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-113987,CVE-2026-114024,CVE-2026-114026]); kept both",
       "visionOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-113953,CVE-2026-113987,CVE-2026-114024,CVE-2026-114026]); kept both",
-      "macOS Sequoia 15.8.1: detail page unavailable; 1 CVEs from Apple's CSAF JSON (JSON link from the previous run); notes from the previous run",
-      "macOS Sequoia 15.8: detail page unavailable; 180 CVEs from Apple's CSAF JSON (JSON link from the previous run); notes from the previous run",
-      "Safari 26.3: detail fetch failed, carried forward 8 CVEs",
-      "iOS 18.7.3 and iPadOS 18.7.3: detail fetch failed, carried forward 23 CVEs",
-      "macOS Sequoia 15.7.3: detail fetch failed, carried forward 26 CVEs",
-      "macOS Sonoma 14.8.3: detail fetch failed, carried forward 21 CVEs",
-      "macOS Sonoma 14.7.7: detail fetch failed, carried forward 52 CVEs",
-      "macOS Sonoma 14.7.6: detail fetch failed, carried forward 33 CVEs",
-      "iOS 18.4.1 and iPadOS 18.4.1: detail fetch failed, carried forward 2 CVEs",
-      "iOS 18.1.1 and iPadOS 18.1.1: detail fetch failed, carried forward 2 CVEs",
-      "iOS 16.7.8 and iPadOS 16.7.8: detail fetch failed, carried forward 24 CVEs"
+      "visionOS 26.3: detail fetch failed, carried forward 31 CVEs"
     ],
     "archive_fetched_at": "2026-12-06T12:35:37.195176513Z"
   }
