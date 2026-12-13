@@ -2,8 +2,8 @@
   "SchemaVersion": "2026.11.15.1",
   "OSName": "tvOS",
   "Version": "2.0",
-  "UpdateHash": "c8494da47fa47d68dc01e24bc291d7e6a9936f86d789dabf4e55fd1bb57812cb",
-  "LastCheck": "2026-12-13T12:42:07.374967844+00:00",
+  "UpdateHash": "a98819463764ce5c868bbdfb9c043f04f2ae6c621ec175e1517c528306696c68",
+  "LastCheck": "2026-12-13T18:39:57.305431489+00:00",
   "OSVersions": [
     {
       "OSVersion": "tvOS 27",
@@ -521,8 +521,6 @@
           "SecurityInfo": "https://support.apple.com/en-us/128069",
           "SecurityInfoContext": "tvOS 26.6 was released on July 27, 2026. This release addressed 106 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
-            "AppleTV11,1",
-            "AppleTV14,1",
             "AppleTV5,3",
             "AppleTV6,2"
           ],
@@ -637,6 +635,12 @@
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 106,
           "DaysSincePreviousRelease": 77,
+          "SupersededBy": {
+            "ProductVersion": "26.6.1",
+            "Build": "23L781",
+            "ReleaseDate": "2026-10-26T00:00:00Z",
+            "DaysLater": 91
+          },
           "UpdateSummary": {
             "Priority": "high",
             "Summary": "Addresses 106 security issues",
@@ -1135,7 +1139,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-13T12:42:06.742384067Z"
+      "Retrieved": "2026-12-13T18:39:56.694901306Z"
     },
     "KEV": {
       "Layer": 2,

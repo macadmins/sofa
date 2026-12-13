@@ -1,7 +1,7 @@
 {
   "SchemaVersion": "2026.11.15.1",
-  "ContentHash": "df7072da8ec5d4f60169d53a4c253fb854451795f03417800eb0cd14137c2cf0",
-  "GeneratedAt": "2026-12-13T12:42:07.558990948+00:00",
+  "ContentHash": "0e78abf3b654ea3e7e9132e22b81fa0b3341d438864d5b3fe0a83cdc52791db7",
+  "GeneratedAt": "2026-12-13T18:39:57.485921765+00:00",
   "Platforms": {
     "Safari": {
       "Majors": [
@@ -137,12 +137,20 @@
         {
           "Major": 18,
           "Latest": {
-            "Version": "18.7.9",
-            "ReleaseDate": "2026-05-11",
-            "CVEs": 49,
+            "Version": "18.7.12",
+            "ReleaseDate": "2026-11-09",
+            "Builds": [
+              {
+                "Build": "22H6390"
+              },
+              {
+                "Build": "22H390"
+              }
+            ],
+            "CVEs": 6,
             "ExploitedCVEs": [],
             "Priority": "security",
-            "SecurityInfoURL": "https://support.apple.com/en-us/127111"
+            "SecurityInfoURL": "https://support.apple.com/en-us/149717"
           },
           "Releases": [
             {
@@ -164,23 +172,6 @@
             {
               "Version": "18.7.8",
               "ReleaseDate": "2026-04-22"
-            }
-          ],
-          "DeviceSpecific": [
-            {
-              "Version": "18.7.12",
-              "Build": "22H6390",
-              "Boards": 6
-            },
-            {
-              "Version": "18.7.11",
-              "Build": "22H6384",
-              "Boards": 6
-            },
-            {
-              "Version": "18.7.10",
-              "Build": "22H6374",
-              "Boards": 6
             }
           ]
         }
@@ -314,9 +305,7 @@
               "MSU_UPDATE_25G241_patch_26.7.1_minor",
               "MSU_UPDATE_25G241_full_26.7.1_minor",
               "MSU_UPDATE_25G229_patch_26.7_minor",
-              "MSU_UPDATE_25G229_full_26.7_minor",
-              "MSU_UPDATE_25G83_patch_26.6.2_minor",
-              "MSU_UPDATE_25G83_full_26.6.2_minor"
+              "MSU_UPDATE_25G229_full_26.7_minor"
             ],
             "Upgrade": [
               "MSU_UPDATE_26B131_patch_27.2.1_major",
