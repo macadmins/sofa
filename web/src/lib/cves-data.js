@@ -1,21 +1,24 @@
 // Build-time CVE data for the search page.
-// Source: SOFA's data/resources/apple_cves_with_context.ndjson, read from a local
-// clone when SOFA_REPO is set, otherwise from the live site. Details we already have
-// from the platform feeds (component, impact, description, KEV dates) are merged in.
+// Source: SOFA's data/resources/apple_cves_with_context.ndjson, read from this repo
+// (the build runs in web/, so ../data/resources) or from SOFA_REPO when set; without a
+// local file, from the live site. Details we already have from the platform feeds
+// (component, impact, description, KEV dates) are merged in.
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadData } from './data.js';
 
 // Overridable for testing: CVE_URL (SOFA's file), CVE_FALLBACK_URL (our last published /cves.json).
 const URL = process.env.CVE_URL || 'https://sofa.macadmins.io/resources/apple_cves_with_context.ndjson';
-const FALLBACK = process.env.CVE_FALLBACK_URL ?? 'https://sofa-beta.macadmin.me/cves.json';
+const FALLBACK = process.env.CVE_FALLBACK_URL ?? 'https://sofa.macadmins.io/cves.json';
+const REPO = process.env.SOFA_REPO || path.resolve(process.cwd(), '..');
+const REPO_FILE = path.join(REPO, 'data/resources/apple_cves_with_context.ndjson');
 const PLATS = ['macOS', 'iOS', 'Safari', 'tvOS', 'watchOS', 'visionOS'];
 
 async function get(url, tries = 2) {
   let last;
   for (let i = 0; i < tries; i++) {
     try {
-      const r = await fetch(url, { headers: { 'User-Agent': 'sofa-preview-build' }, signal: AbortSignal.timeout(20000) });
+      const r = await fetch(url, { headers: { 'User-Agent': 'sofa-site-build' }, signal: AbortSignal.timeout(20000) });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return await r.text();
     } catch (e) { last = e; }
@@ -30,9 +33,9 @@ export async function loadCves() {
   if (cache) return cache;
   let text = null, source = URL;
   try {
-    if (process.env.SOFA_REPO) {
-      source = 'local SOFA clone';
-      text = fs.readFileSync(path.join(process.env.SOFA_REPO, 'data/resources/apple_cves_with_context.ndjson'), 'utf8');
+    if (fs.existsSync(REPO_FILE)) {
+      source = 'SOFA repo';
+      text = fs.readFileSync(REPO_FILE, 'utf8');
     } else {
       text = await get(URL);
     }

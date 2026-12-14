@@ -1,5 +1,5 @@
 /* SOFA redesign: shared render logic for build time (Astro) and the browser.
-   Moved from sofa-prototype/index.html; markup is unchanged. */
+   */
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* Feed-derived links: only https:// is allowed; anything else (javascript:, data:, …) falls back */
