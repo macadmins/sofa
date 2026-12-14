@@ -3,3 +3,5 @@ dist/
 .astro/
 # keep the site code even though the global git ignore excludes lib/
 !src/lib/
+# built from ../v2 and ../data/resources by `pnpm build` (scripts/build-data.mjs --repo ..)
+public/data.json

@@ -37,6 +37,30 @@ function legacyRedirects() {
   return out;
 }
 
+// Serve the repo's feeds from the site, as the VitePress build did: /v1/, /v2/ and
+// /resources/ get the top-level .json, .ndjson and .xml files of v1/, v2/ and data/resources/.
+function repoFeeds() {
+  const map = [['../v1/', 'v1/'], ['../v2/', 'v2/'], ['../data/resources/', 'resources/']];
+  return {
+    name: 'sofa-repo-feeds',
+    hooks: {
+      'astro:build:done': ({ dir, logger }) => {
+        let n = 0;
+        for (const [from, to] of map) {
+          const src = new URL(from, import.meta.url);
+          if (!fs.existsSync(src)) { logger.warn(`${from} not found; skipped`); continue; }
+          const dst = new URL(to, dir);
+          fs.mkdirSync(dst, { recursive: true });
+          for (const f of fs.readdirSync(src, { withFileTypes: true })) {
+            if (f.isFile() && /\.(json|ndjson|xml)$/.test(f.name)) { fs.copyFileSync(new URL(f.name, src), new URL(f.name, dst)); n++; }
+          }
+        }
+        logger.info(`copied ${n} feed and resource files`);
+      },
+    },
+  };
+}
+
 // Static site: every platform/version page is pre-rendered at build time.
 export default defineConfig({
   // absolute URLs in robots.txt, sitemap.xml and llms.txt; production sets SITE_URL=https://sofa.macadmins.io
@@ -45,6 +69,7 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   redirects: legacyRedirects(),
+  integrations: [repoFeeds()],
   // plain code blocks, styled by the site theme (follows Cobalt/Amethyst, light/dark)
   markdown: { syntaxHighlight: false },
 });
