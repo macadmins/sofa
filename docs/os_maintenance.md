@@ -13,8 +13,10 @@ when the pipeline publishes a version, the site has a page for it.
      feed's `OSVersion` ("Golden Gate 27");
    - its tab in the version bar and its row on the front page;
    - its entries in the device lookup, the update planner (macOS) and `sitemap.xml`.
-3. **What's new links:** add the major to `config/essential_links.toml`. The links show on
-   the version page once `data/resources/essential_links.json` is rebuilt.
+3. **What's new links:** add a `[<platform>.<major>]` table to `config/essential_links.toml`
+   (`enterprise`, `updates`, `compatibility`, `release_notes`, `security`, `about`; `_ipados`
+   for a separate iPadOS article). The pipeline's `transform_links` stage writes
+   `data/resources/version_links.json`, which the version page reads.
 4. **Check:** build locally (below) and open the new page, the front page and, for macOS,
    `/updates/`.
 
@@ -53,7 +55,7 @@ pnpm preview    # serves dist/ on http://localhost:4321
 | Symptom | Where to look |
 |---|---|
 | A version has no page | `OSVersions` in the platform's v2 feed |
-| No What's new links | `config/essential_links.toml`, then `data/resources/essential_links.json` |
+| No What's new links | `config/essential_links.toml`, then `data/resources/version_links.json` |
 | A device shows only its identifier | the feed's `Devices` map (marketing names) |
 | No "installable until" dates | `data/resources/gdmf_cached.json` |
 | The build stops at the data step | the message from `web/scripts/build-data.mjs`: it refuses to replace data with an older or much smaller feed (`--force` overrides) |
