@@ -40,7 +40,7 @@ const REPO_EXTRAS = {
   metrics: 'data/resources/metrics.json',
   notifications: 'data/resources/notifications.json',
   gdmf: 'data/resources/gdmf_cached.json',
-  links: 'data/resources/essential_links.json',
+  links: 'data/resources/version_links.json',
 };
 const PLATFORMS = [['macos', 'macOS'], ['ios', 'iOS & iPadOS'], ['safari', 'Safari'], ['tvos', 'tvOS'], ['watchos', 'watchOS'], ['visionos', 'visionOS']];
 // Apple's per-version "What's new" articles from SOFA's essential_links.json
@@ -184,6 +184,28 @@ function whatsNewLabel(title) {
 }
 
 // attach v.wn = [{t, u}] to versions that have Apple "What's new" articles
+// version_links.json (config/essential_links.toml): {platform: {major: {enterprise, updates, …}}}
+const WN_TYPES = [['enterprise', "What's new for enterprise"], ['enterprise_ipados', "What's new for enterprise (iPadOS)"], ['updates', "What's new in the updates"]];
+const isVersionLinks = feed => isObj(feed) && Object.keys(LINK_SECTION).some(k => k in feed);
+function whatsNewByVersion(feed, data) {
+  let n = 0;
+  for (const p of data.platforms) {
+    const rows = get(feed, p.key);
+    if (!isObj(rows)) continue;
+    for (const v of p.versions) {
+      const row = get(rows, String(get(v.latest, 'v') || '').split('.')[0]);
+      if (!isObj(row)) continue;
+      const split = typeof row.enterprise_ipados === 'string';
+      const wn = WN_TYPES
+        .filter(([k]) => typeof row[k] === 'string' && row[k].startsWith('https://support.apple.com/'))
+        .map(([k, t]) => ({ t: k === 'enterprise' && split ? `${t} (iOS)` : t, u: row[k] }));
+      if (wn.length) { v.wn = wn; n++; }
+    }
+  }
+  return n;
+}
+
+// essential_links.json, the older layout (titles as keys); still what the published file uses
 function whatsNew(feed, data) {
   let n = 0;
   for (const p of data.platforms) {
@@ -494,7 +516,7 @@ async function main() {
     const repo = await loadExtra('github');
     if (truthy(repo)) data.github = { stars: asInt(repo.stargazers_count), url: 'https://github.com/macadmins/sofa' };
     const links = await loadExtra('links');
-    if (links !== null) whatsNew(links, data);
+    if (links !== null) (isVersionLinks(links) ? whatsNewByVersion : whatsNew)(links, data);
     else if (old) { // keep last known links when the file is unavailable
       const prev = new Map();
       for (const p of old.platforms) for (const v of p.versions) if ('wn' in v) prev.set(`${p.key}\u0000${v.name}`, v.wn);
