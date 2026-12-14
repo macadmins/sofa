@@ -63,8 +63,8 @@ function repoFeeds() {
 
 // Static site: every platform/version page is pre-rendered at build time.
 export default defineConfig({
-  // absolute URLs in robots.txt, sitemap.xml and llms.txt; production sets SITE_URL=https://sofa.macadmins.io
-  site: process.env.SITE_URL || 'https://sofa-beta.macadmin.me',
+  // absolute URLs (canonical, link previews, robots.txt, sitemap.xml, llms.txt); SITE_URL overrides for a preview
+  site: process.env.SITE_URL || 'https://sofa.macadmins.io',
   output: 'static',
   trailingSlash: 'always',
   build: { format: 'directory' },

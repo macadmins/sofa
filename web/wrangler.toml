@@ -1,0 +1,13 @@
+# Cloudflare Worker serving the SOFA site (static assets only).
+# Workers Builds: root directory web, build command `pnpm build`, deploy command `npx wrangler deploy`.
+name = "sofa-20-web"
+compatibility_date = "2024-09-13"
+
+[assets]
+directory = "./dist"
+html_handling = "auto-trailing-slash" # /macos/27/ -> dist/macos/27/index.html
+not_found_handling = "404-page"       # unknown URLs get dist/404.html with a 404 status
+
+[[routes]]
+pattern = "sofa.macadmins.io"
+custom_domain = true

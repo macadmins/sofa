@@ -33,7 +33,6 @@ const ghUrl = (() => { try { const u = new URL(gh?.url ?? ''); return u.protocol
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" /><!-- preview: keep out of search results -->
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {page !== 'notfound' && <link rel="canonical" href={canonical} />}
