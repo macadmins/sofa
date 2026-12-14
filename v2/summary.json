@@ -1,7 +1,7 @@
 {
   "SchemaVersion": "2026.11.15.1",
-  "ContentHash": "0e78abf3b654ea3e7e9132e22b81fa0b3341d438864d5b3fe0a83cdc52791db7",
-  "GeneratedAt": "2026-12-14T17:12:32.983574037+00:00",
+  "ContentHash": "2f31e5e27e5978969cd8ed6acda25f2c81d1bdf0d6618dfc65678cc9cf1a72c7",
+  "GeneratedAt": "2026-12-14T18:53:03.436058943+00:00",
   "Platforms": {
     "Safari": {
       "Majors": [
@@ -33,36 +33,28 @@
         {
           "Major": 27,
           "Latest": {
-            "Version": "27.2.1",
-            "ReleaseDate": "2026-11-09",
+            "Version": "27.3",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "24B92034"
+                "Build": "24C69"
               },
               {
-                "Build": "24B9156"
-              },
-              {
-                "Build": "24B91034"
-              },
-              {
-                "Build": "24B8156"
-              },
-              {
-                "Build": "24B6156"
-              },
-              {
-                "Build": "24B156"
+                "Build": "24C6069"
               }
             ],
-            "CVEs": 9,
+            "CVEs": 137,
             "ExploitedCVEs": [
-              "CVE-2026-111497"
+              "CVE-2026-125350"
             ],
             "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149715"
+            "SecurityInfoURL": "https://support.apple.com/en-us/150141"
           },
           "Releases": [
+            {
+              "Version": "27.3",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "27.2.1",
               "ReleaseDate": "2026-11-09"
@@ -78,10 +70,6 @@
             {
               "Version": "27.0.1",
               "ReleaseDate": "2026-09-28"
-            },
-            {
-              "Version": "27.0",
-              "ReleaseDate": "2026-09-14"
             }
           ]
         },
@@ -107,6 +95,10 @@
           },
           "Releases": [
             {
+              "Version": "26.7.4",
+              "ReleaseDate": "2026-12-14"
+            },
+            {
               "Version": "26.7.3",
               "ReleaseDate": "2026-11-09"
             },
@@ -121,10 +113,13 @@
             {
               "Version": "26.7",
               "ReleaseDate": "2026-09-14"
-            },
+            }
+          ],
+          "DeviceSpecific": [
             {
-              "Version": "26.6.2",
-              "ReleaseDate": "2026-09-08"
+              "Version": "26.7.4",
+              "Build": "23H6226",
+              "Boards": 14
             }
           ],
           "BackgroundSecurityImprovement": {
@@ -183,30 +178,26 @@
           "Major": 27,
           "Name": "Golden Gate",
           "Latest": {
-            "Version": "27.2.1",
-            "ReleaseDate": "2026-11-09",
+            "Version": "27.3",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "26B131",
-                "Boards": 60
-              },
-              {
-                "Build": "26B7131",
-                "Boards": 2
-              },
-              {
-                "Build": "26B8132",
-                "Boards": 4
+                "Build": "26C62",
+                "Boards": 66
               }
             ],
-            "CVEs": 8,
+            "CVEs": 268,
             "ExploitedCVEs": [
-              "CVE-2026-111497"
+              "CVE-2026-125350"
             ],
             "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149718"
+            "SecurityInfoURL": "https://support.apple.com/en-us/150143"
           },
           "Releases": [
+            {
+              "Version": "27.3",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "27.2.1",
               "ReleaseDate": "2026-11-09"
@@ -226,6 +217,8 @@
           ],
           "ProductKeys": {
             "Update": [
+              "MSU_UPDATE_26C62_patch_27.3_minor",
+              "MSU_UPDATE_26C62_full_27.3_minor",
               "MSU_UPDATE_26B131_patch_27.2.1_minor",
               "MSU_UPDATE_26B131_full_27.2.1_minor",
               "MSU_UPDATE_26B7131_patch_27.2.1_minor",
@@ -253,22 +246,24 @@
           "Major": 26,
           "Name": "Tahoe",
           "Latest": {
-            "Version": "26.7.3",
-            "ReleaseDate": "2026-11-09",
+            "Version": "26.7.4",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "25G342",
+                "Build": "25G429",
                 "Boards": 63
               }
             ],
-            "CVEs": 8,
-            "ExploitedCVEs": [
-              "CVE-2026-111497"
-            ],
-            "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149719"
+            "CVEs": 205,
+            "ExploitedCVEs": [],
+            "Priority": "security",
+            "SecurityInfoURL": "https://support.apple.com/en-us/150144"
           },
           "Releases": [
+            {
+              "Version": "26.7.4",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "26.7.3",
               "ReleaseDate": "2026-11-09"
@@ -284,10 +279,6 @@
             {
               "Version": "26.7",
               "ReleaseDate": "2026-09-14"
-            },
-            {
-              "Version": "26.6.2",
-              "ReleaseDate": "2026-08-17"
             }
           ],
           "BackgroundSecurityImprovement": {
@@ -298,6 +289,8 @@
           },
           "ProductKeys": {
             "Update": [
+              "MSU_UPDATE_25G429_patch_26.7.4_minor",
+              "MSU_UPDATE_25G429_full_26.7.4_minor",
               "MSU_UPDATE_25G342_patch_26.7.3_minor",
               "MSU_UPDATE_25G342_full_26.7.3_minor",
               "MSU_UPDATE_25G332_patch_26.7.2_minor",
@@ -308,6 +301,8 @@
               "MSU_UPDATE_25G229_full_26.7_minor"
             ],
             "Upgrade": [
+              "MSU_UPDATE_26C62_patch_27.3_major",
+              "MSU_UPDATE_26C62_full_27.3_major",
               "MSU_UPDATE_26B131_patch_27.2.1_major",
               "MSU_UPDATE_26B131_full_27.2.1_major",
               "MSU_UPDATE_26B123_patch_27.2_major",
@@ -333,22 +328,24 @@
           "Major": 15,
           "Name": "Sequoia",
           "Latest": {
-            "Version": "15.8.3",
-            "ReleaseDate": "2026-11-09",
+            "Version": "15.8.4",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "24H241",
+                "Build": "24H326",
                 "Boards": 67
               }
             ],
-            "CVEs": 8,
-            "ExploitedCVEs": [
-              "CVE-2026-111497"
-            ],
-            "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149720"
+            "CVEs": 211,
+            "ExploitedCVEs": [],
+            "Priority": "security",
+            "SecurityInfoURL": "https://support.apple.com/en-us/150145"
           },
           "Releases": [
+            {
+              "Version": "15.8.4",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "15.8.3",
               "ReleaseDate": "2026-11-09"
@@ -364,10 +361,6 @@
             {
               "Version": "15.8",
               "ReleaseDate": "2026-09-14"
-            },
-            {
-              "Version": "15.7.9",
-              "ReleaseDate": "2026-08-06"
             }
           ]
         }
@@ -378,24 +371,26 @@
         {
           "Major": 27,
           "Latest": {
-            "Version": "27.2.1",
-            "ReleaseDate": "2026-11-13",
+            "Version": "27.3",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "24K6157"
+                "Build": "24K6312"
               },
               {
-                "Build": "24K157"
+                "Build": "24K312"
               }
             ],
-            "CVEs": 7,
-            "ExploitedCVEs": [
-              "CVE-2026-111497"
-            ],
-            "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149721"
+            "CVEs": 74,
+            "ExploitedCVEs": [],
+            "Priority": "security",
+            "SecurityInfoURL": "https://support.apple.com/en-us/150146"
           },
           "Releases": [
+            {
+              "Version": "27.3",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "27.2.1",
               "ReleaseDate": "2026-11-13"
@@ -409,47 +404,6 @@
               "ReleaseDate": "2026-09-14"
             }
           ]
-        },
-        {
-          "Major": 26,
-          "Latest": {
-            "Version": "26.6.1",
-            "ReleaseDate": "2026-10-26",
-            "Builds": [
-              {
-                "Build": "23L781"
-              },
-              {
-                "Build": "23L6781"
-              }
-            ],
-            "CVEs": 0,
-            "ExploitedCVEs": [],
-            "Priority": "none",
-            "SecurityInfoURL": "https://support.apple.com/en-us/100100"
-          },
-          "Releases": [
-            {
-              "Version": "26.6.1",
-              "ReleaseDate": "2026-10-26"
-            },
-            {
-              "Version": "26.6",
-              "ReleaseDate": "2026-07-27"
-            },
-            {
-              "Version": "26.5",
-              "ReleaseDate": "2026-05-11"
-            },
-            {
-              "Version": "26.4",
-              "ReleaseDate": "2026-03-24"
-            },
-            {
-              "Version": "26.3",
-              "ReleaseDate": "2026-02-11"
-            }
-          ]
         }
       ]
     },
@@ -458,24 +412,28 @@
         {
           "Major": 27,
           "Latest": {
-            "Version": "27.2.1",
-            "ReleaseDate": "2026-11-09",
+            "Version": "27.3",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "24N6124"
+                "Build": "24N6311"
               },
               {
-                "Build": "24N124"
+                "Build": "24N311"
               }
             ],
-            "CVEs": 9,
+            "CVEs": 117,
             "ExploitedCVEs": [
-              "CVE-2026-111497"
+              "CVE-2026-125350"
             ],
             "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149724"
+            "SecurityInfoURL": "https://support.apple.com/en-us/150148"
           },
           "Releases": [
+            {
+              "Version": "27.3",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "27.2.1",
               "ReleaseDate": "2026-11-09"
@@ -501,24 +459,26 @@
         {
           "Major": 27,
           "Latest": {
-            "Version": "27.2.1",
-            "ReleaseDate": "2026-11-09",
+            "Version": "27.3",
+            "ReleaseDate": "2026-12-14",
             "Builds": [
               {
-                "Build": "24S6132"
+                "Build": "24S6310"
               },
               {
-                "Build": "24S132"
+                "Build": "24S310"
               }
             ],
-            "CVEs": 9,
-            "ExploitedCVEs": [
-              "CVE-2026-111497"
-            ],
-            "Priority": "high",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149722"
+            "CVEs": 61,
+            "ExploitedCVEs": [],
+            "Priority": "security",
+            "SecurityInfoURL": "https://support.apple.com/en-us/150147"
           },
           "Releases": [
+            {
+              "Version": "27.3",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "27.2.1",
               "ReleaseDate": "2026-11-09"
@@ -534,10 +494,6 @@
             {
               "Version": "27.0.1",
               "ReleaseDate": "2026-09-23"
-            },
-            {
-              "Version": "27.0",
-              "ReleaseDate": "2026-09-14"
             }
           ]
         },
@@ -626,6 +582,27 @@
           "Version": "27.2.1"
         }
       ]
+    },
+    {
+      "CVE": "CVE-2026-125350",
+      "InKEV": true,
+      "Sources": [
+        "KEV"
+      ],
+      "FixedIn": [
+        {
+          "Platform": "macOS",
+          "Version": "27.3"
+        },
+        {
+          "Platform": "iOS",
+          "Version": "27.3"
+        },
+        {
+          "Platform": "visionOS",
+          "Version": "27.3"
+        }
+      ]
     }
   ],
   "Betas": {
@@ -657,11 +634,67 @@
   },
   "Recent": [
     {
+      "Date": "2026-12-14",
+      "Platform": "ios",
+      "Name": "iOS 26.7.4 and iPadOS 26.7.4",
+      "Version": "26.7.4",
+      "URL": "https://support.apple.com/en-us/150142"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "ios",
+      "Name": "iOS 27.3 and iPadOS 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150141"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "macos",
+      "Name": "macOS Golden Gate 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150143"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "macos",
+      "Name": "macOS Sequoia 15.8.4",
+      "Version": "15.8.4",
+      "URL": "https://support.apple.com/en-us/150145"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "macos",
+      "Name": "macOS Tahoe 26.7.4",
+      "Version": "26.7.4",
+      "URL": "https://support.apple.com/en-us/150144"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "tvos",
+      "Name": "tvOS 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150146"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "visionos",
+      "Name": "visionOS 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150148"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "watchos",
+      "Name": "watchOS 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150147"
+    },
+    {
       "Date": "2026-12-10",
       "Platform": "other",
       "Name": "HomeView Software Version 27.3",
       "Version": "27.3",
-      "URL": "https://support.apple.com/en-us/100100"
+      "URL": "https://support.apple.com/en-us/150186"
     },
     {
       "Date": "2026-12-02",
@@ -669,62 +702,6 @@
       "Name": "HomeView Software Version 27.2.2",
       "Version": "27.2.2",
       "URL": "https://support.apple.com/en-us/100100"
-    },
-    {
-      "Date": "2026-11-18",
-      "Platform": "other",
-      "Name": "HomeView Software Version 27.2.1",
-      "Version": "27.2.1",
-      "URL": "https://support.apple.com/en-us/100100"
-    },
-    {
-      "Date": "2026-11-13",
-      "Platform": "tvos",
-      "Name": "tvOS 27.2.1",
-      "Version": "27.2.1",
-      "URL": "https://support.apple.com/en-us/149721"
-    },
-    {
-      "Date": "2026-11-12",
-      "Platform": "other",
-      "Name": "HomeView Software Version 27.2",
-      "Version": "27.2",
-      "URL": "https://support.apple.com/en-us/149851"
-    },
-    {
-      "Date": "2026-11-09",
-      "Platform": "ios",
-      "Name": "iOS 18.7.12 and iPadOS 18.7.12",
-      "Version": "18.7.12",
-      "URL": "https://support.apple.com/en-us/149717"
-    },
-    {
-      "Date": "2026-11-09",
-      "Platform": "ios",
-      "Name": "iOS 26.7.3 and iPadOS 26.7.3",
-      "Version": "26.7.3",
-      "URL": "https://support.apple.com/en-us/149716"
-    },
-    {
-      "Date": "2026-11-09",
-      "Platform": "ios",
-      "Name": "iOS 27.2.1 and iPadOS 27.2.1",
-      "Version": "27.2.1",
-      "URL": "https://support.apple.com/en-us/149715"
-    },
-    {
-      "Date": "2026-11-09",
-      "Platform": "macos",
-      "Name": "macOS Golden Gate 27.2.1",
-      "Version": "27.2.1",
-      "URL": "https://support.apple.com/en-us/149718"
-    },
-    {
-      "Date": "2026-11-09",
-      "Platform": "macos",
-      "Name": "macOS Sequoia 15.8.3",
-      "Version": "15.8.3",
-      "URL": "https://support.apple.com/en-us/149720"
     }
   ]
 }

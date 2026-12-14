@@ -325,7 +325,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "29a0b84215e8",
@@ -651,14 +651,416 @@
     {
       "id": "532fe503628f",
       "name": "HomeView Software Version 27.3",
-      "url": null,
+      "url": "https://support.apple.com/en-us/150186",
       "os_type": "other",
       "version": "27.3",
       "release_date": "2026-12-10",
       "has_cves": true,
-      "cves": [],
+      "cves": [
+        "CVE-2026-145441",
+        "CVE-2026-145439",
+        "CVE-2026-145436",
+        "CVE-2026-145430",
+        "CVE-2026-145427",
+        "CVE-2026-145426",
+        "CVE-2026-145424",
+        "CVE-2026-145421",
+        "CVE-2026-145410",
+        "CVE-2026-145403",
+        "CVE-2026-145402",
+        "CVE-2026-145401",
+        "CVE-2026-145400",
+        "CVE-2026-145398",
+        "CVE-2026-145396",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132549",
+        "CVE-2026-132546",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132531",
+        "CVE-2026-132530",
+        "CVE-2026-132526",
+        "CVE-2026-132524",
+        "CVE-2026-132521",
+        "CVE-2026-132515",
+        "CVE-2026-132512",
+        "CVE-2026-132511",
+        "CVE-2026-132490",
+        "CVE-2026-132485",
+        "CVE-2026-132483",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132465",
+        "CVE-2026-132463",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132442",
+        "CVE-2026-132441",
+        "CVE-2026-132439",
+        "CVE-2026-132434",
+        "CVE-2026-132427",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132409",
+        "CVE-2026-132408",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132386",
+        "CVE-2026-132369",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132330",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-132305",
+        "CVE-2026-114001",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113973",
+        "CVE-2026-113931",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113920",
+        "CVE-2026-113882",
+        "CVE-2026-112411"
+      ],
+      "cve_context": {
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132305": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132409": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132463": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132483": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132512": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132515": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132521": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132524": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132530": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132549": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145398": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145403": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145430": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145441": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        }
+      },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "a8333db1378c",
@@ -35196,6 +35598,524 @@
       "parser_version": 2
     },
     {
+      "id": "1473c1455c25",
+      "name": "iOS 26.7.4 and iPadOS 26.7.4",
+      "url": "https://support.apple.com/en-us/150142",
+      "os_type": "ios",
+      "version": "26.7.4",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145426",
+        "CVE-2026-145424",
+        "CVE-2026-145421",
+        "CVE-2026-145419",
+        "CVE-2026-145410",
+        "CVE-2026-145409",
+        "CVE-2026-145407",
+        "CVE-2026-145406",
+        "CVE-2026-145404",
+        "CVE-2026-145402",
+        "CVE-2026-145400",
+        "CVE-2026-145396",
+        "CVE-2026-145394",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132551",
+        "CVE-2026-132546",
+        "CVE-2026-132541",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132531",
+        "CVE-2026-132526",
+        "CVE-2026-132519",
+        "CVE-2026-132511",
+        "CVE-2026-132508",
+        "CVE-2026-132490",
+        "CVE-2026-132489",
+        "CVE-2026-132485",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132466",
+        "CVE-2026-132460",
+        "CVE-2026-132459",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132442",
+        "CVE-2026-132439",
+        "CVE-2026-132438",
+        "CVE-2026-132437",
+        "CVE-2026-132436",
+        "CVE-2026-132434",
+        "CVE-2026-132430",
+        "CVE-2026-132427",
+        "CVE-2026-132426",
+        "CVE-2026-132424",
+        "CVE-2026-132423",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132413",
+        "CVE-2026-132408",
+        "CVE-2026-132405",
+        "CVE-2026-132404",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132387",
+        "CVE-2026-132386",
+        "CVE-2026-132382",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132330",
+        "CVE-2026-132323",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-114016",
+        "CVE-2026-114001",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113973",
+        "CVE-2026-113931",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113925",
+        "CVE-2026-113920",
+        "CVE-2026-113894",
+        "CVE-2026-113893",
+        "CVE-2026-113882",
+        "CVE-2026-112702",
+        "CVE-2026-112694",
+        "CVE-2026-112674",
+        "CVE-2026-112635",
+        "CVE-2026-112573",
+        "CVE-2026-112564",
+        "CVE-2026-112549",
+        "CVE-2026-112490",
+        "CVE-2026-112463",
+        "CVE-2026-112461",
+        "CVE-2026-112452",
+        "CVE-2026-112450",
+        "CVE-2026-112435",
+        "CVE-2026-112419",
+        "CVE-2026-86980",
+        "CVE-2026-86919",
+        "CVE-2026-86898",
+        "CVE-2026-65387"
+      ],
+      "cve_context": {
+        "CVE-2026-112419": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112435": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-112450": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112452": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112461": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112463": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-112674": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112702": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113893": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132323": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132404": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132405": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132424": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132426": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132436": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132438": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132459": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132460": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132466": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "out-of-bounds",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132519": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132551": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: remote attacker",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145404": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145407": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145409": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-86898": {
+          "severity": "medium",
+          "remote": true,
+          "matched_pattern": "severity: cross-site scripting; remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-86919": {
+          "severity": "high",
+          "matched_pattern": "severity: arbitrary code",
+          "tags": [
+            "arbitrary-code",
+            "bluetooth"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "d80b8ffe1288",
       "name": "iOS 27 and iPadOS 27",
       "url": "https://support.apple.com/en-us/149034",
@@ -37075,6 +37995,827 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149715.json",
+      "parser_version": 2
+    },
+    {
+      "id": "2ced99c01b88",
+      "name": "iOS 27.3 and iPadOS 27.3",
+      "url": "https://support.apple.com/en-us/150141",
+      "os_type": "ios",
+      "version": "27.3",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145441",
+        "CVE-2026-145439",
+        "CVE-2026-145436",
+        "CVE-2026-145430",
+        "CVE-2026-145427",
+        "CVE-2026-145426",
+        "CVE-2026-145424",
+        "CVE-2026-145423",
+        "CVE-2026-145421",
+        "CVE-2026-145419",
+        "CVE-2026-145416",
+        "CVE-2026-145410",
+        "CVE-2026-145409",
+        "CVE-2026-145407",
+        "CVE-2026-145406",
+        "CVE-2026-145405",
+        "CVE-2026-145404",
+        "CVE-2026-145403",
+        "CVE-2026-145402",
+        "CVE-2026-145401",
+        "CVE-2026-145400",
+        "CVE-2026-145399",
+        "CVE-2026-145398",
+        "CVE-2026-145397",
+        "CVE-2026-145396",
+        "CVE-2026-145387",
+        "CVE-2026-145386",
+        "CVE-2026-145377",
+        "CVE-2026-132557",
+        "CVE-2026-132555",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132551",
+        "CVE-2026-132549",
+        "CVE-2026-132548",
+        "CVE-2026-132547",
+        "CVE-2026-132546",
+        "CVE-2026-132541",
+        "CVE-2026-132539",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132531",
+        "CVE-2026-132530",
+        "CVE-2026-132528",
+        "CVE-2026-132526",
+        "CVE-2026-132525",
+        "CVE-2026-132524",
+        "CVE-2026-132523",
+        "CVE-2026-132522",
+        "CVE-2026-132521",
+        "CVE-2026-132520",
+        "CVE-2026-132519",
+        "CVE-2026-132518",
+        "CVE-2026-132517",
+        "CVE-2026-132515",
+        "CVE-2026-132514",
+        "CVE-2026-132513",
+        "CVE-2026-132512",
+        "CVE-2026-132511",
+        "CVE-2026-132510",
+        "CVE-2026-132509",
+        "CVE-2026-132508",
+        "CVE-2026-132490",
+        "CVE-2026-132489",
+        "CVE-2026-132485",
+        "CVE-2026-132483",
+        "CVE-2026-132471",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132466",
+        "CVE-2026-132465",
+        "CVE-2026-132463",
+        "CVE-2026-132460",
+        "CVE-2026-132459",
+        "CVE-2026-132452",
+        "CVE-2026-132450",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132443",
+        "CVE-2026-132442",
+        "CVE-2026-132441",
+        "CVE-2026-132439",
+        "CVE-2026-132438",
+        "CVE-2026-132437",
+        "CVE-2026-132436",
+        "CVE-2026-132434",
+        "CVE-2026-132430",
+        "CVE-2026-132427",
+        "CVE-2026-132426",
+        "CVE-2026-132424",
+        "CVE-2026-132423",
+        "CVE-2026-132418",
+        "CVE-2026-132417",
+        "CVE-2026-132416",
+        "CVE-2026-132415",
+        "CVE-2026-132413",
+        "CVE-2026-132411",
+        "CVE-2026-132409",
+        "CVE-2026-132408",
+        "CVE-2026-132406",
+        "CVE-2026-132404",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132386",
+        "CVE-2026-132385",
+        "CVE-2026-132382",
+        "CVE-2026-132377",
+        "CVE-2026-132369",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132330",
+        "CVE-2026-132323",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-132305",
+        "CVE-2026-125350",
+        "CVE-2026-114016",
+        "CVE-2026-114001",
+        "CVE-2026-113999",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113973",
+        "CVE-2026-113962",
+        "CVE-2026-113959",
+        "CVE-2026-113931",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113925",
+        "CVE-2026-113923",
+        "CVE-2026-113920",
+        "CVE-2026-113919",
+        "CVE-2026-113893",
+        "CVE-2026-113882",
+        "CVE-2026-112411"
+      ],
+      "cve_context": {
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113893": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113959": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113962": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-113999": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-125350": {
+          "exploited": true,
+          "kev": true,
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "CISA KEV catalog; severity: memory corruption; remote: maliciously crafted",
+          "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132305": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132323": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132385": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132404": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132406": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132409": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132411": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132415": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132424": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132426": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132436": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132438": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132452": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-132459": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132460": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132463": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132466": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "out-of-bounds",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132471": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132483": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132509": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132512": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132513": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-132514": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132515": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132517": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132518": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132519": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132520": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132521": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132522": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132524": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132525": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132528": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "race-condition",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132530": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132549": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132551": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: remote attacker",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132555": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145377": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145387": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145397": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145398": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145399": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: remote attacker",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145403": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145404": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145405": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145407": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145409": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145416": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "sandbox",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145430": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145441": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -50927,6 +52668,1322 @@
       "parser_version": 2
     },
     {
+      "id": "2d20249a9216",
+      "name": "macOS Golden Gate 27.3",
+      "url": "https://support.apple.com/en-us/150143",
+      "os_type": "macos",
+      "version": "27.3",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145442",
+        "CVE-2026-145441",
+        "CVE-2026-145439",
+        "CVE-2026-145436",
+        "CVE-2026-145430",
+        "CVE-2026-145427",
+        "CVE-2026-145426",
+        "CVE-2026-145424",
+        "CVE-2026-145421",
+        "CVE-2026-145420",
+        "CVE-2026-145417",
+        "CVE-2026-145416",
+        "CVE-2026-145415",
+        "CVE-2026-145412",
+        "CVE-2026-145411",
+        "CVE-2026-145410",
+        "CVE-2026-145409",
+        "CVE-2026-145407",
+        "CVE-2026-145406",
+        "CVE-2026-145405",
+        "CVE-2026-145404",
+        "CVE-2026-145403",
+        "CVE-2026-145402",
+        "CVE-2026-145401",
+        "CVE-2026-145400",
+        "CVE-2026-145398",
+        "CVE-2026-145397",
+        "CVE-2026-145396",
+        "CVE-2026-145393",
+        "CVE-2026-145392",
+        "CVE-2026-145391",
+        "CVE-2026-145390",
+        "CVE-2026-145389",
+        "CVE-2026-145387",
+        "CVE-2026-145386",
+        "CVE-2026-145385",
+        "CVE-2026-145383",
+        "CVE-2026-145381",
+        "CVE-2026-145380",
+        "CVE-2026-145379",
+        "CVE-2026-145378",
+        "CVE-2026-145377",
+        "CVE-2026-145376",
+        "CVE-2026-145375",
+        "CVE-2026-132557",
+        "CVE-2026-132556",
+        "CVE-2026-132555",
+        "CVE-2026-132554",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132551",
+        "CVE-2026-132549",
+        "CVE-2026-132546",
+        "CVE-2026-132544",
+        "CVE-2026-132543",
+        "CVE-2026-132542",
+        "CVE-2026-132539",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132533",
+        "CVE-2026-132531",
+        "CVE-2026-132530",
+        "CVE-2026-132528",
+        "CVE-2026-132527",
+        "CVE-2026-132526",
+        "CVE-2026-132525",
+        "CVE-2026-132524",
+        "CVE-2026-132522",
+        "CVE-2026-132521",
+        "CVE-2026-132520",
+        "CVE-2026-132519",
+        "CVE-2026-132518",
+        "CVE-2026-132517",
+        "CVE-2026-132515",
+        "CVE-2026-132514",
+        "CVE-2026-132513",
+        "CVE-2026-132512",
+        "CVE-2026-132511",
+        "CVE-2026-132510",
+        "CVE-2026-132509",
+        "CVE-2026-132508",
+        "CVE-2026-132491",
+        "CVE-2026-132490",
+        "CVE-2026-132488",
+        "CVE-2026-132487",
+        "CVE-2026-132486",
+        "CVE-2026-132485",
+        "CVE-2026-132484",
+        "CVE-2026-132483",
+        "CVE-2026-132480",
+        "CVE-2026-132477",
+        "CVE-2026-132474",
+        "CVE-2026-132473",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132466",
+        "CVE-2026-132465",
+        "CVE-2026-132464",
+        "CVE-2026-132463",
+        "CVE-2026-132460",
+        "CVE-2026-132459",
+        "CVE-2026-132458",
+        "CVE-2026-132457",
+        "CVE-2026-132456",
+        "CVE-2026-132454",
+        "CVE-2026-132453",
+        "CVE-2026-132452",
+        "CVE-2026-132450",
+        "CVE-2026-132448",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132444",
+        "CVE-2026-132443",
+        "CVE-2026-132442",
+        "CVE-2026-132441",
+        "CVE-2026-132439",
+        "CVE-2026-132438",
+        "CVE-2026-132437",
+        "CVE-2026-132436",
+        "CVE-2026-132434",
+        "CVE-2026-132430",
+        "CVE-2026-132429",
+        "CVE-2026-132427",
+        "CVE-2026-132426",
+        "CVE-2026-132424",
+        "CVE-2026-132421",
+        "CVE-2026-132420",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132415",
+        "CVE-2026-132414",
+        "CVE-2026-132411",
+        "CVE-2026-132410",
+        "CVE-2026-132409",
+        "CVE-2026-132408",
+        "CVE-2026-132407",
+        "CVE-2026-132406",
+        "CVE-2026-132404",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132399",
+        "CVE-2026-132386",
+        "CVE-2026-132382",
+        "CVE-2026-132375",
+        "CVE-2026-132374",
+        "CVE-2026-132370",
+        "CVE-2026-132369",
+        "CVE-2026-132368",
+        "CVE-2026-132367",
+        "CVE-2026-132366",
+        "CVE-2026-132365",
+        "CVE-2026-132364",
+        "CVE-2026-132362",
+        "CVE-2026-132361",
+        "CVE-2026-132360",
+        "CVE-2026-132358",
+        "CVE-2026-132357",
+        "CVE-2026-132356",
+        "CVE-2026-132355",
+        "CVE-2026-132354",
+        "CVE-2026-132353",
+        "CVE-2026-132352",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132348",
+        "CVE-2026-132346",
+        "CVE-2026-132344",
+        "CVE-2026-132343",
+        "CVE-2026-132342",
+        "CVE-2026-132339",
+        "CVE-2026-132338",
+        "CVE-2026-132337",
+        "CVE-2026-132336",
+        "CVE-2026-132335",
+        "CVE-2026-132334",
+        "CVE-2026-132333",
+        "CVE-2026-132332",
+        "CVE-2026-132331",
+        "CVE-2026-132330",
+        "CVE-2026-132327",
+        "CVE-2026-132325",
+        "CVE-2026-132324",
+        "CVE-2026-132323",
+        "CVE-2026-132322",
+        "CVE-2026-132320",
+        "CVE-2026-132318",
+        "CVE-2026-132317",
+        "CVE-2026-132316",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-132312",
+        "CVE-2026-132309",
+        "CVE-2026-132308",
+        "CVE-2026-132307",
+        "CVE-2026-132306",
+        "CVE-2026-132305",
+        "CVE-2026-132304",
+        "CVE-2026-132301",
+        "CVE-2026-132298",
+        "CVE-2026-132292",
+        "CVE-2026-132289",
+        "CVE-2026-132288",
+        "CVE-2026-125350",
+        "CVE-2026-114018",
+        "CVE-2026-114017",
+        "CVE-2026-114016",
+        "CVE-2026-114014",
+        "CVE-2026-114013",
+        "CVE-2026-114009",
+        "CVE-2026-114008",
+        "CVE-2026-114007",
+        "CVE-2026-114006",
+        "CVE-2026-114003",
+        "CVE-2026-114002",
+        "CVE-2026-114001",
+        "CVE-2026-113999",
+        "CVE-2026-113998",
+        "CVE-2026-113996",
+        "CVE-2026-113993",
+        "CVE-2026-113992",
+        "CVE-2026-113990",
+        "CVE-2026-113988",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113974",
+        "CVE-2026-113973",
+        "CVE-2026-113962",
+        "CVE-2026-113959",
+        "CVE-2026-113931",
+        "CVE-2026-113930",
+        "CVE-2026-113929",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113925",
+        "CVE-2026-113923",
+        "CVE-2026-113921",
+        "CVE-2026-113920",
+        "CVE-2026-113918",
+        "CVE-2026-113917",
+        "CVE-2026-113916",
+        "CVE-2026-113893",
+        "CVE-2026-113892",
+        "CVE-2026-113891",
+        "CVE-2026-113890",
+        "CVE-2026-113889",
+        "CVE-2026-113888",
+        "CVE-2026-113887",
+        "CVE-2026-113885",
+        "CVE-2026-113884",
+        "CVE-2026-113882",
+        "CVE-2026-112597",
+        "CVE-2026-112592",
+        "CVE-2026-112591",
+        "CVE-2026-112590",
+        "CVE-2026-112589",
+        "CVE-2026-112588",
+        "CVE-2026-112587",
+        "CVE-2026-112586",
+        "CVE-2026-112584",
+        "CVE-2026-112583",
+        "CVE-2026-112581",
+        "CVE-2026-112580",
+        "CVE-2026-112579",
+        "CVE-2026-112578",
+        "CVE-2026-112411"
+      ],
+      "cve_context": {
+        "CVE-2026-112578": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112579": {
+          "severity": "high",
+          "matched_pattern": "severity: arbitrary code execution",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-112580": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-112581": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-112589": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-112592": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113885": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113889": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113893": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113916": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113917": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113929": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113959": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113962": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113974": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-113988": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-113990": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-113992": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-113996": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113998": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113999": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-114006": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-114009": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114014": {
+          "severity": "high",
+          "matched_pattern": "severity: heap corruption",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114017": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-125350": {
+          "exploited": true,
+          "kev": true,
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "CISA KEV catalog; severity: memory corruption; remote: maliciously crafted",
+          "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132289": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "bypass"
+          ]
+        },
+        "CVE-2026-132292": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132304": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132305": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132318": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: remote attacker",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132323": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132324": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132327": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132331": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132332": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132335": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132354": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132356": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132357": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132360": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132365": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: remote attacker",
+          "tags": [
+            "buffer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-132367": {
+          "severity": "high",
+          "matched_pattern": "severity: memory corruption",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132399": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132404": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132406": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132409": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132410": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132411": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132415": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132424": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132426": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132429": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132436": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132438": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132452": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-132453": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132454": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132459": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132460": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132463": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132464": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132466": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "out-of-bounds",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132473": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: remote attacker",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-132483": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132486": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132491": {
+          "severity": "high",
+          "matched_pattern": "severity: memory corruption",
+          "tags": [
+            "kernel",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132509": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132512": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132513": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-132514": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132515": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132517": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132518": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132519": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132520": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132521": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132522": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132524": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132525": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132528": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "race-condition",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132530": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132543": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132544": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132549": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132551": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: remote attacker",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132555": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132556": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-145375": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-145377": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145378": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145381": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-145385": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: malicious app",
+          "tags": [
+            "buffer-overflow",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-145387": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145390": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145392": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145393": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: remote user",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145397": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145398": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145403": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145404": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145405": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145407": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145409": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145412": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145415": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145416": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "sandbox",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145430": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145441": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "e1bd69a8f6b1",
       "name": "macOS Monterey 12.0",
       "url": null,
@@ -62555,6 +65612,953 @@
       "parser_version": 2
     },
     {
+      "id": "8037fecea9e2",
+      "name": "macOS Sequoia 15.8.4",
+      "url": "https://support.apple.com/en-us/150145",
+      "os_type": "macos",
+      "version": "15.8.4",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145426",
+        "CVE-2026-145421",
+        "CVE-2026-145419",
+        "CVE-2026-145417",
+        "CVE-2026-145415",
+        "CVE-2026-145402",
+        "CVE-2026-145400",
+        "CVE-2026-145396",
+        "CVE-2026-145393",
+        "CVE-2026-145392",
+        "CVE-2026-145391",
+        "CVE-2026-145390",
+        "CVE-2026-145389",
+        "CVE-2026-145385",
+        "CVE-2026-145383",
+        "CVE-2026-145381",
+        "CVE-2026-145380",
+        "CVE-2026-145379",
+        "CVE-2026-145378",
+        "CVE-2026-145376",
+        "CVE-2026-145375",
+        "CVE-2026-132557",
+        "CVE-2026-132556",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132551",
+        "CVE-2026-132546",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132533",
+        "CVE-2026-132531",
+        "CVE-2026-132511",
+        "CVE-2026-132508",
+        "CVE-2026-132491",
+        "CVE-2026-132490",
+        "CVE-2026-132488",
+        "CVE-2026-132485",
+        "CVE-2026-132484",
+        "CVE-2026-132474",
+        "CVE-2026-132471",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132466",
+        "CVE-2026-132460",
+        "CVE-2026-132459",
+        "CVE-2026-132458",
+        "CVE-2026-132457",
+        "CVE-2026-132456",
+        "CVE-2026-132453",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132444",
+        "CVE-2026-132442",
+        "CVE-2026-132439",
+        "CVE-2026-132438",
+        "CVE-2026-132437",
+        "CVE-2026-132436",
+        "CVE-2026-132434",
+        "CVE-2026-132430",
+        "CVE-2026-132429",
+        "CVE-2026-132427",
+        "CVE-2026-132426",
+        "CVE-2026-132424",
+        "CVE-2026-132421",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132404",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132399",
+        "CVE-2026-132387",
+        "CVE-2026-132386",
+        "CVE-2026-132370",
+        "CVE-2026-132368",
+        "CVE-2026-132367",
+        "CVE-2026-132366",
+        "CVE-2026-132365",
+        "CVE-2026-132362",
+        "CVE-2026-132360",
+        "CVE-2026-132358",
+        "CVE-2026-132357",
+        "CVE-2026-132356",
+        "CVE-2026-132355",
+        "CVE-2026-132354",
+        "CVE-2026-132353",
+        "CVE-2026-132352",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132348",
+        "CVE-2026-132346",
+        "CVE-2026-132343",
+        "CVE-2026-132342",
+        "CVE-2026-132339",
+        "CVE-2026-132338",
+        "CVE-2026-132337",
+        "CVE-2026-132336",
+        "CVE-2026-132335",
+        "CVE-2026-132334",
+        "CVE-2026-132330",
+        "CVE-2026-132327",
+        "CVE-2026-132325",
+        "CVE-2026-132324",
+        "CVE-2026-132323",
+        "CVE-2026-132322",
+        "CVE-2026-132320",
+        "CVE-2026-132316",
+        "CVE-2026-132313",
+        "CVE-2026-132312",
+        "CVE-2026-132309",
+        "CVE-2026-132306",
+        "CVE-2026-132304",
+        "CVE-2026-132298",
+        "CVE-2026-132292",
+        "CVE-2026-132289",
+        "CVE-2026-132288",
+        "CVE-2026-114024",
+        "CVE-2026-114018",
+        "CVE-2026-114017",
+        "CVE-2026-114016",
+        "CVE-2026-114015",
+        "CVE-2026-114009",
+        "CVE-2026-114007",
+        "CVE-2026-114003",
+        "CVE-2026-114002",
+        "CVE-2026-114001",
+        "CVE-2026-113998",
+        "CVE-2026-113993",
+        "CVE-2026-113992",
+        "CVE-2026-113990",
+        "CVE-2026-113988",
+        "CVE-2026-113980",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113974",
+        "CVE-2026-113973",
+        "CVE-2026-113931",
+        "CVE-2026-113929",
+        "CVE-2026-113928",
+        "CVE-2026-113926",
+        "CVE-2026-113925",
+        "CVE-2026-113921",
+        "CVE-2026-113920",
+        "CVE-2026-113917",
+        "CVE-2026-113916",
+        "CVE-2026-113894",
+        "CVE-2026-113893",
+        "CVE-2026-113892",
+        "CVE-2026-113891",
+        "CVE-2026-113890",
+        "CVE-2026-113888",
+        "CVE-2026-113887",
+        "CVE-2026-113885",
+        "CVE-2026-113884",
+        "CVE-2026-113882",
+        "CVE-2026-112694",
+        "CVE-2026-112674",
+        "CVE-2026-112667",
+        "CVE-2026-112664",
+        "CVE-2026-112663",
+        "CVE-2026-112661",
+        "CVE-2026-112657",
+        "CVE-2026-112650",
+        "CVE-2026-112649",
+        "CVE-2026-112648",
+        "CVE-2026-112645",
+        "CVE-2026-112644",
+        "CVE-2026-112641",
+        "CVE-2026-112636",
+        "CVE-2026-112631",
+        "CVE-2026-112592",
+        "CVE-2026-112591",
+        "CVE-2026-112590",
+        "CVE-2026-112588",
+        "CVE-2026-112587",
+        "CVE-2026-112586",
+        "CVE-2026-112584",
+        "CVE-2026-112583",
+        "CVE-2026-112581",
+        "CVE-2026-112580",
+        "CVE-2026-112579",
+        "CVE-2026-112578",
+        "CVE-2026-112574",
+        "CVE-2026-112573",
+        "CVE-2026-112549",
+        "CVE-2026-112528",
+        "CVE-2026-112527",
+        "CVE-2026-112509",
+        "CVE-2026-112490",
+        "CVE-2026-112489",
+        "CVE-2026-112463",
+        "CVE-2026-112461",
+        "CVE-2026-112460",
+        "CVE-2026-112458",
+        "CVE-2026-112452",
+        "CVE-2026-112450",
+        "CVE-2026-112445",
+        "CVE-2026-112439",
+        "CVE-2026-112436",
+        "CVE-2026-112435",
+        "CVE-2026-112431",
+        "CVE-2026-112422",
+        "CVE-2026-112420",
+        "CVE-2026-112412",
+        "CVE-2026-86869",
+        "CVE-2026-84608",
+        "CVE-2026-84557",
+        "CVE-2026-65387",
+        "CVE-2026-65386",
+        "CVE-2026-43761"
+      ],
+      "cve_context": {
+        "CVE-2026-112431": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112435": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-112439": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112445": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112450": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112452": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112458": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-112461": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112463": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-112489": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-112509": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-112574": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-112578": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112579": {
+          "severity": "high",
+          "matched_pattern": "severity: arbitrary code execution",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-112580": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-112581": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-112592": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-112631": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112636": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112641": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112644": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112645": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112648": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-112649": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112650": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112661": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112664": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112667": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-112674": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113885": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113893": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113916": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113917": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113929": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113974": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-113988": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-113990": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-113992": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-113998": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-114009": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114015": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114017": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132289": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "bypass"
+          ]
+        },
+        "CVE-2026-132292": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132304": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132323": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132324": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132327": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132335": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132354": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132356": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132357": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132360": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132365": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: remote attacker",
+          "tags": [
+            "buffer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-132367": {
+          "severity": "high",
+          "matched_pattern": "severity: memory corruption",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132399": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132404": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132424": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132426": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132429": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132436": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132438": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132453": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132459": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132460": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132466": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "out-of-bounds",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132471": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132491": {
+          "severity": "high",
+          "matched_pattern": "severity: memory corruption",
+          "tags": [
+            "kernel",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132551": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: remote attacker",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132556": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-145375": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-145378": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145381": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-145385": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: malicious app",
+          "tags": [
+            "buffer-overflow",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-145390": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145392": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145393": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: remote user",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145415": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-84557": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use after free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-84608": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-86869": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "b952d70b7c8f",
       "name": "macOS Server 5.11",
       "url": "https://support.apple.com/kb/HT211932",
@@ -73860,6 +77864,904 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149719.json",
+      "parser_version": 2
+    },
+    {
+      "id": "9066a26e609a",
+      "name": "macOS Tahoe 26.7.4",
+      "url": "https://support.apple.com/en-us/150144",
+      "os_type": "macos",
+      "version": "26.7.4",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145426",
+        "CVE-2026-145421",
+        "CVE-2026-145419",
+        "CVE-2026-145417",
+        "CVE-2026-145415",
+        "CVE-2026-145412",
+        "CVE-2026-145402",
+        "CVE-2026-145400",
+        "CVE-2026-145396",
+        "CVE-2026-145393",
+        "CVE-2026-145392",
+        "CVE-2026-145391",
+        "CVE-2026-145390",
+        "CVE-2026-145389",
+        "CVE-2026-145385",
+        "CVE-2026-145383",
+        "CVE-2026-145381",
+        "CVE-2026-145380",
+        "CVE-2026-145379",
+        "CVE-2026-145378",
+        "CVE-2026-145376",
+        "CVE-2026-145375",
+        "CVE-2026-132557",
+        "CVE-2026-132556",
+        "CVE-2026-132554",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132551",
+        "CVE-2026-132546",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132533",
+        "CVE-2026-132531",
+        "CVE-2026-132511",
+        "CVE-2026-132508",
+        "CVE-2026-132491",
+        "CVE-2026-132490",
+        "CVE-2026-132488",
+        "CVE-2026-132485",
+        "CVE-2026-132484",
+        "CVE-2026-132474",
+        "CVE-2026-132471",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132466",
+        "CVE-2026-132464",
+        "CVE-2026-132460",
+        "CVE-2026-132459",
+        "CVE-2026-132458",
+        "CVE-2026-132457",
+        "CVE-2026-132456",
+        "CVE-2026-132453",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132444",
+        "CVE-2026-132442",
+        "CVE-2026-132439",
+        "CVE-2026-132438",
+        "CVE-2026-132437",
+        "CVE-2026-132436",
+        "CVE-2026-132434",
+        "CVE-2026-132430",
+        "CVE-2026-132429",
+        "CVE-2026-132427",
+        "CVE-2026-132426",
+        "CVE-2026-132424",
+        "CVE-2026-132421",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132414",
+        "CVE-2026-132405",
+        "CVE-2026-132404",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132399",
+        "CVE-2026-132387",
+        "CVE-2026-132386",
+        "CVE-2026-132370",
+        "CVE-2026-132368",
+        "CVE-2026-132367",
+        "CVE-2026-132366",
+        "CVE-2026-132365",
+        "CVE-2026-132362",
+        "CVE-2026-132360",
+        "CVE-2026-132358",
+        "CVE-2026-132357",
+        "CVE-2026-132356",
+        "CVE-2026-132355",
+        "CVE-2026-132354",
+        "CVE-2026-132353",
+        "CVE-2026-132352",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132348",
+        "CVE-2026-132346",
+        "CVE-2026-132344",
+        "CVE-2026-132343",
+        "CVE-2026-132342",
+        "CVE-2026-132339",
+        "CVE-2026-132338",
+        "CVE-2026-132337",
+        "CVE-2026-132336",
+        "CVE-2026-132335",
+        "CVE-2026-132334",
+        "CVE-2026-132331",
+        "CVE-2026-132330",
+        "CVE-2026-132327",
+        "CVE-2026-132325",
+        "CVE-2026-132324",
+        "CVE-2026-132323",
+        "CVE-2026-132322",
+        "CVE-2026-132320",
+        "CVE-2026-132317",
+        "CVE-2026-132316",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-132312",
+        "CVE-2026-132309",
+        "CVE-2026-132306",
+        "CVE-2026-132304",
+        "CVE-2026-132298",
+        "CVE-2026-132292",
+        "CVE-2026-132289",
+        "CVE-2026-132288",
+        "CVE-2026-114024",
+        "CVE-2026-114018",
+        "CVE-2026-114017",
+        "CVE-2026-114016",
+        "CVE-2026-114009",
+        "CVE-2026-114007",
+        "CVE-2026-114003",
+        "CVE-2026-114002",
+        "CVE-2026-114001",
+        "CVE-2026-113998",
+        "CVE-2026-113993",
+        "CVE-2026-113992",
+        "CVE-2026-113990",
+        "CVE-2026-113988",
+        "CVE-2026-113980",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113974",
+        "CVE-2026-113973",
+        "CVE-2026-113931",
+        "CVE-2026-113929",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113925",
+        "CVE-2026-113921",
+        "CVE-2026-113917",
+        "CVE-2026-113916",
+        "CVE-2026-113894",
+        "CVE-2026-113893",
+        "CVE-2026-113892",
+        "CVE-2026-113891",
+        "CVE-2026-113890",
+        "CVE-2026-113888",
+        "CVE-2026-113887",
+        "CVE-2026-113885",
+        "CVE-2026-113884",
+        "CVE-2026-113882",
+        "CVE-2026-112694",
+        "CVE-2026-112674",
+        "CVE-2026-112597",
+        "CVE-2026-112592",
+        "CVE-2026-112591",
+        "CVE-2026-112590",
+        "CVE-2026-112588",
+        "CVE-2026-112587",
+        "CVE-2026-112586",
+        "CVE-2026-112584",
+        "CVE-2026-112583",
+        "CVE-2026-112581",
+        "CVE-2026-112580",
+        "CVE-2026-112579",
+        "CVE-2026-112578",
+        "CVE-2026-112574",
+        "CVE-2026-112573",
+        "CVE-2026-112549",
+        "CVE-2026-112490",
+        "CVE-2026-112489",
+        "CVE-2026-112463",
+        "CVE-2026-112461",
+        "CVE-2026-112460",
+        "CVE-2026-112458",
+        "CVE-2026-112452",
+        "CVE-2026-112450",
+        "CVE-2026-112445",
+        "CVE-2026-112439",
+        "CVE-2026-112436",
+        "CVE-2026-112435",
+        "CVE-2026-112431",
+        "CVE-2026-112420",
+        "CVE-2026-112419",
+        "CVE-2026-86982",
+        "CVE-2026-86869",
+        "CVE-2026-84608",
+        "CVE-2026-84557",
+        "CVE-2026-65394",
+        "CVE-2026-65387",
+        "CVE-2026-64706",
+        "CVE-2026-43761"
+      ],
+      "cve_context": {
+        "CVE-2026-112419": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112431": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112435": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-112439": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112445": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112450": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112452": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112458": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-112461": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-112463": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-112489": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-112574": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-112578": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-112579": {
+          "severity": "high",
+          "matched_pattern": "severity: arbitrary code execution",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-112580": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-112581": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-112592": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-112674": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113885": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113893": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113916": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113917": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113929": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113974": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-113988": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-113990": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-113992": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-113998": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-114009": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114017": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132289": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "bypass"
+          ]
+        },
+        "CVE-2026-132292": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132304": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132323": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132324": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132327": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132331": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132335": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132354": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132356": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132357": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132360": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132365": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: remote attacker",
+          "tags": [
+            "buffer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-132367": {
+          "severity": "high",
+          "matched_pattern": "severity: memory corruption",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132399": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132404": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132405": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132424": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132426": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132429": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132436": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132438": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132453": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132459": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132460": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132464": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-132466": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "out-of-bounds",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132471": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132491": {
+          "severity": "high",
+          "matched_pattern": "severity: memory corruption",
+          "tags": [
+            "kernel",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132551": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: remote attacker",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132556": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-145375": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-145378": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145381": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges"
+        },
+        "CVE-2026-145385": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: malicious app",
+          "tags": [
+            "buffer-overflow",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-145390": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145392": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "kernel",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145393": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: remote user",
+          "tags": [
+            "arbitrary-code"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145412": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145415": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: heap corruption; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-64706": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-65394": {
+          "severity": "low",
+          "matched_pattern": "severity: denial of service",
+          "tags": [
+            "dos",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-84557": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use after free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-84608": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-86869": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-86982": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -88726,7 +93628,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "ccd1d2dcc152",
@@ -90498,6 +95400,441 @@
       "parser_version": 2
     },
     {
+      "id": "d1c5f3b727ee",
+      "name": "tvOS 27.3",
+      "url": "https://support.apple.com/en-us/150146",
+      "os_type": "tvos",
+      "version": "27.3",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145441",
+        "CVE-2026-145439",
+        "CVE-2026-145436",
+        "CVE-2026-145430",
+        "CVE-2026-145427",
+        "CVE-2026-145426",
+        "CVE-2026-145424",
+        "CVE-2026-145421",
+        "CVE-2026-145410",
+        "CVE-2026-145403",
+        "CVE-2026-145402",
+        "CVE-2026-145401",
+        "CVE-2026-145400",
+        "CVE-2026-145398",
+        "CVE-2026-145396",
+        "CVE-2026-145386",
+        "CVE-2026-132557",
+        "CVE-2026-132555",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132549",
+        "CVE-2026-132546",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132531",
+        "CVE-2026-132530",
+        "CVE-2026-132526",
+        "CVE-2026-132524",
+        "CVE-2026-132521",
+        "CVE-2026-132515",
+        "CVE-2026-132512",
+        "CVE-2026-132511",
+        "CVE-2026-132509",
+        "CVE-2026-132490",
+        "CVE-2026-132485",
+        "CVE-2026-132483",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132465",
+        "CVE-2026-132463",
+        "CVE-2026-132447",
+        "CVE-2026-132445",
+        "CVE-2026-132442",
+        "CVE-2026-132441",
+        "CVE-2026-132439",
+        "CVE-2026-132434",
+        "CVE-2026-132427",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132409",
+        "CVE-2026-132408",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132386",
+        "CVE-2026-132369",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132330",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-132305",
+        "CVE-2026-114001",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113973",
+        "CVE-2026-113931",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113920",
+        "CVE-2026-113882",
+        "CVE-2026-112411"
+      ],
+      "cve_context": {
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132305": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132409": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132463": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132483": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132509": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132512": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132515": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132521": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132524": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132530": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132549": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132555": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145398": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145403": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145430": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145441": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "85bdd5eaf21a",
       "name": "visionOS 1.0.2",
       "url": "https://support.apple.com/en-us/118479",
@@ -92000,7 +97337,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "803103ec1cb7",
@@ -92583,7 +97920,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "88384e68dcdf",
@@ -96275,6 +101612,746 @@
       "parser_version": 2
     },
     {
+      "id": "3df3953e7d3a",
+      "name": "visionOS 27.3",
+      "url": "https://support.apple.com/en-us/150148",
+      "os_type": "visionos",
+      "version": "27.3",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145441",
+        "CVE-2026-145439",
+        "CVE-2026-145436",
+        "CVE-2026-145430",
+        "CVE-2026-145427",
+        "CVE-2026-145426",
+        "CVE-2026-145424",
+        "CVE-2026-145421",
+        "CVE-2026-145419",
+        "CVE-2026-145416",
+        "CVE-2026-145410",
+        "CVE-2026-145409",
+        "CVE-2026-145407",
+        "CVE-2026-145406",
+        "CVE-2026-145405",
+        "CVE-2026-145404",
+        "CVE-2026-145403",
+        "CVE-2026-145402",
+        "CVE-2026-145401",
+        "CVE-2026-145400",
+        "CVE-2026-145398",
+        "CVE-2026-145397",
+        "CVE-2026-145396",
+        "CVE-2026-145386",
+        "CVE-2026-145377",
+        "CVE-2026-132557",
+        "CVE-2026-132555",
+        "CVE-2026-132553",
+        "CVE-2026-132552",
+        "CVE-2026-132551",
+        "CVE-2026-132549",
+        "CVE-2026-132546",
+        "CVE-2026-132541",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132531",
+        "CVE-2026-132530",
+        "CVE-2026-132528",
+        "CVE-2026-132527",
+        "CVE-2026-132526",
+        "CVE-2026-132525",
+        "CVE-2026-132524",
+        "CVE-2026-132523",
+        "CVE-2026-132522",
+        "CVE-2026-132521",
+        "CVE-2026-132520",
+        "CVE-2026-132519",
+        "CVE-2026-132518",
+        "CVE-2026-132517",
+        "CVE-2026-132515",
+        "CVE-2026-132514",
+        "CVE-2026-132513",
+        "CVE-2026-132512",
+        "CVE-2026-132511",
+        "CVE-2026-132510",
+        "CVE-2026-132509",
+        "CVE-2026-132508",
+        "CVE-2026-132490",
+        "CVE-2026-132485",
+        "CVE-2026-132483",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132466",
+        "CVE-2026-132465",
+        "CVE-2026-132463",
+        "CVE-2026-132452",
+        "CVE-2026-132450",
+        "CVE-2026-132445",
+        "CVE-2026-132443",
+        "CVE-2026-132442",
+        "CVE-2026-132441",
+        "CVE-2026-132439",
+        "CVE-2026-132438",
+        "CVE-2026-132437",
+        "CVE-2026-132436",
+        "CVE-2026-132434",
+        "CVE-2026-132427",
+        "CVE-2026-132423",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132415",
+        "CVE-2026-132413",
+        "CVE-2026-132411",
+        "CVE-2026-132409",
+        "CVE-2026-132408",
+        "CVE-2026-132406",
+        "CVE-2026-132404",
+        "CVE-2026-132403",
+        "CVE-2026-132402",
+        "CVE-2026-132401",
+        "CVE-2026-132400",
+        "CVE-2026-132386",
+        "CVE-2026-132382",
+        "CVE-2026-132369",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132330",
+        "CVE-2026-132323",
+        "CVE-2026-132314",
+        "CVE-2026-132313",
+        "CVE-2026-132305",
+        "CVE-2026-125350",
+        "CVE-2026-114001",
+        "CVE-2026-113999",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113973",
+        "CVE-2026-113962",
+        "CVE-2026-113958",
+        "CVE-2026-113931",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113920",
+        "CVE-2026-113893",
+        "CVE-2026-113882",
+        "CVE-2026-112411"
+      ],
+      "cve_context": {
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113893": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113962": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-113999": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-125350": {
+          "exploited": true,
+          "kev": true,
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "CISA KEV catalog; severity: memory corruption; remote: maliciously crafted",
+          "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132305": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132314": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132323": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132401": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132403": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132404": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132406": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132409": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132411": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132415": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132436": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "arbitrary-code",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132438": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132452": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-132463": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132466": {
+          "remote": true,
+          "matched_pattern": "remote: malicious app",
+          "tags": [
+            "out-of-bounds",
+            "sandbox"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132483": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132509": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132511": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132512": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132513": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "webkit"
+          ]
+        },
+        "CVE-2026-132514": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132515": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132517": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132518": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132519": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132520": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132521": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132522": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132524": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132525": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132528": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "race-condition",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132530": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132546": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker"
+        },
+        "CVE-2026-132549": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132551": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: remote attacker",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132555": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145377": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145397": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145398": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145403": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145404": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145405": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145407": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145409": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145416": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "sandbox",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145430": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145441": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "c4152cbcafb1",
       "name": "watchOS 10",
       "url": "https://support.apple.com/kb/HT213937",
@@ -98824,7 +104901,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "ddf82d25a3d1",
@@ -101540,6 +107617,376 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149722.json",
+      "parser_version": 2
+    },
+    {
+      "id": "6a6f949c72e3",
+      "name": "watchOS 27.3",
+      "url": "https://support.apple.com/en-us/150147",
+      "os_type": "watchos",
+      "version": "27.3",
+      "release_date": "2026-12-14",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145441",
+        "CVE-2026-145439",
+        "CVE-2026-145436",
+        "CVE-2026-145427",
+        "CVE-2026-145424",
+        "CVE-2026-145421",
+        "CVE-2026-145410",
+        "CVE-2026-145403",
+        "CVE-2026-145402",
+        "CVE-2026-145401",
+        "CVE-2026-145400",
+        "CVE-2026-145398",
+        "CVE-2026-145396",
+        "CVE-2026-145386",
+        "CVE-2026-132557",
+        "CVE-2026-132555",
+        "CVE-2026-132552",
+        "CVE-2026-132549",
+        "CVE-2026-132537",
+        "CVE-2026-132534",
+        "CVE-2026-132531",
+        "CVE-2026-132530",
+        "CVE-2026-132526",
+        "CVE-2026-132524",
+        "CVE-2026-132521",
+        "CVE-2026-132515",
+        "CVE-2026-132514",
+        "CVE-2026-132512",
+        "CVE-2026-132509",
+        "CVE-2026-132490",
+        "CVE-2026-132470",
+        "CVE-2026-132467",
+        "CVE-2026-132465",
+        "CVE-2026-132463",
+        "CVE-2026-132445",
+        "CVE-2026-132442",
+        "CVE-2026-132441",
+        "CVE-2026-132439",
+        "CVE-2026-132427",
+        "CVE-2026-132418",
+        "CVE-2026-132416",
+        "CVE-2026-132409",
+        "CVE-2026-132408",
+        "CVE-2026-132402",
+        "CVE-2026-132386",
+        "CVE-2026-132369",
+        "CVE-2026-132350",
+        "CVE-2026-132349",
+        "CVE-2026-132330",
+        "CVE-2026-132313",
+        "CVE-2026-114001",
+        "CVE-2026-113977",
+        "CVE-2026-113975",
+        "CVE-2026-113973",
+        "CVE-2026-113931",
+        "CVE-2026-113928",
+        "CVE-2026-113927",
+        "CVE-2026-113926",
+        "CVE-2026-113920",
+        "CVE-2026-113882",
+        "CVE-2026-112411"
+      ],
+      "cve_context": {
+        "CVE-2026-113882": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113931": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113973": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113975": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-113977": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "integer-overflow",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-114001": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132313": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "integer-overflow"
+          ]
+        },
+        "CVE-2026-132330": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132349": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132386": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132408": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: use-after-free; remote: maliciously crafted",
+          "tags": [
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132409": {
+          "severity": "critical",
+          "matched_pattern": "severity: gain root privileges",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: buffer overflow; remote: maliciously crafted",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132442": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132463": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "kernel"
+          ]
+        },
+        "CVE-2026-132467": {
+          "severity": "high",
+          "matched_pattern": "severity: buffer overflow",
+          "tags": [
+            "buffer-overflow"
+          ]
+        },
+        "CVE-2026-132509": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132512": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132514": {
+          "severity": "low",
+          "remote": true,
+          "matched_pattern": "severity: crash; remote: maliciously crafted",
+          "tags": [
+            "type-confusion",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132515": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132521": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-132524": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-132530": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132531": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132534": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "race-condition"
+          ]
+        },
+        "CVE-2026-132537": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-132549": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted"
+        },
+        "CVE-2026-132552": {
+          "remote": true,
+          "matched_pattern": "remote: remote attacker",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-132555": {
+          "severity": "high",
+          "matched_pattern": "severity: use after free",
+          "tags": [
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145396": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "integer-overflow",
+            "kernel"
+          ]
+        },
+        "CVE-2026-145398": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145400": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145402": {
+          "severity": "critical",
+          "matched_pattern": "severity: kernel code execution",
+          "tags": [
+            "bypass",
+            "kernel",
+            "memory-corruption"
+          ]
+        },
+        "CVE-2026-145403": {
+          "severity": "high",
+          "matched_pattern": "severity: use-after-free",
+          "tags": [
+            "kernel",
+            "use-after-free"
+          ]
+        },
+        "CVE-2026-145410": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "use-after-free",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145424": {
+          "remote": true,
+          "matched_pattern": "remote: malicious web",
+          "tags": [
+            "security",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145427": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "audio",
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        },
+        "CVE-2026-145441": {
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "severity: memory corruption; remote: maliciously crafted",
+          "tags": [
+            "memory-corruption",
+            "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -108395,10 +114842,10 @@
     }
   ],
   "metadata": {
-    "fetch_timestamp": "2026-12-14T17:12:31.956447198Z",
-    "total_releases": 757,
-    "cached": 130,
-    "fetched": 627,
+    "fetch_timestamp": "2026-12-14T18:53:02.623706380Z",
+    "total_releases": 765,
+    "cached": 129,
+    "fetched": 636,
     "errors": [
       "iOS 27.2 and iPadOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-112487,CVE-2026-112662,CVE-2026-113953,CVE-2026-113954,CVE-2026-113987,CVE-2026-114024,CVE-2026-114025,CVE-2026-114026]); kept both",
       "iOS 26.7.2 and iPadOS 26.7.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112487,CVE-2026-113955,CVE-2026-113987,CVE-2026-114025]); kept both",
@@ -108407,12 +114854,7 @@
       "macOS Sequoia 15.8.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-113953,CVE-2026-113987,CVE-2026-114021,CVE-2026-114022,CVE-2026-114023,CVE-2026-114025]); kept both",
       "tvOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-113953,CVE-2026-113987,CVE-2026-114025,CVE-2026-114026]); kept both",
       "watchOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-113987,CVE-2026-114024,CVE-2026-114026]); kept both",
-      "visionOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-113953,CVE-2026-113987,CVE-2026-114024,CVE-2026-114026]); kept both",
-      "Beats Firmware Update 1B211: detail fetch failed, carried forward 1 CVEs",
-      "tvOS 26.5: detail fetch failed, carried forward 48 CVEs",
-      "watchOS 26: detail fetch failed, carried forward 24 CVEs",
-      "visionOS 26: detail fetch failed, carried forward 23 CVEs",
-      "visionOS 2.4: detail fetch failed, carried forward 52 CVEs"
+      "visionOS 27.2: CVE lists differ (only in CSAF: [], only in HTML: [CVE-2026-112465,CVE-2026-113953,CVE-2026-113987,CVE-2026-114024,CVE-2026-114026]); kept both"
     ],
     "archive_fetched_at": "2026-12-13T12:41:06.670393548Z"
   }
