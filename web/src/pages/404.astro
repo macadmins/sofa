@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadData } from '../lib/data.js';
+import { navFor } from '../lib/sofa.js';
+import { pageHTML } from '../lib/notfound.js';
+
+const data = loadData();
+const nav = navFor(data, null);
+const main = pageHTML(data);
+---
+<Base title="Page not found" page="notfound" main={main} nav={nav} />

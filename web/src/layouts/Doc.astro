@@ -1,0 +1,37 @@
+---
+// Layout for Markdown pages (src/pages/*.md): the site shell around prose.
+import Base from './Base.astro';
+import { loadData } from '../lib/data.js';
+import { navFor } from '../lib/sofa.js';
+
+const { frontmatter } = Astro.props;
+const nav = navFor(loadData(), frontmatter.page ?? null);
+---
+<Base title={frontmatter.title} page={frontmatter.page ?? 'doc'} nav={nav} description={frontmatter.description}>
+  <section><div class="wrap doc"><slot /></div></section>
+  <script is:inline>
+    // A Copy button on every code block; copies the block's text as shown.
+    (function () {
+      document.querySelectorAll('.doc pre').forEach(function (pre) {
+        var wrap = document.createElement('div');
+        wrap.className = 'doc-code';
+        pre.parentNode.insertBefore(wrap, pre);
+        wrap.appendChild(pre);
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'btn-quiet doc-copy';
+        b.textContent = 'Copy';
+        b.setAttribute('aria-label', 'Copy code');
+        b.addEventListener('click', function () {
+          var text = pre.innerText.replace(/\n$/, '');
+          navigator.clipboard.writeText(text).then(
+            function () { b.textContent = 'Copied'; },
+            function () { b.textContent = 'Copy blocked'; }
+          );
+          setTimeout(function () { b.textContent = 'Copy'; }, 1600);
+        });
+        wrap.appendChild(b);
+      });
+    })();
+  </script>
+</Base>

@@ -1,0 +1,14 @@
+---
+// /macos/ and friends: send to the latest version of that platform.
+import { loadData } from '../../lib/data.js';
+import { pagePaths } from '../../lib/sofa.js';
+
+export function getStaticPaths() {
+  const seen = new Set();
+  return pagePaths(loadData())
+    .filter((p) => !seen.has(p.platform) && seen.add(p.platform))
+    .map((p) => ({ params: { platform: p.platform }, props: { to: `/${p.platform}/${p.version}/` } }));
+}
+const { to } = Astro.props;
+return Astro.redirect(to);
+---

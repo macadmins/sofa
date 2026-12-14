@@ -1,0 +1,97 @@
+---
+// Getting started: seven short "how to" sections. Each can show an optional video clip:
+// drop public/videos/<id>.mp4 (and optionally <id>.jpg as poster) and rebuild.
+// No file, no video. Shot list: docs/video-shot-list.md.
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../layouts/Base.astro';
+import { loadData } from '../lib/data.js';
+import { navFor, pagePaths } from '../lib/sofa.js';
+
+const data = loadData();
+const nav = navFor(data, 'start');
+const mac = `/macos/${pagePaths(data).find((p) => p.platform === 'macos').version}/`;
+const clip = (id) => {
+  const dir = path.join(process.cwd(), 'public', 'videos');
+  if (!fs.existsSync(path.join(dir, `${id}.mp4`))) return null;
+  return { src: `/videos/${id}.mp4`, poster: fs.existsSync(path.join(dir, `${id}.jpg`)) ? `/videos/${id}.jpg` : undefined };
+};
+
+const steps = [
+  { id: 'overview', title: 'See what needs updating', href: '/', cta: 'Open the overview',
+    text: 'The front page lists every platform whose latest release fixes an actively exploited vulnerability. Update those first. Below it: the latest version of each platform and the current releases.' },
+  { id: 'details', title: "Read a release's security history", href: `${mac}#history`, cta: 'Open the macOS history',
+    text: "Each platform page starts with the latest release at a glance, then its full security history. Open any release for Apple's notes, the advisory, builds and CVEs. Click a CVE for its details." },
+  { id: 'deferral', title: 'Plan a deferral', href: `${mac}#defer`, cta: 'Set your deferral', more: { href: '/updates/', label: 'Plan deferrals and deadlines' },
+    text: 'On any platform page, set Your deferral to match your DDM settings. The timeline shows when deferred devices get each release, and how long a deferral can hold it.' },
+  { id: 'devices', title: 'Check what a device can run', href: '/devices/', cta: 'Look up a device',
+    text: 'Enter a model identifier, name or board ID to see the newest OS a Mac, iPhone, iPad, Apple TV, Apple Watch or Vision Pro runs.' },
+  { id: 'product-keys', title: 'Get MDM product keys', href: `${mac}#pk`, cta: 'Open macOS keys', more: { href: '/updates/', label: 'Plan an update with these keys' },
+    text: 'On a macOS page, pick a release and build to copy the keys for the ScheduleOSUpdate command. The card says which Macs each build is for and how long it stays installable.' },
+  { id: 'cve-search', title: 'Look up a CVE', href: '/cves/', cta: 'Search CVEs',
+    text: 'Search by CVE, OS version or component. The panel shows which releases fixed it, CISA KEV dates, and links to NVD and Cloudflare Radar for CVSS and EPSS.' },
+  { id: 'feed', title: 'Use the feed in your tools', href: '/feed/', cta: 'Feed URLs and examples',
+    text: 'Every page is built from the SOFA JSON feeds. Point your scripts, Nudge or osquery at them, or subscribe to the RSS feed.' },
+].map((s) => ({ ...s, video: clip(s.id) }));
+---
+<Base description="Seven things you can do with SOFA: see what needs updating, read security histories, plan deferrals, look up CVEs and devices, get MDM product keys and use the feed." title="Getting started" page="start" nav={nav}>
+  <section><div class="wrap doc start">
+    <h1>Getting started</h1>
+    <p class="start-lede">SOFA tracks every Apple software update: versions, builds, CVEs and actively exploited vulnerabilities, for macOS, iOS and iPadOS, Safari, tvOS, watchOS and visionOS. Seven things you can do here:</p>
+    <ol class="start-steps">
+      {steps.map((s) => (
+        <li id={s.id}>
+          <h2>{s.title}</h2>
+          <p>{s.text}</p>
+          {s.video && (
+            <div class="start-clipwrap">
+              <video class="start-clip" src={s.video.src} poster={s.video.poster} muted loop playsinline preload="none" aria-label={`${s.title}: short screen recording`}></video>
+              <button class="clip-toggle" type="button" aria-label="Pause clip" hidden>❚❚</button>
+            </div>
+          )}
+          <a class="start-cta" href={s.href}>{s.cta} →</a>
+          {s.more && <a class="start-cta start-more" href={s.more.href}>{s.more.label} →</a>}
+        </li>
+      ))}
+    </ol>
+    <p class="fb-note">Questions or ideas? Open an issue on <a href="https://github.com/macadmins/sofa/issues">GitHub</a> or ask in #macadmins-opensource on the MacAdmins Slack.</p>
+  </div></section>
+  <script is:inline>
+    // Clips load and play only while on screen; reduced motion and data saver get controls, no autoplay.
+    (function () {
+      var clips = document.querySelectorAll('.start-clip');
+      var saveData = navigator.connection && navigator.connection.saveData;
+      if (saveData || matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+        // Data saver: nothing downloads until play is pressed. Reduced motion: controls, no autoplay.
+        clips.forEach(function (v) { v.controls = true; v.preload = saveData ? 'none' : 'metadata'; });
+        return;
+      }
+      // Click the clip or its button to pause; a paused clip stays paused when scrolled back to.
+      function sync(v) {
+        var b = v.parentNode.querySelector('.clip-toggle');
+        var stopped = v.dataset.held === '1';
+        b.textContent = stopped ? '▶' : '❚❚';
+        b.setAttribute('aria-label', stopped ? 'Play clip' : 'Pause clip');
+      }
+      function toggle(v) {
+        if (v.dataset.held === '1') { delete v.dataset.held; v.play().catch(function () {}); }
+        else { v.dataset.held = '1'; v.pause(); }
+        sync(v);
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && v.dataset.held !== '1') { v.play().catch(function () { v.controls = true; }); }
+          else { v.pause(); }
+        });
+      }, { threshold: 0.4 });
+      clips.forEach(function (v) {
+        var b = v.parentNode.querySelector('.clip-toggle');
+        b.hidden = false;
+        b.addEventListener('click', function () { toggle(v); });
+        v.addEventListener('click', function () { toggle(v); });
+        io.observe(v);
+      });
+    })();
+  </script>
+</Base>

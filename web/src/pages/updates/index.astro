@@ -1,0 +1,63 @@
+---
+// /updates/: how macOS updates move (ramp, DDM deferrals and enforcement, install tonight),
+// with a planner that turns the feed data into declarations and commands.
+import Base from '../../layouts/Base.astro';
+import { loadData } from '../../lib/data.js';
+import { navFor } from '../../lib/sofa.js';
+import { planIndex, plannerHTML } from '../../lib/updates.js';
+
+const data = loadData();
+const nav = navFor(data, 'updates');
+const ix = planIndex(data);
+const ixJson = JSON.stringify(ix).replace(/</g, '\\u003c');
+const first = plannerHTML(ix, { rel: ix.releases[0]?.v, build: null, path: 'minor', defer: null, due: '' });
+const AFP1 = 'https://www.afp548.com/2026/11/09/bypass-the-ramp-update-tonight-faster-macos-updates-with-autoinstallproductkeys/';
+const AFP2 = 'https://www.afp548.com/2026/11/13/the-morning-after-autoinstallproductkeys-waking-up-to-the-same-macos-a-field-guide/';
+const APPLE = 'https://support.apple.com/guide/deployment/install-and-enforce-software-updates-depd30715cbb/web';
+---
+<Base description="Plan macOS updates: DDM deadlines and deferrals, and AutoInstallProductKeys to install tonight, with the commands for the current releases." title="macOS update planner" page="updates" nav={nav}>
+  <section><div class="wrap doc updates">
+    <h1>Get macOS updates installed</h1>
+    <p class="start-lede">Apple holds new releases back from automatic updates for a while. DDM gets an update downloaded within minutes and enforces a deadline. A root-written preference, <span class="mono">AutoInstallProductKeys</span>, gets it installed overnight. Here's how the pieces fit, and what to send your Macs for the current releases.</p>
+    <video class="up-video" src="/videos/bypass-the-ramp.mp4" poster="/videos/bypass-the-ramp.jpg" controls preload="metadata" playsinline aria-label="Explainer: bypass the ramp, 109 seconds, no sound"></video>
+    <p class="fb-note">1:49 explainer, no sound. Based on Samuel Keeley's article and Apple's deployment guide (sources below).</p>
+
+    <h2 id="planner-h">Plan an update</h2>
+    <div id="planner" class="up-planner" set:html={first}></div>
+    <script type="application/json" id="updata" set:html={ixJson}></script>
+
+    <h2>How it works</h2>
+    <h3>The ramp</h3>
+    <p>When Apple ships a macOS update, Macs on automatic updates don't get it right away. Apple holds it back and opens it gradually, typically over one to several weeks. A new release starts its own wait, so back-to-back releases can keep automatic updates waiting for a month or more: in the author's tests, Macs relying on automatic updates never got macOS 27.2 before 27.2.1 replaced it.</p>
+    <h3>Deferrals (DDM settings)</h3>
+    <p>A deferral hides a release from users and automatic updates for 1 to 90 days after Apple publishes it. On macOS you set minor updates, major upgrades and non-OS updates (Safari, XProtect, Command Line Tools) separately. SOFA's deferral timeline on each platform page shows the date each deferral reaches. Apple keeps a release installable long enough for the longest deferral: for the newest release SOFA shows "90+ days", because Apple moves that date forward daily until the next release ships.</p>
+    <h3>Enforcement (DDM declaration)</h3>
+    <p>An enforcement declaration names a version and a local date and time. The Mac downloads and prepares the update within minutes, past the ramp, and notifies the user, more often as the deadline nears. It doesn't install by itself before the deadline: the user clicks, or at the deadline macOS force quits apps and restarts. On Apple silicon it uses the bootstrap token, or asks for the password. A deadline overrides deferrals.</p>
+    <h3>Install tonight (AutoInstallProductKeys)</h3>
+    <p>"Update Tonight" in System Settings writes the update's product key to <span class="mono">AutoInstallProductKeys</span> in <span class="mono">/Library/Preferences/com.apple.SoftwareUpdate.plist</span>. Root can write the same list. The Mac then downloads the update past the ramp, arms at the next password unlock (Touch ID doesn't count), and installs overnight while locked, restoring apps. It needs "Download new updates" on. Because a key names one release, something has to rewrite it when Apple ships the next: Samuel Keeley's script, autoupdatehelper and Fleet's script all read what the Mac is offered and keep the list current. It works with or without DDM, and from macOS 26 also for major upgrades. On macOS 15 a major only downloads, and on 12 to 14 the key doesn't exist.</p>
+    <h3>Things that go wrong</h3>
+    <ul class="up-gotchas">
+      <li><b>A replaced release never arms.</b> Keys name one release. When Apple ships the next one, keys for the old one do nothing, so write the new keys as soon as it posts. The planner warns when you pick a replaced release.</li>
+      <li><b>The pin.</b> Removing a DDM declaration before a Mac installs its target leaves <span class="mono">ManagedProductMarketingVersion</span> behind, and the Mac keeps asking Apple for that old version for about three months. Retarget declarations in place, and delete the pin as root on Macs with no active declaration.</li>
+      <li><b>The wrong build.</b> Some releases have hardware-specific builds. Most Macs need the universal build's keys; SOFA lists which Macs each build is for.</li>
+      <li><b>Things that cancel the night.</b> <span class="mono">softwareupdate -l</span> run as root, a plain Apple menu restart, or an app that won't quit (busy terminals, IDEs, unsaved documents).</li>
+      <li><b>You're the ramp now.</b> Skipping Apple's ramp means testing first and rolling out in waves. The preference is undocumented, so check it on every new macOS.</li>
+    </ul>
+
+    <h2>Sources and tools</h2>
+    <ul class="up-sources">
+      <li><a href={APPLE}>Install and enforce software updates for Apple devices</a>, Apple Platform Deployment: deferrals, automatic updates, enforcement.</li>
+      <li><a href="https://developer.apple.com/documentation/devicemanagement/softwareupdatesettings">SoftwareUpdateSettings</a> and <a href="https://developer.apple.com/documentation/devicemanagement/softwareupdateenforcementspecific">SoftwareUpdateEnforcementSpecific</a>, Apple Developer: the declaration keys.</li>
+      <li><a href={AFP1}>Bypass the Ramp, Update Tonight</a>, Samuel Keeley, AFP548 (9 Nov 2026): the ramp, <span class="mono">AutoInstallProductKeys</span>, and a script that keeps the keys current.</li>
+      <li><a href={AFP2}>The Morning After AutoInstallProductKeys</a>, Samuel Keeley, AFP548 (13 Nov 2026): the pin, priorities, and why a replaced release never arms.</li>
+      <li><a href="https://github.com/gregneagle/autoupdatehelper">autoupdatehelper</a>, Greg Neagle: a Swift tool that writes the keys, with a delay setting (your own ramp), Safari and Command Line Tools updates, and pin cleanup.</li>
+      <li><a href="https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/scripts/queue-macos-minor-update.sh">queue-macos-minor-update.sh</a>, Fleet: a bash script that queues the offered minor update (patch and full key) from <span class="mono">RecommendedUpdates</span>, never queues a major but keeps one the user scheduled, replaces the list and triggers a check. macOS 15+.</li>
+      <li><a href="https://github.com/macadmins/nudge">Nudge</a>, Mac Admins Open Source: reminders and deadlines; pairs well with install tonight.</li>
+      <li>SOFA feed: <span class="mono">ProductKeys</span>, per-build <span class="mono">SupportedDevices</span> and <span class="mono">InstallationApps</span>, plus Apple's GDMF data for "installable until". See <a href="/feed/">Using the feed</a>.</li>
+    </ul>
+  </div></section>
+  <script>
+    import { bootUpdates } from '../../lib/updates.js';
+    bootUpdates();
+  </script>
+</Base>

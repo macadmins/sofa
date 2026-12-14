@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadData } from '../../lib/data.js';
+import { navFor } from '../../lib/sofa.js';
+import { deviceIndex, pageHTML } from '../../lib/devices.js';
+
+const data = loadData();
+const nav = navFor(data, 'devices');
+const main = pageHTML(deviceIndex(data));
+---
+<Base description="Find a Mac, iPhone, iPad, Apple TV, Apple Watch or Vision Pro and see the newest OS it runs." title="Device lookup" page="devices" main={main} nav={nav} />

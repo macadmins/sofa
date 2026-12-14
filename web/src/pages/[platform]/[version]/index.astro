@@ -1,0 +1,27 @@
+---
+// One pre-rendered page per platform version, e.g. /macos/27/
+import Base from '../../../layouts/Base.astro';
+import { loadData } from '../../../lib/data.js';
+import { ssr, pagePaths } from '../../../lib/sofa.js';
+
+export function getStaticPaths() {
+  return pagePaths(loadData()).map((params) => ({ params }));
+}
+
+const { platform, version } = Astro.params;
+const page = `${platform}/${version}`;
+const data = loadData();
+const r = ssr(data, page);
+// link-preview text for this release, e.g. "macOS 27.2.1, released Nov 9, 2026: fixes 8 CVEs, 1 actively exploited."
+const i = pagePaths(data).findIndex(x => x.platform === platform && x.version === version);
+const pl = data.platforms.find(x => x.key === platform);
+const v = pl.versions[i - pagePaths(data).findIndex(x => x.platform === platform)];
+const l = v.latest;
+const when = l.d ? new Date(`${l.d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : '';
+const kev = (l.x || []).length;
+// only what the page shows: Safari has no deferral or device list, watchOS no deferral
+const has = ['builds', !['safari', 'watchos'].includes(platform) && 'deferral dates', platform !== 'safari' && 'supported devices', 'security history'].filter(Boolean) as string[];
+const shows = has.length > 1 ? `${has.slice(0, -1).join(', ')} and ${has[has.length - 1]}` : has[0];
+const description = `${pl.label} ${l.v}${when ? `, released ${when}` : ''}: fixes ${l.k ?? 0} CVE${l.k === 1 ? '' : 's'}${kev ? `, ${kev} actively exploited` : ''}. ${shows[0].toUpperCase()}${shows.slice(1)}.`;
+---
+<Base title={r.title} page={page} main={r.main} nav={r.nav} description={description} />
