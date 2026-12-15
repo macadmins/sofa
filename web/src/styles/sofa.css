@@ -76,6 +76,8 @@ body[data-dir=b] .board .ver{font:500 clamp(24px,2.6vw,34px)/1 var(--mono);lette
 .board .row:not(.first) .ver{color:var(--mute)}
 body[data-dir=b] .board .row:not(.first) .ver{color:var(--ink)}
 .board .end{justify-self:end}
+.board .verc{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-width:0}
+.board .ver-newer{flex:none;display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;font:600 11.5px/1.4 var(--body);letter-spacing:0;white-space:nowrap;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bg))}
 .plat b{display:block;font-weight:600}
 .plat small{font-size:14px;color:var(--mute)}
 @media(max-width:820px){.board .row{grid-template-columns:16px minmax(0,1fr) auto;row-gap:4px}.board .row>.c-b,.board .row>.c-d,.board .row>.c-n{grid-column:2/4;font-size:13px}.board .lbl{display:none}.board .end{grid-column:3;grid-row:1}}
