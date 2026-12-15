@@ -130,6 +130,14 @@ body[data-dir=b] .stops b{font:500 17px var(--mono)}
 .hist details[open] summary::after{content:"−"}
 .hist .v{font:800 26px/1 var(--disp);letter-spacing:-.02em}
 .hist .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px}
+/* badges keep their size (the global min-width:0 would let flex squeeze them) */
+.kev,.tl{flex:none}
+/* a narrow history column (two-column page at ~800-1100px): KEV and the gap move under the version */
+.hist{container-type:inline-size}
+@media(min-width:701px){@container (max-width:640px){
+  .hist summary{grid-template-columns:minmax(0,1fr) 118px 92px 24px;row-gap:6px}
+  .hist summary>.meta{grid-column:1/4;grid-row:2}
+}}
 body[data-dir=b] .hist .v{font:500 22px var(--mono)}
 .hist details:first-of-type .v{color:var(--num)}
 @media(max-width:700px){.hist summary{grid-template-columns:minmax(0,1fr) auto 24px}.hist summary>.c-n,.hist summary>.c-d{display:none}}
