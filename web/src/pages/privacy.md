@@ -8,7 +8,9 @@ description: "SOFA sets no cookies and tracks nothing. Your theme and deferral s
 # Privacy
 
 **Nothing is tracked.** This site sets no cookies and has no analytics, ads, or
-third-party scripts or fonts. Every file it loads comes from this site.
+third-party scripts or fonts. Every file it loads comes from this site, except the
+tour and explainer videos, which come from `sofa-media.macadmins.io`: SOFA's own
+media storage, also on Cloudflare, with no cookies or tracking either.
 
 ## Your settings stay in your browser
 

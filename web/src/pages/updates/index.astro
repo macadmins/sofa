@@ -5,6 +5,9 @@ import Base from '../../layouts/Base.astro';
 import { loadData } from '../../lib/data.js';
 import { navFor } from '../../lib/sofa.js';
 import { planIndex, plannerHTML } from '../../lib/updates.js';
+import { video } from '../../lib/media.js';
+
+const explainer = video('bypass-the-ramp');
 
 const data = loadData();
 const nav = navFor(data, 'updates');
@@ -19,7 +22,7 @@ const APPLE = 'https://support.apple.com/guide/deployment/install-and-enforce-so
   <section><div class="wrap doc updates">
     <h1>Get macOS updates installed</h1>
     <p class="start-lede">Apple holds new releases back from automatic updates for a while. DDM gets an update downloaded within minutes and enforces a deadline. A root-written preference, <span class="mono">AutoInstallProductKeys</span>, gets it installed overnight. Here's how the pieces fit, and what to send your Macs for the current releases.</p>
-    <video class="up-video" src="/videos/bypass-the-ramp.mp4" poster="/videos/bypass-the-ramp.jpg" controls preload="metadata" playsinline aria-label="Explainer: bypass the ramp, 109 seconds, no sound"></video>
+    <video class="up-video" src={explainer.src} poster={explainer.poster} controls preload="metadata" playsinline aria-label="Explainer: bypass the ramp, 109 seconds, no sound"></video>
     <p class="fb-note">1:49 explainer, no sound. Based on Samuel Keeley's article and Apple's deployment guide (sources below).</p>
 
     <h2 id="planner-h">Plan an update</h2>

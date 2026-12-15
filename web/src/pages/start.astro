@@ -1,21 +1,16 @@
 ---
-// Getting started: seven short "how to" sections. Each can show an optional video clip:
-// drop public/videos/<id>.mp4 (and optionally <id>.jpg as poster) and rebuild.
-// No file, no video. Shot list: docs/video-shot-list.md.
-import fs from 'node:fs';
-import path from 'node:path';
+// Getting started: seven short "how to" sections. Each can show an optional video clip,
+// served from R2 (src/lib/media.js lists the ids and versions). No entry, no video.
+// Shot list: docs/video-shot-list.md.
 import Base from '../layouts/Base.astro';
+import { video } from '../lib/media.js';
 import { loadData } from '../lib/data.js';
 import { navFor, pagePaths } from '../lib/sofa.js';
 
 const data = loadData();
 const nav = navFor(data, 'start');
 const mac = `/macos/${pagePaths(data).find((p) => p.platform === 'macos').version}/`;
-const clip = (id) => {
-  const dir = path.join(process.cwd(), 'public', 'videos');
-  if (!fs.existsSync(path.join(dir, `${id}.mp4`))) return null;
-  return { src: `/videos/${id}.mp4`, poster: fs.existsSync(path.join(dir, `${id}.jpg`)) ? `/videos/${id}.jpg` : undefined };
-};
+const clip = video;
 
 const steps = [
   { id: 'overview', title: 'See what needs updating', href: '/', cta: 'Open the overview',
