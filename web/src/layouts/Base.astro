@@ -1,0 +1,107 @@
+---
+// Page shell: header, theme controls, tour link and footer.
+// The page body is pre-rendered HTML from src/lib/sofa.js; the client script
+// re-renders it with the same functions when the user interacts.
+// Inter is self-hosted (no Google Fonts request); it's only the fallback where SF Pro isn't installed
+import '@fontsource-variable/inter';
+import '../styles/sofa.css';
+
+interface Props {
+  title: string;
+  page: string; // 'overview' or '<platform>/<version-slug>'
+  main?: string; // pre-rendered page body; without it the slot (Markdown pages) is used
+  nav: string; // pre-rendered platform links
+  description?: string; // for search results and link previews; defaults to the site description
+}
+const { title, page, main, nav } = Astro.props;
+const SITE_DESC = 'Versions, builds, CVEs and actively exploited vulnerabilities for every Apple platform, from the SOFA feed.';
+const description = Astro.props.description || SITE_DESC;
+const fullTitle = title === 'SOFA' ? 'SOFA · Apple software update feed' : `${title} · SOFA`;
+// absolute URLs for link previews (site from astro.config.mjs; production sets SITE_URL)
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL('/og.png', Astro.site).href;
+import { loadData } from '../lib/data.js';
+import { noticeHTML } from '../lib/sofa.js';
+const data = loadData();
+const gh = data.github;
+const notices = noticeHTML(data);
+// only https links from data; anything else falls back to the repo
+const ghUrl = (() => { try { const u = new URL(gh?.url ?? ''); return u.protocol === 'https:' ? u.href : 'https://github.com/macadmins/sofa'; } catch { return 'https://github.com/macadmins/sofa'; } })();
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {page !== 'notfound' && <link rel="canonical" href={canonical} />}
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SOFA" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {page !== 'notfound' && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SOFA logo: a sofa and a classic Mac, with the words Every Apple update. One feed." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" title="SOFA: Apple software updates" href="https://sofafeed.macadmins.io/v1/rss_feed.xml" />
+  </head>
+  <body data-dir="c" data-pal="amethyst" data-mode="light">
+    <script is:inline>
+      // Direction C; apply the saved palette and appearance (or the system setting) before first paint.
+      (function () {
+        var b = document.body, s = {};
+        try { s = JSON.parse(localStorage.getItem('sofa-proto') || '{}'); } catch (e) {}
+        if (s.pal === 'cobalt' || s.pal === 'amethyst') b.dataset.pal = s.pal;
+        var m = s.mode || 'auto';
+        b.dataset.mode = m === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : m;
+      })();
+    </script>
+    <header class="top"><div class="wrap bar">
+      <a class="brand" href="/"><img src="/logo.png" alt="" /><b>SOFA</b><span>Mac Admins Open Source</span></a>
+      <nav class="plats" id="plats" aria-label="Platforms" set:html={nav}></nav>
+      <div class="hdr-icons">
+        <a class="icon-btn" href="https://sofafeed.macadmins.io/v1/rss_feed.xml" target="_blank" rel="noopener" aria-label="SOFA RSS feed" data-tip="RSS feed"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5.5" cy="18.5" r="1.6" fill="currentColor" stroke="none"/><path d="M4.5 11.5a8 8 0 0 1 8 8"/><path d="M4.5 5a14.5 14.5 0 0 1 14.5 14.5"/></svg></a>
+        {gh && <a class="icon-btn" href={ghUrl} target="_blank" rel="noopener" aria-label="SOFA on GitHub" data-tip="SOFA on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>}
+        <button class="icon-btn" id="pal-toggle" type="button" aria-label="Switch to Amethyst theme" data-tip="Switch to Amethyst theme"><span class="pal-dot" aria-hidden="true"></span></button>
+        <button class="icon-btn" id="mode-toggle" type="button" aria-label="Switch to dark mode" data-tip="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a.75.75 0 0 0-.95-.95A10 10 0 1 0 21.15 15.55a.75.75 0 0 0-.95-.95z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
+      </div>
+    </div></header>
+    {notices && <Fragment set:html={notices} />}
+    {notices && <script is:inline>
+      // Show the first notice that has not expired or been dismissed (same localStorage key as SOFA 2.0).
+      (function () {
+        var K = 'sofa-notification-', shown = false;
+        document.querySelectorAll('.notice').forEach(function (n) {
+          var exp = n.dataset.exp, gone = exp && Date.parse(exp) <= Date.now(), dis = false;
+          try { dis = n.dataset.once === '1' && localStorage.getItem(K + n.dataset.id) === 'dismissed'; } catch (e) {}
+          if (!shown && !gone && !dis) { n.hidden = false; shown = true; }
+          n.querySelector('.notice-x').addEventListener('click', function () {
+            try { localStorage.setItem(K + n.dataset.id, 'dismissed'); } catch (e) {}
+            n.hidden = true;
+          });
+        });
+      })();
+    </script>}
+    {main != null ? <main id="app" data-page={page} set:html={main}></main> : <main id="app" data-page={page}><slot /></main>}
+    <aside class="panel" id="cve" hidden aria-live="polite"></aside>
+    {page !== 'start' && <a class="tour-btn" href="/start/">Tour of SOFA <span aria-hidden="true">→</span></a>}
+    <footer><div class="wrap">Built on the SOFA v2 feeds · <a href="/start/">Getting started</a> · <a href="/updates/">Update planner</a> · <a href="/feed/">Using the feed</a> · <a href="/privacy/">Privacy</a> · Mac Admins Open Source · Apache 2.0.</div></footer>
+    <script>
+      import { boot } from '../lib/sofa.js';
+      import { bootCves } from '../lib/cves.js';
+      boot();
+      import { bootDevices } from '../lib/devices.js';
+      const pg = document.getElementById('app')?.dataset.page;
+      if (pg === 'cves') bootCves();
+      if (pg === 'devices') bootDevices();
+    </script>
+  </body>
+</html>

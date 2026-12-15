@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadData } from '../../lib/data.js';
+import { navFor } from '../../lib/sofa.js';
+import { loadCves } from '../../lib/cves-data.js';
+import { pageHTML } from '../../lib/cves.js';
+
+const nav = navFor(loadData(), 'cves');
+const main = pageHTML(await loadCves());
+---
+<Base description="Search every CVE Apple has fixed across macOS, iOS, Safari, tvOS, watchOS and visionOS, with actively exploited ones marked." title="CVE search" page="cves" main={main} nav={nav} />

@@ -1,29 +1,19 @@
 {
+  "name": "sofa-web",
   "type": "module",
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.2",
-    "autoprefixer": "^10.4.23",
-    "postcss": "^8.5.25",
-    "preact": "10.28.4",
-    "tailwindcss": "^4.2.2",
-    "vitepress": "^1.6.4"
-  },
+  "private": true,
   "scripts": {
-    "dev": "vitepress dev .",
-    "build": "vitepress build .",
-    "preview": "vitepress preview ."
+    "data": "node scripts/build-data.mjs --repo ..",
+    "dev": "node scripts/build-data.mjs --repo .. && astro dev",
+    "build": "node scripts/build-data.mjs --repo .. && astro build",
+    "preview": "astro preview"
   },
   "dependencies": {
-    "@iconify/vue": "^4.3.0",
-    "lucide-vue-next": "^0.562.0"
+    "@fontsource-variable/inter": "^5.3.2",
+    "astro": "^7.5.1"
   },
-  "overrides": {
-    "vite": "^6.4.5"
-  },
-  "pnpm": {
-    "overrides": {
-      "vite": "^6.4.5"
-    }
-  },
-  "packageManager": "pnpm@10.34.9"
+  "packageManager": "pnpm@10.13.1",
+  "engines": {
+    "node": ">=22"
+  }
 }

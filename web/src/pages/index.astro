@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadData } from '../lib/data.js';
+import { ssr } from '../lib/sofa.js';
+
+const r = ssr(loadData(), 'overview');
+---
+<Base title={r.title} page="overview" main={r.main} nav={r.nav} />
