@@ -169,7 +169,7 @@ function overviewHTML(){
     ${rows.map(({p,v,i})=>{const l=v.latest;return `${i?'':`<div class="grp"><b>${picon(p.key)}${esc(p.label)}</b>${['Version','Build','Released','CVEs closed'].map(t=>`<span class="gl" aria-hidden="true">${t}</span>`).join('')}${p.versions.length>keep(p)?`<a href="${link(p,p.versions[0])}" class="grp-all">All ${p.versions.length} versions →</a>`:'<span></span>'}</div>`}<a class="row ${i?'':'first'}" href="${link(p,v)}">
       <span>${i?'':'<span class="sq"></span>'}</span>
       <span class="plat"><b>${esc(p.label)}</b><small>${esc(v.name)}</small></span>
-      <span class="ver">${esc(l.v)}</span>
+      <span class="verc"><span class="ver">${esc(l.v)}</span>${(nw=>nw?`<span class="ver-newer" title="${esc(nw.r.v)} is out for ${nw.n?`${nw.n} devices`:'some devices'} only (${fd(pd(nw.r.d))})">${esc(nw.r.v)}${nw.n?` · ${nw.n} devices`:''}</span>`:'')(newerRel(v))}</span>
       <span class="mono c-b">${esc((l.b||[])[0]||'')}${l.b&&l.b.length>1?` <span class="mute">+${l.b.length-1}</span>`:''}</span>
       <span class="mono c-d">${l.d?fd(pd(l.d)):''}</span>
       <span class="mono c-n">${esc(l.k??0)} CVEs</span>
@@ -285,6 +285,13 @@ function deviceCSV(p,l,build){
   return '';
 }
 const hasDevices=l=>!!(l.bdl||l.dvl);
+// the newest release when it is newer than the feed's Latest (a release only some devices get,
+// e.g. iOS 26.7.4 for 14 iPads), with how many devices get it; null otherwise
+function newerRel(v){
+  const l=v.latest, r=v.rel[0];
+  if(!(r&&r.v!==l.v&&pd(r.d)>pd(l.d)))return null;
+  return {r,n:r.dv??(r.bd?Math.max(...Object.values(r.bd)):null)};
+}
 function dlCSV(text,name){
   const url=URL.createObjectURL(new Blob([text],{type:'text/csv'}));
   const a=Object.assign(document.createElement('a'),{href:url,download:name});
@@ -305,8 +312,7 @@ function detailHTML(p,v){
   const nextLine=ui.noDefer?'':mineLine?mineLine:next?`${next.n}-day deferred devices get it in <b>${next.dd} ${next.dd===1?'day':'days'}</b>.`:'Every deferral window has passed: all managed devices can see it.';
   // a newer release only some devices get (feed DeviceScope "device-specific", e.g. iOS 26.7.4 for
   // iPads that can't run iOS 27) is not the feed's Latest; say it exists, next to the Latest
-  const r0=v.rel[0], newer=r0&&r0.v!==l.v&&pd(r0.d)>pd(l.d)?r0:null;
-  const nDev=newer?(newer.dv??(newer.bd?Math.max(...Object.values(newer.bd)):null)):null;
+  const nw=newerRel(v), newer=nw&&nw.r, nDev=nw&&nw.n;
   const newerLine=newer?`<div class="ro-newer" role="note"><i aria-hidden="true"></i><div><span><b>${esc(newer.v)}</b> is out for ${nDev?`${nDev} ${nDev===1?'device':'devices'}`:'some devices'} only · ${fd(pd(newer.d))}</span>${relIds(newer)?`<button class="link" data-jump="0" data-to="rel-devs-0">See which ${nDev?`${nDev} `:''}devices ↓</button>`:'<button class="link" data-jump="0">See it in the history ↓</button>'}</div></div>`:'';
   const say=[l.s,l.r].filter(Boolean).map(t=>esc(t.replace(/ - /,': '))+'.').join(' ');
   const readout=`<section class="readout"><div class="wrap"><div class="ro">
