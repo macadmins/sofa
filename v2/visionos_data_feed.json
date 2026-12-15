@@ -2,8 +2,8 @@
   "SchemaVersion": "2026.11.15.1",
   "OSName": "visionOS",
   "Version": "2.0",
-  "UpdateHash": "e9d25c23b6c2cc38e474be68ab748550a7aa41029c932cb50937eceaf4adb4b1",
-  "LastCheck": "2026-12-14T20:13:58.352580888+00:00",
+  "UpdateHash": "611108a08b8fa8938e79f11f114c8dc043111ad82f02d7bd93b039ed1edf48f5",
+  "LastCheck": "2026-12-15T00:55:21.822626253+00:00",
   "OSVersions": [
     {
       "OSVersion": "visionOS 27",
@@ -17,7 +17,7 @@
           "24N311"
         ],
         "ReleaseDate": "2026-12-14T00:00:00Z",
-        "ExpirationDate": "2027-03-14",
+        "ExpirationDate": "2027-03-15",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/150148",
         "SecurityInfoContext": "visionOS has been updated to version 27.3, released on December 14, 2026. This update addresses 117 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
@@ -180,7 +180,7 @@
             "24N311"
           ],
           "ReleaseDate": "2026-12-14T00:00:00Z",
-          "ExpirationDate": "2027-03-14",
+          "ExpirationDate": "2027-03-15",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/150148",
           "SecurityInfoContext": "visionOS has been updated to version 27.3, released on December 14, 2026. This update addresses 117 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
@@ -427,7 +427,7 @@
             "AvailableFor": "Apple Vision Pro (all models)",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "visionOS 27.2 was released on October 26, 2026. This release addressed 130 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 27.2 was released on October 26, 2026. This release addressed 149 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -439,14 +439,19 @@
             "CVE-2026-112415": {},
             "CVE-2026-112416": {},
             "CVE-2026-112417": {},
+            "CVE-2026-112419": {},
             "CVE-2026-112423": {},
             "CVE-2026-112425": {},
             "CVE-2026-112432": {},
+            "CVE-2026-112435": {},
             "CVE-2026-112446": {},
             "CVE-2026-112449": {},
+            "CVE-2026-112450": {},
+            "CVE-2026-112452": {},
             "CVE-2026-112454": {},
             "CVE-2026-112455": {},
             "CVE-2026-112461": {},
+            "CVE-2026-112463": {},
             "CVE-2026-112464": {},
             "CVE-2026-112465": {},
             "CVE-2026-112466": {},
@@ -459,6 +464,7 @@
             "CVE-2026-112485": {},
             "CVE-2026-112486": {},
             "CVE-2026-112488": {},
+            "CVE-2026-112490": {},
             "CVE-2026-112491": {},
             "CVE-2026-112500": {},
             "CVE-2026-112501": {},
@@ -468,6 +474,7 @@
             "CVE-2026-112517": {},
             "CVE-2026-112518": {},
             "CVE-2026-112546": {},
+            "CVE-2026-112549": {},
             "CVE-2026-112559": {},
             "CVE-2026-112560": {},
             "CVE-2026-112561": {},
@@ -476,6 +483,7 @@
             "CVE-2026-112566": {},
             "CVE-2026-112567": {},
             "CVE-2026-112571": {},
+            "CVE-2026-112573": {},
             "CVE-2026-112576": {},
             "CVE-2026-112596": {},
             "CVE-2026-112599": {},
@@ -506,8 +514,11 @@
             "CVE-2026-112654": {},
             "CVE-2026-112655": {},
             "CVE-2026-112656": {},
+            "CVE-2026-112657": {},
             "CVE-2026-112659": {},
             "CVE-2026-112660": {},
+            "CVE-2026-112661": {},
+            "CVE-2026-112664": {},
             "CVE-2026-112665": {},
             "CVE-2026-112671": {},
             "CVE-2026-112673": {},
@@ -524,11 +535,14 @@
             "CVE-2026-112691": {},
             "CVE-2026-112692": {},
             "CVE-2026-112693": {},
+            "CVE-2026-112694": {},
             "CVE-2026-112695": {},
             "CVE-2026-112696": {},
             "CVE-2026-112697": {},
             "CVE-2026-112699": {},
+            "CVE-2026-112702": {},
             "CVE-2026-112706": {},
+            "CVE-2026-113894": {},
             "CVE-2026-113896": {},
             "CVE-2026-113897": {},
             "CVE-2026-113898": {},
@@ -547,8 +561,11 @@
             "CVE-2026-113987": {},
             "CVE-2026-114024": {},
             "CVE-2026-114026": {},
+            "CVE-2026-132500": {},
+            "CVE-2026-132505": {},
             "CVE-2026-65350": {},
             "CVE-2026-65385": {},
+            "CVE-2026-65387": {},
             "CVE-2026-65397": {},
             "CVE-2026-84494": {},
             "CVE-2026-84495": {},
@@ -558,6 +575,8 @@
             "CVE-2026-86971": {},
             "CVE-2026-86972": {},
             "CVE-2026-86974": {},
+            "CVE-2026-86980": {},
+            "CVE-2026-86982": {},
             "CVE-2026-86986": {},
             "CVE-2026-86988": {},
             "CVE-2026-86990": {},
@@ -565,7 +584,7 @@
             "CVE-2026-86992": {}
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 130,
+          "UniqueCVEsCount": 149,
           "DaysSincePreviousRelease": 28,
           "SupersededBy": {
             "ProductVersion": "27.2.1",
@@ -575,7 +594,7 @@
           },
           "UpdateSummary": {
             "Priority": "high",
-            "Summary": "Addresses 130 security issues",
+            "Summary": "Addresses 149 security issues",
             "Recommendation": "Update to stay secure - security fixes available",
             "Stats": {
               "Exploited": 0,
@@ -584,7 +603,7 @@
               "Medium": 0,
               "Low": 0,
               "Remote": 0,
-              "Total": 130
+              "Total": 149
             }
           }
         },
@@ -2393,7 +2412,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-14T20:13:57.297187912Z"
+      "Retrieved": "2026-12-15T00:55:20.892683855Z"
     },
     "KEV": {
       "Layer": 2,

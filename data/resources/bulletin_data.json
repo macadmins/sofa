@@ -1,7 +1,7 @@
 {
-  "content_hash": "569767915174ccc9d6ecb073d72524e8d3539d2d5c85d6d6342430006e154a7d",
+  "content_hash": "9f7cfdee0eb2c5198b0ff39921c8d26d39c90607d6a608964e8d0b0228c09c4e",
   "content_changed": true,
-  "generated_at": "2026-12-14T20:13:59.044847265Z",
+  "generated_at": "2026-12-15T00:55:22.513998048Z",
   "latest_releases": {
     "macos": {
       "version": "27.3",
@@ -882,55 +882,54 @@
       ]
     },
     "safari": {
-      "version": "27.2",
-      "build": "27.2",
-      "release_date": "2026-10-26T00:00:00Z",
-      "url": "https://support.apple.com/en-us/149527",
+      "version": "27.3",
+      "build": "27.3",
+      "release_date": "2026-12-14T00:00:00Z",
+      "url": "https://support.apple.com/en-us/150149",
       "cves_fixed": [
-        "CVE-2026-112599",
-        "CVE-2026-112615",
-        "CVE-2026-112621",
-        "CVE-2026-112623",
-        "CVE-2026-112626",
-        "CVE-2026-112637",
-        "CVE-2026-112639",
-        "CVE-2026-112640",
-        "CVE-2026-112651",
-        "CVE-2026-112653",
-        "CVE-2026-112654",
-        "CVE-2026-112655",
-        "CVE-2026-112659",
-        "CVE-2026-112666",
-        "CVE-2026-112669",
-        "CVE-2026-112673",
-        "CVE-2026-112680",
-        "CVE-2026-112684",
-        "CVE-2026-112686",
-        "CVE-2026-112693",
-        "CVE-2026-112695",
-        "CVE-2026-112697",
-        "CVE-2026-112699",
-        "CVE-2026-113897",
-        "CVE-2026-113901",
-        "CVE-2026-113903",
-        "CVE-2026-113904",
-        "CVE-2026-113949",
-        "CVE-2026-113952",
-        "CVE-2026-86973",
-        "CVE-2026-86974",
-        "CVE-2026-86985",
-        "CVE-2026-86986"
+        "CVE-2026-125350",
+        "CVE-2026-132361",
+        "CVE-2026-132374",
+        "CVE-2026-132406",
+        "CVE-2026-132408",
+        "CVE-2026-132411",
+        "CVE-2026-132415",
+        "CVE-2026-132452",
+        "CVE-2026-132509",
+        "CVE-2026-132512",
+        "CVE-2026-132513",
+        "CVE-2026-132514",
+        "CVE-2026-132515",
+        "CVE-2026-132517",
+        "CVE-2026-132518",
+        "CVE-2026-132519",
+        "CVE-2026-132520",
+        "CVE-2026-132521",
+        "CVE-2026-132522",
+        "CVE-2026-132525",
+        "CVE-2026-132528",
+        "CVE-2026-145377",
+        "CVE-2026-145397",
+        "CVE-2026-145404",
+        "CVE-2026-145405",
+        "CVE-2026-145406",
+        "CVE-2026-145407",
+        "CVE-2026-145409",
+        "CVE-2026-145410",
+        "CVE-2026-145416",
+        "CVE-2026-145424"
       ],
-      "actively_exploited_count": 0,
-      "total_cve_count": 33,
+      "actively_exploited_count": 1,
+      "total_cve_count": 31,
       "enterprise_link": null,
       "updates_link": null,
-      "advisory_id": "APPLE-SA-149527",
-      "apple_severity": "Medium"
+      "actively_exploited_cves": [
+        "CVE-2026-125350"
+      ]
     }
   },
   "security_summary": {
-    "unique_cves_fixed": 317,
+    "unique_cves_fixed": 284,
     "kev_matches": 1,
     "latest_wave_date": "2026-12-14T00:00:00Z",
     "kev_cve_list": [
@@ -971,6 +970,20 @@
     }
   },
   "recent_releases": [
+    {
+      "release_date": "2026-12-14",
+      "name": "Safari 27.3",
+      "platform": "safari",
+      "version": "27.3",
+      "url": "https://support.apple.com/en-us/150149"
+    },
+    {
+      "release_date": "2026-12-14",
+      "name": "Xcode 27.3",
+      "platform": "other",
+      "version": "27.3",
+      "url": "https://support.apple.com/en-us/150150"
+    },
     {
       "release_date": "2026-12-14",
       "name": "iOS 26.7.4 and iPadOS 26.7.4",
@@ -1030,20 +1043,6 @@
       "platform": "watchos",
       "version": "27.3",
       "url": "https://support.apple.com/en-us/150147"
-    },
-    {
-      "release_date": "2026-12-10",
-      "name": "HomeView Software Version 27.3",
-      "platform": "other",
-      "version": "27.3",
-      "url": "https://support.apple.com/en-us/150186"
-    },
-    {
-      "release_date": "2026-12-02",
-      "name": "HomeView Software Version 27.2.2",
-      "platform": "other",
-      "version": "27.2.2",
-      "url": "https://support.apple.com/en-us/100100"
     }
   ]
 }

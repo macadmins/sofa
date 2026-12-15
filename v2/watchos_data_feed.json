@@ -2,8 +2,8 @@
   "SchemaVersion": "2026.11.15.1",
   "OSName": "watchOS",
   "Version": "2.0",
-  "UpdateHash": "22b375253ddb2e7c56f782bafea873a1839b53bbf4e72d804fe094cfd6fd928c",
-  "LastCheck": "2026-12-14T20:13:58.278851645+00:00",
+  "UpdateHash": "c93dac6f5ff01234ef851a7ad8675b4fc1ba6d6bb24aaa05512a9aa8c517af6a",
+  "LastCheck": "2026-12-15T00:55:21.759307037+00:00",
   "OSVersions": [
     {
       "OSVersion": "watchOS 27",
@@ -17,7 +17,7 @@
           "24S310"
         ],
         "ReleaseDate": "2026-12-14T00:00:00Z",
-        "ExpirationDate": "2027-03-14",
+        "ExpirationDate": "2027-03-15",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/150147",
         "SecurityInfoContext": "watchOS has been updated to version 27.3, released on December 14, 2026. This update addresses 61 security issues and is the most recent approved version.",
@@ -138,7 +138,7 @@
             "24S310"
           ],
           "ReleaseDate": "2026-12-14T00:00:00Z",
-          "ExpirationDate": "2027-03-14",
+          "ExpirationDate": "2027-03-15",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/150147",
           "SecurityInfoContext": "watchOS has been updated to version 27.3, released on December 14, 2026. This update addresses 61 security issues and is the most recent approved version.",
@@ -364,7 +364,7 @@
             "AvailableFor": "Apple Watch Series 9 and later",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "watchOS 27.2 was released on October 26, 2026. This release addressed 65 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "watchOS 27.2 was released on October 26, 2026. This release addressed 75 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "Watch7,1",
             "Watch7,10",
@@ -392,16 +392,20 @@
           ],
           "CVEs": {
             "CVE-2022-26704": {},
+            "CVE-2026-112419": {},
             "CVE-2026-112432": {},
             "CVE-2026-112446": {},
+            "CVE-2026-112450": {},
             "CVE-2026-112454": {},
             "CVE-2026-112455": {},
             "CVE-2026-112459": {},
+            "CVE-2026-112463": {},
             "CVE-2026-112466": {},
             "CVE-2026-112470": {},
             "CVE-2026-112474": {},
             "CVE-2026-112476": {},
             "CVE-2026-112477": {},
+            "CVE-2026-112490": {},
             "CVE-2026-112501": {},
             "CVE-2026-112514": {},
             "CVE-2026-112515": {},
@@ -427,6 +431,7 @@
             "CVE-2026-112640": {},
             "CVE-2026-112655": {},
             "CVE-2026-112656": {},
+            "CVE-2026-112657": {},
             "CVE-2026-112665": {},
             "CVE-2026-112666": {},
             "CVE-2026-112669": {},
@@ -438,6 +443,7 @@
             "CVE-2026-112686": {},
             "CVE-2026-112691": {},
             "CVE-2026-112692": {},
+            "CVE-2026-112694": {},
             "CVE-2026-112697": {},
             "CVE-2026-112706": {},
             "CVE-2026-113898": {},
@@ -449,16 +455,20 @@
             "CVE-2026-113987": {},
             "CVE-2026-114024": {},
             "CVE-2026-114026": {},
+            "CVE-2026-132500": {},
+            "CVE-2026-132505": {},
             "CVE-2026-65350": {},
             "CVE-2026-65385": {},
+            "CVE-2026-65387": {},
             "CVE-2026-84495": {},
             "CVE-2026-86970": {},
             "CVE-2026-86972": {},
+            "CVE-2026-86980": {},
             "CVE-2026-86988": {},
             "CVE-2026-86992": {}
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 65,
+          "UniqueCVEsCount": 75,
           "DaysSincePreviousRelease": 28,
           "SupersededBy": {
             "ProductVersion": "27.2.1",
@@ -468,7 +478,7 @@
           },
           "UpdateSummary": {
             "Priority": "high",
-            "Summary": "Addresses 65 security issues",
+            "Summary": "Addresses 75 security issues",
             "Recommendation": "Update to stay secure - security fixes available",
             "Stats": {
               "Exploited": 0,
@@ -477,7 +487,7 @@
               "Medium": 0,
               "Low": 0,
               "Remote": 0,
-              "Total": 65
+              "Total": 75
             }
           }
         },
@@ -805,7 +815,7 @@
           "23U6095"
         ],
         "ReleaseDate": "2026-11-09T00:00:00Z",
-        "ExpirationDate": "2027-03-14",
+        "ExpirationDate": "2027-03-15",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/149723",
         "Advisory": {
@@ -875,7 +885,7 @@
             "23U6095"
           ],
           "ReleaseDate": "2026-11-09T00:00:00Z",
-          "ExpirationDate": "2027-03-14",
+          "ExpirationDate": "2027-03-15",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/149723",
           "Advisory": {
@@ -1779,7 +1789,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-14T20:13:57.297187912Z"
+      "Retrieved": "2026-12-15T00:55:20.892683855Z"
     },
     "KEV": {
       "Layer": 2,

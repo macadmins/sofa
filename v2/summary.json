@@ -1,21 +1,27 @@
 {
   "SchemaVersion": "2026.11.15.1",
-  "ContentHash": "2f31e5e27e5978969cd8ed6acda25f2c81d1bdf0d6618dfc65678cc9cf1a72c7",
-  "GeneratedAt": "2026-12-14T20:13:58.480765507+00:00",
+  "ContentHash": "5780b8af6003c3938a59a5f199b6e02ca42183d4a9b3e8dce3d4b29e33ec3440",
+  "GeneratedAt": "2026-12-15T00:55:21.952283282+00:00",
   "Platforms": {
     "Safari": {
       "Majors": [
         {
           "Major": 27,
           "Latest": {
-            "Version": "27.2",
-            "ReleaseDate": "2026-10-26",
-            "CVEs": 33,
-            "ExploitedCVEs": [],
-            "Priority": "security",
-            "SecurityInfoURL": "https://support.apple.com/en-us/149527"
+            "Version": "27.3",
+            "ReleaseDate": "2026-12-14",
+            "CVEs": 31,
+            "ExploitedCVEs": [
+              "CVE-2026-125350"
+            ],
+            "Priority": "critical",
+            "SecurityInfoURL": "https://support.apple.com/en-us/150149"
           },
           "Releases": [
+            {
+              "Version": "27.3",
+              "ReleaseDate": "2026-12-14"
+            },
             {
               "Version": "27.2",
               "ReleaseDate": "2026-10-26"
@@ -601,6 +607,10 @@
         {
           "Platform": "visionOS",
           "Version": "27.3"
+        },
+        {
+          "Platform": "Safari",
+          "Version": "27.3"
         }
       ]
     }
@@ -633,6 +643,20 @@
     }
   },
   "Recent": [
+    {
+      "Date": "2026-12-14",
+      "Platform": "safari",
+      "Name": "Safari 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150149"
+    },
+    {
+      "Date": "2026-12-14",
+      "Platform": "other",
+      "Name": "Xcode 27.3",
+      "Version": "27.3",
+      "URL": "https://support.apple.com/en-us/150150"
+    },
     {
       "Date": "2026-12-14",
       "Platform": "ios",
@@ -688,20 +712,6 @@
       "Name": "watchOS 27.3",
       "Version": "27.3",
       "URL": "https://support.apple.com/en-us/150147"
-    },
-    {
-      "Date": "2026-12-10",
-      "Platform": "other",
-      "Name": "HomeView Software Version 27.3",
-      "Version": "27.3",
-      "URL": "https://support.apple.com/en-us/150186"
-    },
-    {
-      "Date": "2026-12-02",
-      "Platform": "other",
-      "Name": "HomeView Software Version 27.2.2",
-      "Version": "27.2.2",
-      "URL": "https://support.apple.com/en-us/100100"
     }
   ]
 }

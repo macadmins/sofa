@@ -2,8 +2,8 @@
   "SchemaVersion": "2026.11.15.1",
   "OSName": "tvOS",
   "Version": "2.0",
-  "UpdateHash": "1b7730da1b30fd17d36df67463ff193779c5afdb0b2ebd24d908bb6ea9a347e2",
-  "LastCheck": "2026-12-14T20:13:58.204444800+00:00",
+  "UpdateHash": "1588686d144f3b512a12ca1170908bb73cd5a0e65d02b9211e29be992b7e7820",
+  "LastCheck": "2026-12-15T00:55:21.702046537+00:00",
   "OSVersions": [
     {
       "OSVersion": "tvOS 27",
@@ -17,7 +17,7 @@
           "24K312"
         ],
         "ReleaseDate": "2026-12-14T00:00:00Z",
-        "ExpirationDate": "2027-03-14",
+        "ExpirationDate": "2027-03-15",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/150146",
         "SecurityInfoContext": "tvOS has been updated to version 27.3, released on December 14, 2026. This update addresses 74 security issues and is the most recent approved version.",
@@ -131,7 +131,7 @@
             "24K312"
           ],
           "ReleaseDate": "2026-12-14T00:00:00Z",
-          "ExpirationDate": "2027-03-14",
+          "ExpirationDate": "2027-03-15",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/150146",
           "SecurityInfoContext": "tvOS has been updated to version 27.3, released on December 14, 2026. This update addresses 74 security issues and is the most recent approved version.",
@@ -330,7 +330,7 @@
             "AvailableFor": "Apple TV 4K 2nd generation and later",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "tvOS 27.2 was released on October 26, 2026. This release addressed 77 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "tvOS 27.2 was released on October 26, 2026. This release addressed 91 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "AppleTV11,1",
             "AppleTV14,1",
@@ -338,12 +338,16 @@
           ],
           "CVEs": {
             "CVE-2026-112416": {},
+            "CVE-2026-112419": {},
             "CVE-2026-112425": {},
             "CVE-2026-112432": {},
+            "CVE-2026-112435": {},
             "CVE-2026-112446": {},
+            "CVE-2026-112450": {},
             "CVE-2026-112454": {},
             "CVE-2026-112455": {},
             "CVE-2026-112459": {},
+            "CVE-2026-112463": {},
             "CVE-2026-112464": {},
             "CVE-2026-112465": {},
             "CVE-2026-112466": {},
@@ -354,6 +358,7 @@
             "CVE-2026-112476": {},
             "CVE-2026-112477": {},
             "CVE-2026-112485": {},
+            "CVE-2026-112490": {},
             "CVE-2026-112491": {},
             "CVE-2026-112501": {},
             "CVE-2026-112514": {},
@@ -361,6 +366,7 @@
             "CVE-2026-112516": {},
             "CVE-2026-112517": {},
             "CVE-2026-112518": {},
+            "CVE-2026-112527": {},
             "CVE-2026-112546": {},
             "CVE-2026-112560": {},
             "CVE-2026-112561": {},
@@ -382,6 +388,8 @@
             "CVE-2026-112642": {},
             "CVE-2026-112655": {},
             "CVE-2026-112656": {},
+            "CVE-2026-112657": {},
+            "CVE-2026-112664": {},
             "CVE-2026-112665": {},
             "CVE-2026-112666": {},
             "CVE-2026-112669": {},
@@ -392,6 +400,7 @@
             "CVE-2026-112687": {},
             "CVE-2026-112689": {},
             "CVE-2026-112692": {},
+            "CVE-2026-112694": {},
             "CVE-2026-112697": {},
             "CVE-2026-112705": {},
             "CVE-2026-112706": {},
@@ -406,17 +415,22 @@
             "CVE-2026-113987": {},
             "CVE-2026-114025": {},
             "CVE-2026-114026": {},
+            "CVE-2026-132500": {},
+            "CVE-2026-132505": {},
             "CVE-2026-65350": {},
+            "CVE-2026-65387": {},
             "CVE-2026-84495": {},
             "CVE-2026-86970": {},
             "CVE-2026-86972": {},
             "CVE-2026-86978": {},
+            "CVE-2026-86980": {},
+            "CVE-2026-86982": {},
             "CVE-2026-86985": {},
             "CVE-2026-86988": {},
             "CVE-2026-86992": {}
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 77,
+          "UniqueCVEsCount": 91,
           "DaysSincePreviousRelease": 42,
           "SupersededBy": {
             "ProductVersion": "27.2.1",
@@ -426,7 +440,7 @@
           },
           "UpdateSummary": {
             "Priority": "high",
-            "Summary": "Addresses 77 security issues",
+            "Summary": "Addresses 91 security issues",
             "Recommendation": "Update to stay secure - security fixes available",
             "Stats": {
               "Exploited": 0,
@@ -435,7 +449,7 @@
               "Medium": 0,
               "Low": 0,
               "Remote": 0,
-              "Total": 77
+              "Total": 91
             }
           }
         },
@@ -609,7 +623,7 @@
           "23L6781"
         ],
         "ReleaseDate": "2026-10-26T00:00:00Z",
-        "ExpirationDate": "2027-03-14",
+        "ExpirationDate": "2027-03-15",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/100100",
         "SecurityInfoContext": "tvOS has been updated to version 26.6.1, released on October 26, 2026. This update has no published CVE entries and is the most recent approved version.",
@@ -647,7 +661,7 @@
             "23L6781"
           ],
           "ReleaseDate": "2026-10-26T00:00:00Z",
-          "ExpirationDate": "2027-03-14",
+          "ExpirationDate": "2027-03-15",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/100100",
           "SecurityInfoContext": "tvOS has been updated to version 26.6.1, released on October 26, 2026. This update has no published CVE entries and is the most recent approved version.",
@@ -1307,7 +1321,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-14T20:13:57.297187912Z"
+      "Retrieved": "2026-12-15T00:55:20.892683855Z"
     },
     "KEV": {
       "Layer": 2,
