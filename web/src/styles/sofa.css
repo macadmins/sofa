@@ -247,6 +247,11 @@ body[data-dir=c] .pulse{display:flex;flex-direction:column;gap:18px;flex:0 1 400
 .pl-big b{flex:none}
 .pl-big b{font:700 64px/.9 var(--disp);letter-spacing:-0.04em;color:var(--kev);font-feature-settings:"tnum" 1;white-space:nowrap}
 .pl-big.calm b{color:var(--ink)}
+.pl-kev{color:var(--kev);font-weight:600}
+.pl-mac{border-bottom:1px solid var(--rule)}
+.pl-list .pl-mac>a:first-child{border-bottom:0;padding-bottom:3px}
+.pl-list a.pl-install{display:inline-block;padding:0 0 9px;border:0;color:var(--acc);font-size:13px;font-weight:600}
+.pl-list a.pl-install:hover{text-decoration:underline}
 .pl-big b span{font-size:30px;color:var(--mute);letter-spacing:-0.02em;margin-left:2px}
 .pl-list b{font-weight:600}
 

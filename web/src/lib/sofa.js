@@ -130,13 +130,22 @@ function overviewHTML(){
   const seen=new Set(), uniq=all.filter(({r})=>!seen.has(r.n)&&seen.add(r.n));
   const latest=D.platforms.map(p=>({p,v:p.versions[0],l:p.versions[0].latest}));
   const urgent=latest.filter(x=>x.l.x&&x.l.x.length);
+  // Apple-reported (red, update first) or only on CISA's KEV list (orange, update soon)
+  const nA=urgent.filter(x=>kevSplit(x.l.x)[0]>0).length, nO=urgent.length-nA;
+  const say=!urgent.length?`platforms' latest releases fix an actively exploited vulnerability. <strong>Nothing urgent right now.</strong>`
+    :!nA?`platforms' latest releases fix a flaw CISA lists as exploited, often in other products. Apple reports no attacks on its platforms. <strong>Update soon.</strong>`
+    :!nO?`platforms' latest releases fix a vulnerability Apple says may have been actively exploited. <strong>Update these first.</strong>`
+    :`platforms' latest releases fix an actively exploited vulnerability: ${nA} reported by Apple, ${nO} listed by CISA only. <strong>Update the Apple-reported ones first.</strong>`;
+  const plKev=x=>{const [a,o]=kevSplit(x);return (a?` · <span class="pl-kev" title="${KEV_A}">${a} KEV</span>`:'')+(o?` · <span class="pl-kev kev-o" title="${esc(KEV_O)}">${o} KEV</span>`:'')};
   const newest=uniq[0];
   const hrs=Math.max(0,Math.round((Date.now()-Date.parse(D.check))/36e5));
   const fresh=hrs<1?'less than an hour ago':hrs===1?'1 hour ago':hrs<48?`${hrs} hours ago`:`${Math.round(hrs/24)} days ago`;
   const gh=D.github;
   const pulse=`<div class="pulse">
-      <div class="pl-big${urgent.length?'':' calm'}"><b>${urgent.length}<span> of ${latest.length}</span></b><p>${urgent.length?`platforms' latest releases fix an actively exploited vulnerability. <strong>Update these first.</strong> <a class="pl-how" href="/updates/">How to get them installed →</a>`:`platforms' latest releases fix an actively exploited vulnerability. <strong>Nothing urgent right now.</strong>`}</p></div>
-      <div class="pl-list">${(urgent.length?urgent:latest).map(({p,v,l})=>`<a href="${link(p,v)}"><span>${picon(p.key)}<b>${esc(p.label)}</b> ${esc(l.v)}</span><em>${esc(l.k??0)} CVE${l.k===1?'':'s'}${l.x&&l.x.length?` · ${l.x.length} KEV`:''} · ${short(l.d)}</em></a>`).join('')}</div>
+      <div class="pl-big${urgent.length?nA?'':' kev-o':' calm'}"><b>${urgent.length}<span> of ${latest.length}</span></b><p>${say}</p></div>
+      <div class="pl-list">${(urgent.length?urgent:latest).map(({p,v,l})=>{const row=`<a href="${link(p,v)}"><span>${picon(p.key)}<b>${esc(p.label)}</b> ${esc(l.v)}</span><em>${esc(l.k??0)} CVE${l.k===1?'':'s'}${l.x&&l.x.length?plKev(l.x):''} · ${short(l.d)}</em></a>`;
+        // the install guide (/updates/) covers macOS only, so its link sits on the macOS row
+        return p.key==='macos'?`<div class="pl-mac">${row}<a class="pl-install" href="/updates/">Update your Macs tonight →</a></div>`:row}).join('')}</div>
       <div class="pl-foot"><span><i></i>Feed checked ${fresh}${newest?` · newest release ${ago(newest.r.d)}`:''}</span></div>
     </div>`;
   const keep=p=>p.key==='macos'?3:2;
