@@ -1,5 +1,5 @@
 ---
-// Page shell: header, theme controls, tour link and footer. (The synthetic 27.3 demo wave is ?demo=1.)
+// Page shell: header, theme controls, tour link and footer.
 // The page body is pre-rendered HTML from src/lib/sofa.js; the client script
 // re-renders it with the same functions when the user interacts.
 // Inter is self-hosted (no Google Fonts request); it's only the fallback where SF Pro isn't installed
@@ -90,10 +90,9 @@ const ghUrl = (() => { try { const u = new URL(gh?.url ?? ''); return u.protocol
         });
       })();
     </script>}
-    <div class="demo-banner" id="demo-banner" hidden>Synthetic data: the 27.3 release wave on this page is made up for design testing. It is not a real Apple release.</div>
     {main != null ? <main id="app" data-page={page} set:html={main}></main> : <main id="app" data-page={page}><slot /></main>}
     <aside class="panel" id="cve" hidden aria-live="polite"></aside>
-    {page !== 'start' && <a class="demo-btn tour-btn" href="/start/">Tour of SOFA <span aria-hidden="true">→</span></a>}
+    {page !== 'start' && <a class="tour-btn" href="/start/">Tour of SOFA <span aria-hidden="true">→</span></a>}
     <footer><div class="wrap">Built on the SOFA v2 feeds · <a href="/start/">Getting started</a> · <a href="/updates/">Update planner</a> · <a href="/feed/">Using the feed</a> · <a href="/privacy/">Privacy</a> · Mac Admins Open Source · Apache 2.0.</div></footer>
     <script>
       import { boot } from '../lib/sofa.js';

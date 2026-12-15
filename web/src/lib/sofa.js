@@ -10,7 +10,7 @@ const fd=t=>{const d=new Date(t);return `${MON[d.getUTCMonth()]} ${String(d.getU
 const DAY=864e5;
 const localToday=()=>{const n=new Date();return Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())};
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-let D,ui={cveAll:new Set(),myDefer:null,demo:false,pal:'amethyst',mode:'auto',dir:'c',filter:'all',q:'',open:new Set(),rel:0,build:null,from:'feed',inst:0,fam:'',recent:12,rfilter:'all'};
+let D,ui={cveAll:new Set(),myDefer:null,pal:'amethyst',mode:'auto',dir:'c',filter:'all',q:'',open:new Set(),rel:0,build:null,from:'feed',inst:0,fam:'',recent:12,rfilter:'all'};
 const save=()=>{try{localStorage.setItem('sofa-proto',JSON.stringify({pal:ui.pal,mode:ui.mode,defer:ui.myDefer}))}catch(e){}};
 // URLs use the version number on every platform: /macos/27/, /ios/27/, /visionos/2/
 const vslug=v=>{const m=String(v.name).match(/(\d+)\s*$/);return m?m[1]:slug(v.name)};
@@ -46,49 +46,7 @@ function applyTheme(){const b=document.body;b.dataset.pal=ui.pal;b.dataset.mode=
   const t=$('#mode-toggle');if(t){const next=b.dataset.mode==='dark'?'light':'dark';t.setAttribute('aria-label',`Switch to ${next} mode`);t.dataset.tip=`Switch to ${next} mode`}}
 function setDir(d){ui.dir=d;document.body.dataset.dir=d;for(const b of document.querySelectorAll('.dirs button'))b.setAttribute('aria-pressed',b.dataset.d===d);save()}
 
-/* Synthetic 27.3 wave for design testing; never written to data.json */
-const DEMO_DATE='2026-12-12';
-const DEMO={
-  macos:{n:'macOS Golden Gate 27.3',b:['26C60','26C7061','26C8062'],k:234,kev:3},
-  ios:{n:'iOS 27.3 and iPadOS 27.3',b:['24C65','24C8065'],k:118,kev:3},
-  safari:{n:'Safari 27.3',b:[],k:22,kev:1},
-  tvos:{n:'tvOS 27.3',b:['24K311'],k:41,kev:2},
-  watchos:{n:'watchOS 27.3',b:['24S309'],k:47,kev:2},
-  visionos:{n:'visionOS 27.3',b:['24N310'],k:64,kev:2}
-};
-const KEV_IDS=['CVE-2026-139901','CVE-2026-139902','CVE-2026-139903'];
-const KEV_INFO=[
-  {m:'WebKit',i:'Processing maliciously crafted web content may lead to arbitrary code execution',kp:'Apple WebKit'},
-  {m:'Kernel',i:'An app may be able to gain kernel privileges',kp:'Apple Multiple Products'},
-  {m:'ImageIO',i:'Processing a maliciously crafted image may lead to memory corruption',kp:'Apple Multiple Products'}];
-const COMPONENTS=['WebKit','Kernel','ImageIO','CoreMedia','Safari','AppleMobileFileIntegrity','Bluetooth','Spotlight','Mail','Shortcuts','CoreAudio','Sandbox','FaceTime','Photos','Wi-Fi','LaunchServices'];
-function withDemo(src){
-  const d=structuredClone(src);
-  const ids=Array.from({length:240},(_,i)=>'CVE-2026-'+(138001+i));
-  KEV_IDS.forEach((id,i)=>{d.cves[id]={m:KEV_INFO[i].m,i:KEV_INFO[i].i,e:true,a:i<2,de:'Synthetic demo entry for design testing.',kp:KEV_INFO[i].kp,ka:DEMO_DATE,kd:'2027-01-02'}});
-  ids.forEach((id,i)=>{d.cves[id]={m:COMPONENTS[i%COMPONENTS.length],i:'Synthetic demo vulnerability for design testing',de:'Not a real CVE.'}});
-  for(const p of d.platforms){
-    const cfg=DEMO[p.key], v=p.versions[0]; if(!cfg||!v)continue;
-    const kev=KEV_IDS.slice(0,cfg.kev), other=ids.slice(0,cfg.k-kev.length);
-    const prev=v.latest, gap=Math.round((pd(DEMO_DATE)-pd(prev.d))/DAY);
-    const plat=p.key==='ios'?'iOS':p.label;
-    const r={n:cfg.n,v:'27.3',d:DEMO_DATE,b:cfg.b,c:[...kev,...other].sort(),x:kev,k:cfg.k,g:gap,p:'critical',
-      s:`Contains ${kev.length} actively exploited ${kev.length===1?'vulnerability':'vulnerabilities'}`,
-      r:'Update immediately - actively exploited vulnerabilities',
-      t:`${plat} has been updated to version 27.3, released on December 12, 2026. This synthetic update addresses ${cfg.k} security issues (including ${kev.length} actively exploited) and is the most recent approved version. It comes ${gap} days after the previous release.`,
-      demo:true};
-    if(p.key==='macos')r.bd={'26C60':60,'26C7061':2,'26C8062':4};
-    v.rel.unshift(r); v.latest=r;
-  }
-  d.check=DEMO_DATE+'T08:00:00+00:00';
-  return d;
-}
-let D0;
-function applyDemo(){
-  D=ui.demo?withDemo(D0):D0;
-  $('#demo-banner').hidden=!ui.demo;
-  route();
-}
+function useData(j){D=j;route()}
 // Small original platform glyphs (not SF Symbols, whose license excludes the web). currentColor follows the theme.
 const PICON={
   macos:'<rect x="4" y="5" width="16" height="11" rx="1.6"/><path d="M2 19h20"/>',
@@ -568,15 +526,13 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy
   try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(err){b.textContent='Copy blocked'}
   setTimeout(()=>{b.textContent=b.dataset.label||'Copy URL'},1600)});
 for(const b of document.querySelectorAll('.dirs button'))b.onclick=()=>setDir(b.dataset.d);
-// synthetic 27.3 wave for design testing: only via ?demo=1, never remembered
-ui.demo=new URLSearchParams(location.search).get('demo')==='1';
 $('#pal-toggle').onclick=()=>{ui.pal=ui.pal==='cobalt'?'amethyst':'cobalt';applyTheme();save()};
 $('#mode-toggle').onclick=()=>{ui.mode=document.body.dataset.mode==='dark'?'light':'dark';applyTheme();save()};
 sysDark=matchMedia('(prefers-color-scheme: dark)');
 sysDark.addEventListener('change',applyTheme);
 applyTheme();
 setDir(ui.dir);
-fetch('/data.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{D0=j;const open=pendingCve&&!$('#cve').hidden?pendingCve:null;applyDemo();if(open)showCve(open)}).catch(()=>{/* keep the pre-rendered page */});
+fetch('/data.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{const open=pendingCve&&!$('#cve').hidden?pendingCve:null;useData(j);if(open)showCve(open)}).catch(()=>{/* keep the pre-rendered page */});
 }
 
 /* Build time (Astro): render a page from the feed snapshot */
