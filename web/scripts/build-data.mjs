@@ -239,6 +239,12 @@ function appleExploited(r) {
 // Compact release; with refs, also keep device lists (latest releases only). With small,
 // keep the device lists of builds narrower than the release's widest build
 // (hardware-specific builds), so every release can name the devices they are for.
+// A release newer than the feed's Latest: a different version, released later.
+function newerThanLatest(r, latest) {
+  return get(r, 'ProductVersion') !== get(latest, 'ProductVersion')
+    && (get(r, 'ReleaseDate') || '').slice(0, 10) > (get(latest, 'ReleaseDate') || '').slice(0, 10);
+}
+
 function release(r, used, { refs = null, small = null } = {}) {
   const summary = get(r, 'UpdateSummary') || {};
   const ids = Object.keys(get(r, 'CVEs') || {}).sort();
@@ -444,7 +450,11 @@ function build(feeds, gdmf) {
       const v = {
         name,
         latest: rel(ov.Latest, key, { refs }),
-        rel: (get(ov, 'SecurityReleases') || []).map((r, i) => rel(r, key, { newest: i === 0, small: refs })),
+        // a newer release than Latest that only some devices get (e.g. iOS 26.7.4 for 14 iPads)
+        // keeps its full device lists, so the page can name them
+        rel: (get(ov, 'SecurityReleases') || []).map((r, i) => (i === 0 && newerThanLatest(r, ov.Latest)
+          ? rel(r, key, { newest: true, refs })
+          : rel(r, key, { newest: i === 0, small: refs }))),
       };
       const exp = get(ov.Latest, 'ExpirationDate');
       if (truthy(exp)) v.exp = exp;

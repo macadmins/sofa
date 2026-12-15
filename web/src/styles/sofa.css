@@ -480,6 +480,23 @@ body[data-dir=c] .stops div{padding:12px 16px}
 .ro-next.mine{color:var(--ink);font-weight:500}
 .ro-next.mine b{color:var(--acc)}
 .ro-hint{margin:6px 0 0;font-size:13px;color:var(--mute)}
+.ro-newer{display:flex;align-items:flex-start;gap:12px;width:fit-content;max-width:100%;margin:2px 0 8px;padding:9px 14px;border-radius:10px;background:color-mix(in srgb,var(--acc) 9%,var(--bg));font-size:15px;line-height:1.4;color:var(--ink)}
+.ro-newer>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.ro-newer i{flex:none;margin-top:7px;width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.ro-newer span{color:var(--soft)}
+.ro-newer b{color:var(--ink);font-weight:700}
+.ro-newer .link{font-size:15px;font-weight:600;color:var(--acc);text-decoration:none}
+.ro-newer .link:hover{text-decoration:underline}
+.rel-devs{border:1px solid var(--rule);border-radius:10px;padding:0 14px}
+/* a fold inside a history entry: undo the entry's own summary grid and +/- */
+.hist .rel-devs>summary{display:flex;align-items:center;gap:8px;padding:11px 0;font-size:14px;font-weight:600}
+.hist .rel-devs>summary::after{margin-left:auto;font-size:18px;font-weight:400}
+.hist .rel-devs:not([open])>summary::after{content:"+"}
+.hist .rel-devs[open]>summary::after{content:"−"}
+.rel-devs[open]{padding-bottom:12px}
+.rel-devs>summary em{font-style:normal;font-weight:600;font-size:12px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--acc) 12%,var(--bg));color:var(--acc)}
+.rel-models{max-height:none}
+.rel-csv{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px}
 .ro-hint a{color:var(--acc);font-weight:500;text-decoration:none}
 .ro-hint a:hover{text-decoration:underline}
 .pl-mine{font-size:13px;color:var(--mute)}
