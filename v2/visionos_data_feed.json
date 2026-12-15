@@ -3,7 +3,7 @@
   "OSName": "visionOS",
   "Version": "2.0",
   "UpdateHash": "611108a08b8fa8938e79f11f114c8dc043111ad82f02d7bd93b039ed1edf48f5",
-  "LastCheck": "2026-12-15T11:36:17.921544317+00:00",
+  "LastCheck": "2026-12-15T12:44:07.245377784+00:00",
   "OSVersions": [
     {
       "OSVersion": "visionOS 27",
@@ -2412,7 +2412,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-15T06:49:44.737823653Z"
+      "Retrieved": "2026-12-15T12:44:06.462530890Z"
     },
     "KEV": {
       "Layer": 2,
@@ -2717,6 +2717,16 @@
         "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
+    "CVE-2026-112419": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112423": {
       "Exploited": false,
       "Apple": {
@@ -2747,6 +2757,16 @@
         "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
+    "CVE-2026-112435": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected process termination",
+        "Description": "An integer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112446": {
       "Exploited": false,
       "Apple": {
@@ -2765,6 +2785,26 @@
         "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
         "Description": "An integer overflow was addressed with improved input validation.",
         "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112450": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
+    "CVE-2026-112452": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112454": {
@@ -2795,6 +2835,16 @@
         "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
         "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112463": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112464": {
@@ -2907,6 +2957,16 @@
         "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
+    "CVE-2026-112490": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An attacker on the local network may be able to cause a denial-of-service",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112491": {
       "Exploited": false,
       "Apple": {
@@ -2997,6 +3057,16 @@
         "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
+    "CVE-2026-112549": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112559": {
       "Exploited": false,
       "Apple": {
@@ -3075,6 +3145,16 @@
         "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
         "Description": "A memory initialization issue was addressed with improved memory handling.",
         "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112573": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "GlobalPreferences",
+        "Impact": "An app may be able to identify what other apps a user has installed",
+        "Description": "A privacy issue was addressed with improved handling of user preferences.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112576": {
@@ -3567,6 +3647,16 @@
         "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
+    "CVE-2026-112694": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112695": {
       "Exploited": false,
       "Apple": {
@@ -3607,6 +3697,16 @@
         "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
+    "CVE-2026-112702": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A type confusion issue was addressed with improved checks.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112706": {
       "Exploited": false,
       "Apple": {
@@ -3635,6 +3735,16 @@
         "Impact": "Processing a maliciously crafted USD file may lead to unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+      }
+    },
+    "CVE-2026-113894": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-113896": {
@@ -4607,6 +4717,16 @@
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
       }
     },
+    "CVE-2026-132527": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Mail",
+        "Impact": "The sender of an email may be able to determine the IP address of the recipient",
+        "Description": "An authorization issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
     "CVE-2026-132528": {
       "Exploited": false,
       "Apple": {
@@ -5562,6 +5682,16 @@
         "Impact": "A buffer overflow may result in memory corruption and unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
         "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65387": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "AppleFSCompression",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "An out-of-bounds read issue existed that led to the disclosure of kernel memory. This was addressed with improved input validation.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-65390": {
@@ -6632,6 +6762,16 @@
         "Impact": "Processing a maliciously crafted image may lead to unexpected process termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
         "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86980": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in physical proximity may be able to corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-86986": {

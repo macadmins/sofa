@@ -3,7 +3,7 @@
   "OSName": "tvOS",
   "Version": "2.0",
   "UpdateHash": "1588686d144f3b512a12ca1170908bb73cd5a0e65d02b9211e29be992b7e7820",
-  "LastCheck": "2026-12-15T11:36:17.804169326+00:00",
+  "LastCheck": "2026-12-15T12:44:07.143716781+00:00",
   "OSVersions": [
     {
       "OSVersion": "tvOS 27",
@@ -1321,7 +1321,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-15T06:49:44.737823653Z"
+      "Retrieved": "2026-12-15T12:44:06.462530890Z"
     },
     "KEV": {
       "Layer": 2,
@@ -1431,6 +1431,16 @@
         "AvailableFor": "Apple TV 4K 2nd generation and later"
       }
     },
+    "CVE-2026-112419": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112425": {
       "Exploited": false,
       "Apple": {
@@ -1451,6 +1461,16 @@
         "AvailableFor": "Apple TV 4K 2nd generation and later"
       }
     },
+    "CVE-2026-112435": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected process termination",
+        "Description": "An integer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112446": {
       "Exploited": false,
       "Apple": {
@@ -1459,6 +1479,16 @@
         "Impact": "An app may be able to access sensitive user data",
         "Description": "This issue was addressed with additional entitlement checks.",
         "AvailableFor": "Apple TV 4K 2nd generation and later"
+      }
+    },
+    "CVE-2026-112450": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112454": {
@@ -1489,6 +1519,16 @@
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "A race condition was addressed with improved state handling.",
         "AvailableFor": "Apple TV 4K 2nd generation and later"
+      }
+    },
+    "CVE-2026-112463": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112464": {
@@ -1579,6 +1619,16 @@
         "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
         "Description": "The issue was addressed with improved memory handling.",
         "AvailableFor": "Apple TV 4K 2nd generation and later"
+      }
+    },
+    "CVE-2026-112490": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An attacker on the local network may be able to cause a denial-of-service",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112491": {
@@ -1969,6 +2019,16 @@
         "Impact": "An app may be able to access sensitive user data",
         "Description": "This issue was addressed with additional entitlement checks.",
         "AvailableFor": "Apple TV 4K 2nd generation and later"
+      }
+    },
+    "CVE-2026-112694": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112697": {
@@ -3268,6 +3328,16 @@
         "AvailableFor": "Apple TV 4K 2nd generation and later"
       }
     },
+    "CVE-2026-65387": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "AppleFSCompression",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "An out-of-bounds read issue existed that led to the disclosure of kernel memory. This was addressed with improved input validation.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-65390": {
       "Exploited": false,
       "Apple": {
@@ -4016,6 +4086,16 @@
         "Impact": "An app may be able to access sensitive user data",
         "Description": "This issue was addressed with improved checks.",
         "AvailableFor": "Apple TV 4K 2nd generation and later"
+      }
+    },
+    "CVE-2026-86980": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in physical proximity may be able to corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-86985": {

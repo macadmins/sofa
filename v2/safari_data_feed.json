@@ -797,7 +797,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-15T06:49:44.737823653Z"
+      "Retrieved": "2026-12-15T12:44:06.462530890Z"
     },
     "KEV": {
       "Layer": 2,
@@ -1148,6 +1148,16 @@
         "AvailableFor": "macOS Sequoia and macOS Tahoe"
       }
     },
+    "CVE-2026-112702": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A type confusion issue was addressed with improved checks.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-113897": {
       "Exploited": false,
       "Apple": {
@@ -1226,6 +1236,26 @@
         "KnownRansomwareCampaignUse": "Unknown",
         "VendorProject": "Google",
         "Product": "Chromium"
+      }
+    },
+    "CVE-2026-132361": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "WebKit",
+        "Impact": "An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication",
+        "Description": "The issue was addressed with improved memory protection.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132374": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Safari Downloads",
+        "Impact": "An app may bypass Gatekeeper checks",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132406": {

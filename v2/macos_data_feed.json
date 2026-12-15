@@ -2,7 +2,7 @@
   "SchemaVersion": "2026.11.15.1",
   "Version": "2.0",
   "UpdateHash": "abc484ac1c378b6ac60779342f8a712158e596e39c5018ef0e3ee48be56af839",
-  "LastCheck": "2026-12-15T11:36:17.615863609+00:00",
+  "LastCheck": "2026-12-15T12:44:06.969704992+00:00",
   "OSVersions": [
     {
       "OSVersion": "Golden Gate 27",
@@ -18,6 +18,17 @@
         "ExpirationDate": "2027-03-15",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/150143",
+        "Advisory": {
+          "ID": "APPLE-SA-150143",
+          "Number": "150143",
+          "URL": "https://support.apple.com/en-us/150143",
+          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150143.json",
+          "Severity": "Medium",
+          "Revision": "1",
+          "Updated": "2026-12-14T00:00:00Z",
+          "AvailableFor": "macOS Golden Gate",
+          "Source": "Apple"
+        },
         "SecurityInfoContext": "macOS Golden Gate has been updated to version 27.3, released on December 14, 2026. This update addresses 268 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version. This update comes 35 days after the previous release.",
         "SupportedDevices": [
           "J180dAP",
@@ -469,6 +480,17 @@
           "ExpirationDate": "2027-03-15",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/150143",
+          "Advisory": {
+            "ID": "APPLE-SA-150143",
+            "Number": "150143",
+            "URL": "https://support.apple.com/en-us/150143",
+            "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150143.json",
+            "Severity": "Medium",
+            "Revision": "1",
+            "Updated": "2026-12-14T00:00:00Z",
+            "AvailableFor": "macOS Golden Gate",
+            "Source": "Apple"
+          },
           "SecurityInfoContext": "macOS has been updated to version 27.3, released on December 14, 2026. This update addresses 268 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
           "CVEs": {
             "CVE-2026-112411": {},
@@ -20391,7 +20413,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-15T06:49:44.737823653Z"
+      "Retrieved": "2026-12-15T12:44:06.462530890Z"
     },
     "KEV": {
       "Layer": 2,
@@ -21278,11 +21300,11 @@
     "CVE-2026-112411": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Compression",
         "Impact": "An app may be able to disclose kernel memory",
         "Description": "A memory initialization issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-112413": {
@@ -21323,6 +21345,16 @@
         "Impact": "Processing a maliciously crafted video file may lead to unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
         "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112419": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112421": {
@@ -21425,6 +21457,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112435": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected process termination",
+        "Description": "An integer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112437": {
       "Exploited": false,
       "Apple": {
@@ -21515,6 +21557,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112450": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112451": {
       "Exploited": false,
       "Apple": {
@@ -21523,6 +21575,16 @@
         "Impact": "A remote attacker may be able to cause a denial-of-service or disclose process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
         "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112452": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112453": {
@@ -21603,6 +21665,16 @@
         "Impact": "A malicious application may be able to bypass Privacy preferences",
         "Description": "A permissions issue was addressed with additional restrictions.",
         "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112463": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112464": {
@@ -21833,6 +21905,16 @@
         "Impact": "Processing a maliciously crafted image may corrupt process memory",
         "Description": "A buffer overflow issue was addressed with improved memory handling.",
         "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112490": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An attacker on the local network may be able to cause a denial-of-service",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-112491": {
@@ -22315,6 +22397,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112549": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112550": {
       "Exploited": false,
       "Apple": {
@@ -22525,6 +22617,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112573": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "GlobalPreferences",
+        "Impact": "An app may be able to identify what other apps a user has installed",
+        "Description": "A privacy issue was addressed with improved handling of user preferences.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112575": {
       "Exploited": false,
       "Apple": {
@@ -22555,6 +22657,136 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112578": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOKit",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112579": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CUPS",
+        "Impact": "Adding a malicious printer on the local network may lead to arbitrary code execution",
+        "Description": "An injection issue was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112580": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Mail",
+        "Impact": "A remote attacker may be able to cause a denial-of-service",
+        "Description": "A denial-of-service issue was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112581": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112583": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOGPUFamily",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112584": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112586": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Xsan",
+        "Impact": "Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112587": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Xsan",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112588": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112589": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "StorageKit",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A race condition was addressed with improved handling of symbolic links.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112590": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Heimdal",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "A race condition was addressed with improved locking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112591": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Bluetooth",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A type confusion issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112592": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Bluetooth",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
     "CVE-2026-112593": {
       "Exploited": false,
       "Apple": {
@@ -22582,6 +22814,16 @@
         "Component": "HomeKit",
         "Impact": "Processing a maliciously crafted video file may lead to unexpected system termination",
         "Description": "An integer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-112597": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Remote Control",
+        "Impact": "An unprivileged user may be able to cause unexpected system termination or corrupt daemon memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
         "AvailableFor": "macOS Golden Gate"
       }
     },
@@ -23085,6 +23327,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112674": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Power Services",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112675": {
       "Exploited": false,
       "Apple": {
@@ -23235,6 +23487,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112694": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112695": {
       "Exploited": false,
       "Apple": {
@@ -23285,6 +23547,16 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-112702": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A type confusion issue was addressed with improved checks.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
     "CVE-2026-112704": {
       "Exploited": false,
       "Apple": {
@@ -23318,21 +23590,111 @@
     "CVE-2026-113882": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "ImageIO",
         "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113884": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Bluetooth",
+        "Impact": "An attacker in physical proximity may be able to read unauthorized files",
+        "Description": "A path handling issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113885": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Time Machine",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "This issue was addressed with improved handling of symlinks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113887": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Notes",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with improved access restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113888": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "exFAT",
+        "Impact": "An unprivileged user may be able to read restricted kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113889": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "exFAT",
+        "Impact": "Processing a maliciously crafted ExFAT volume may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113890": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOKit SCSI",
+        "Impact": "Inserting a USB device that sends invalid messages may cause a kernel panic",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113891": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "libresolv",
+        "Impact": "An attacker on the local network may be able to cause unexpected system termination or corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113892": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOGPUFamily",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113893": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing a maliciously crafted USD file may lead to unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113894": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-113896": {
@@ -23475,74 +23837,134 @@
         "AvailableFor": "macOS Golden Gate"
       }
     },
+    "CVE-2026-113916": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CoreMedia",
+        "Impact": "Processing a maliciously crafted video file may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113917": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Performance Trace",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113918": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Apple Neural Engine",
+        "Impact": "An attacker may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
     "CVE-2026-113920": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreAudio",
         "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
         "Description": "The issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113921": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113923": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Apple Neural Engine",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113925": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Bluetooth",
         "Impact": "An attacker on the local network may cause an unexpected app termination",
         "Description": "A type confusion issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113926": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication",
         "Description": "The issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113927": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "IOHIDFamily",
         "Impact": "An app may be able to leak sensitive kernel state",
         "Description": "This issue was addressed with improved redaction of sensitive information.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113928": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "APFS",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "An out-of-bounds write was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113929": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "syslog",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113930": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CFNetwork",
+        "Impact": "An app may be able to modify system trust settings",
+        "Description": "A logic issue was addressed with improved state management and signature verification.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113931": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "mDNSResponder",
         "Impact": "Processing a maliciously crafted network packet may result in disclosure of process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113934": {
@@ -23728,11 +24150,11 @@
     "CVE-2026-113959": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113960": {
@@ -23758,11 +24180,11 @@
     "CVE-2026-113962": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "RealityKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113964": {
@@ -23818,61 +24240,231 @@
     "CVE-2026-113973": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "SceneKit",
         "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113974": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113975": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "SceneKit",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113977": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "SceneKit",
         "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113988": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "WindowServer",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113990": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted file may lead to arbitrary code execution",
+        "Description": "This issue was addressed with improved access restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113992": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Messages",
+        "Impact": "Processing a maliciously crafted file may lead to arbitrary javascript code execution",
+        "Description": "An injection issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113993": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "NSOpenPanel",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113996": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Setup Assistant",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "This issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-113998": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "HFS",
+        "Impact": "Processing a maliciously crafted disk image may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-113999": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing a maliciously crafted USD file may lead to unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-114001": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreGraphics",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114002": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "PackageKit",
+        "Impact": "An app may be able to modify protected parts of the file system",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114003": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "PackageKit",
+        "Impact": "An attacker may gain access to protected parts of the file system",
+        "Description": "A logic issue was addressed with improved restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114006": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOMobileFrameBuffer",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114007": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Local Authentication",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114008": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOSurfaceAccelerator",
+        "Impact": "An app may be able to leak sensitive kernel state",
+        "Description": "A race condition was addressed with improved locking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114009": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "xar",
+        "Impact": "Processing a maliciously crafted file may lead to heap corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114013": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "SMB",
+        "Impact": "An app may be able to break out of its sandbox",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114014": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Screen Sharing",
+        "Impact": "Connecting to a malicious VNC server may lead to unexpected app termination or heap corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-114016": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Storage",
         "Impact": "An app may be able to access user-sensitive data",
         "Description": "A permissions issue was addressed with additional restrictions.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114017": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "LoginWindow",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "An authentication issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-114018": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Unmount Assistant",
+        "Impact": "An app may be able to disclose process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-125350": {
@@ -23881,11 +24473,11 @@
         "KEV"
       ],
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "libxslt",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A double free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       },
       "KEV": {
         "DateAdded": "2026-11-10",
@@ -23895,454 +24487,1134 @@
         "Product": "Chromium"
       }
     },
+    "CVE-2026-132288": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "SMB",
+        "Impact": "An app may bypass Gatekeeper checks",
+        "Description": "A file quarantine bypass was addressed with additional checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132289": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "DesktopServices",
+        "Impact": "A maliciously crafted ZIP archive may bypass Gatekeeper checks",
+        "Description": "A file quarantine bypass was addressed with additional checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132292": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Remote Management",
+        "Impact": "A remote attacker may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds write issue was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132298": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "DesktopServices",
+        "Impact": "An app may bypass Gatekeeper checks",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132301": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Music",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132304": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CFNetwork",
+        "Impact": "A malicious app may be able to break out of its sandbox",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
     "CVE-2026-132305": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "RealityKit",
         "Impact": "Processing a maliciously crafted USD file may lead to an out-of-bounds write",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132306": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "AirPort",
+        "Impact": "An app may be able to overwrite arbitrary files",
+        "Description": "This issue was addressed with improved handling of symlinks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132307": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "AppleDouble",
+        "Impact": "An app may be able to break out of its sandbox",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132308": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Foundation",
+        "Impact": "An app may be able to access protected user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132309": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Keychain Access",
+        "Impact": "A local attacker may gain access to Keychain items",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132312": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "HFS",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132313": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132314": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132316": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Model I/O",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132317": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Shortcuts",
+        "Impact": "An app may be able to capture a user's screen",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132318": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Model I/O",
+        "Impact": "A remote attacker may be able to cause unexpected application termination or heap corruption",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132320": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "PackageKit",
+        "Impact": "An app may be able to modify protected parts of the file system",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132322": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "HFS",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132323": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132324": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132325": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "cd9660",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132327": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Remote Management",
+        "Impact": "A remote attacker may be able to cause unexpected app termination or heap corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132330": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132331": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "sysdiagnose",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "This issue was addressed with improved handling of symlinks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132332": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Disk Images",
+        "Impact": "Mounting a maliciously crafted disk image may lead to disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132333": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132334": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132335": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Spotlight",
+        "Impact": "A malicious app may be able to break out of its sandbox",
+        "Description": "A parsing issue in the handling of directory paths was addressed with improved path validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132336": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "A local user may be able to cause unexpected system termination or read kernel memory",
+        "Description": "An out-of-bounds access issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132337": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Audio",
+        "Impact": "An app may be able to break out of its sandbox",
+        "Description": "An issue existed within the path validation logic for symlinks. This issue was addressed with improved path sanitization.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132338": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Mail",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An access issue was addressed with improved access restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132339": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Model I/O",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132342": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "NSOpenPanel",
+        "Impact": "An app may be able to read and write files outside of its sandbox",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132343": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132344": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "IOGPUFamily",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132346": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Spotlight",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132348": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132349": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Audio",
         "Impact": "Processing a maliciously crafted audio file may disclose restricted memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132350": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Audio",
         "Impact": "An app may be able to disclose process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132352": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kerberos",
+        "Impact": "An attacker may be able to elevate their privileges",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132353": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "NSOpenPanel",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A parsing issue in the handling of directory paths was addressed with improved path validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132354": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Disk Utility",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132355": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Virtualization",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132356": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "DiskArbitration",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132357": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "HFS",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132358": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Wallpaper",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132360": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Spotlight",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "A parsing issue in the handling of directory paths was addressed with improved path validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132361": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "WebKit",
+        "Impact": "An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication",
+        "Description": "The issue was addressed with improved memory protection.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132362": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Image Capture",
+        "Impact": "An app may be able to break out of its sandbox",
+        "Description": "A logic issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132364": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "AppleRAID",
+        "Impact": "Mounting a malicious disk image may cause unexpected system termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132365": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Xsan",
+        "Impact": "A remote attacker may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132366": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132367": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A memory corruption issue was addressed with improved memory handling.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132368": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132369": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AppleMobileFileIntegrity",
         "Impact": "An app may be able to gain elevated privileges",
         "Description": "A logic issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132370": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "LaunchServices",
+        "Impact": "An app may be able to bypass Gatekeeper checks",
+        "Description": "A path handling issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132374": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Safari Downloads",
+        "Impact": "An app may bypass Gatekeeper checks",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132375": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Virtualization",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132382": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Siri",
         "Impact": "An app may be able to modify protected parts of the file system",
         "Description": "A path handling issue was addressed with improved validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132386": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "SceneKit",
         "Impact": "An app may be able to cause a denial-of-service",
         "Description": "A buffer overflow was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132387": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "mBoot",
+        "Impact": "An attacker with physical access to a locked device may be able to view sensitive user information",
+        "Description": "The issue was addressed with improved data deletion.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
+    "CVE-2026-132399": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Icons",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132400": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreUI",
         "Impact": "Parsing a maliciously crafted file may lead to an unexpected app termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132401": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreUI",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132402": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Storage",
         "Impact": "An app may be able to access sensitive user data",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132403": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreUI",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
         "Description": "An out-of-bounds write was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132404": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "App Store",
         "Impact": "Processing maliciously crafted web content may lead to unexpected behavior",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132405": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "CoreMedia",
+        "Impact": "Processing a maliciously crafted movie may result in the disclosure of process memory",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-132406": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "This issue was addressed through improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132407": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Siri",
+        "Impact": "An app may be able to access protected user data",
+        "Description": "A permissions issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132408": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132409": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "An app may be able to gain root privileges",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132410": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Analytics",
+        "Impact": "A malicious app may be able to break out of its sandbox",
+        "Description": "A parsing issue in the handling of directory paths was addressed with improved path validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132411": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to unexpected behavior",
         "Description": "A type confusion issue was addressed with improved state handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132414": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Compression",
+        "Impact": "An archive may be able to bypass Gatekeeper",
+        "Description": "A file quarantine bypass was addressed with additional checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132415": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132416": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "An app may be able to determine kernel memory layout",
         "Description": "A logic issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132418": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreMedia",
         "Impact": "An app may be able to cause unexpected process termination or disclose process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132420": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Spotlight",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with improved data access restriction.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132421": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Security",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
+        "Description": "An out-of-bounds write was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132424": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AppleJPEG",
         "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132426": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AppleJPEG",
         "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132427": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AppleJPEG",
         "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
         "Description": "A buffer overflow was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132429": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Crash Reporter",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "This issue was addressed with improved validation of symlinks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132430": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Software Update",
         "Impact": "An app may be able to modify protected parts of the file system",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132434": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Pro Res",
         "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
         "Description": "An out-of-bounds write was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132436": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132437": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Photos Storage",
         "Impact": "An app may be able to bypass certain Privacy preferences",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132438": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreAudio",
         "Impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132439": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "A race condition was addressed with improved locking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132441": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Game Center",
         "Impact": "An app may be able to access sensitive user data",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132442": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "ImageIO",
         "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132443": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "iCloud",
         "Impact": "An app may be able to access sensitive user data",
         "Description": "This issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132444": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "ReplayKit",
+        "Impact": "An app may be able to capture a user's screen",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132445": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Game Center",
         "Impact": "An app may be able to access sensitive user data",
         "Description": "An issue in code signature validation was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132447": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "rapportd",
         "Impact": "An attacker on the local network may be able to cause unexpected system termination or corrupt process memory",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132448": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Bluetooth",
+        "Impact": "An app may gain unauthorized access to Bluetooth",
+        "Description": "This issue was addressed with improved checks to prevent unauthorized actions.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132450": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Shortcuts",
         "Impact": "A shortcut may be able to use sensitive data with certain actions without prompting the user",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132452": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit Process Model",
         "Impact": "Processing maliciously crafted web content may disclose sensitive user information",
         "Description": "A logic issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132453": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "rsync",
+        "Impact": "A remote attacker may be able to overwrite existing files",
+        "Description": "This issue was addressed with improved validation of symlinks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132454": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "APFS",
+        "Impact": "Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132456": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Focus",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A logging issue was addressed with improved data redaction.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132457": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Crash Reporter",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132458": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Notifications",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved entitlement checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132459": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "ColorSync",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132460": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "A remote attacker may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "An integer underflow was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132463": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "A remote attacker may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "A double free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132464": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Bluetooth",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132465": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Apple Neural Engine",
         "Impact": "An app may be able to cause unexpected system termination",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132466": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "FaceTime",
         "Impact": "A malicious app may be able to break out of its sandbox",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132467": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreAccessories",
         "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
         "Description": "A heap buffer overflow was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132470": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Compression",
         "Impact": "An app may be able to disclose kernel memory",
         "Description": "A memory initialization issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132471": {
@@ -24355,504 +25627,834 @@
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
       }
     },
+    "CVE-2026-132473": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "OpenSSH",
+        "Impact": "A remote attacker may be able to cause arbitrary code execution",
+        "Description": "A path handling issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132474": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Feedback Assistant",
+        "Impact": "Authentication credentials may be sent to a server on another origin",
+        "Description": "A configuration issue was addressed with additional restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132477": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Remote Management",
+        "Impact": "An attacker on the network may be able to authenticate to Remote Management without valid credentials",
+        "Description": "An authentication issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132480": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "LibreSSL",
+        "Impact": "An attacker in a privileged network position may intercept SSL/TLS connections",
+        "Description": "A certificate validation issue was addressed with improved certificate validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
     "CVE-2026-132483": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Compute Graph",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
         "Description": "An out-of-bounds write was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132484": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CoreServices",
+        "Impact": "An app may bypass Gatekeeper checks",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132485": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AVEVideoEncoder",
         "Impact": "An app may be able to cause unexpected system termination",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132486": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "libxpc",
+        "Impact": "A malicious app may be able to break out of its sandbox",
+        "Description": "A parsing issue in the handling of directory paths was addressed with improved path validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132487": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Xsan",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132488": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Shortcuts",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132490": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AVEVideoEncoder",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132491": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Kernel",
+        "Impact": "Connecting to a malicious NFS server may lead to kernel memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132508": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Logging",
         "Impact": "An attacker may be able to cause unexpected system termination or read kernel memory",
         "Description": "A race condition was addressed with improved state handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132509": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132510": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "FaceTime",
         "Impact": "An app may be able to access sensitive user data",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132511": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreUI",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132512": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132513": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebRTC",
         "Impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
         "Description": "The issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132514": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
         "Description": "A type confusion issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132515": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A stack overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132517": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A type confusion issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132518": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132519": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132520": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit Storage",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132521": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit Storage",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132522": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132524": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "BOM",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory",
         "Description": "A memory corruption issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132525": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
         "Description": "A type confusion issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132526": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Wi-Fi",
         "Impact": "An attacker in physical proximity may be able to corrupt process memory",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132527": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Mail",
+        "Impact": "The sender of an email may be able to determine the IP address of the recipient",
+        "Description": "An authorization issue was addressed with improved validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132528": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A race condition was addressed with improved locking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132530": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "ImageIO",
         "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
         "Description": "A memory initialization issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132531": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreMedia Playback",
         "Impact": "Processing a maliciously crafted media file may lead to disclosure of process memory",
         "Description": "An uninitialized memory issue was addressed with improved memory initialization.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132533": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A stack overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132534": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "A remote attacker may be able to cause unexpected system termination",
         "Description": "A race condition was addressed with improved state handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132537": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132539": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreIO",
         "Impact": "A malicious USB device may be able to cause unexpected system termination or read kernel memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132542": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "GPUTools",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An access issue was addressed with additional sandbox restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132543": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "GPUTools",
+        "Impact": "Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution",
+        "Description": "An access issue was addressed with additional sandbox restrictions.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132544": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "GPUTools",
+        "Impact": "Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution",
+        "Description": "An access issue was addressed with additional sandbox restrictions.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132546": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "ImageIO",
         "Impact": "A remote attacker may be able to cause unexpected app termination",
         "Description": "This issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132549": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "BOM",
         "Impact": "Extracting a maliciously crafted archive may lead to unexpected modification of file permissions",
         "Description": "A permissions issue was addressed with improved path validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132551": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "A remote attacker may be able to cause a denial-of-service",
         "Description": "A memory corruption issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132552": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "A remote attacker may be able to cause a denial-of-service",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132553": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "An app may be able to cause a denial-of-service",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132554": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "App Store",
+        "Impact": "An app may be able to elevate privileges",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132555": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "IOThunderboltFamily",
         "Impact": "An app may be able to cause unexpected system termination",
         "Description": "A use after free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-132556": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CUPS",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "A buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-132557": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "SMB",
         "Impact": "An app may be able to cause unexpected system termination or read kernel memory",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145375": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "DesktopServices",
+        "Impact": "A malicious app may be able to delete files for which it does not have privileges",
+        "Description": "A race condition was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145376": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "APFS",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145377": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145378": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "fsck_msdos",
+        "Impact": "Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145379": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145380": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145381": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Remote Management",
+        "Impact": "An app may be able to gain root privileges",
+        "Description": "An authentication issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145383": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Wi-Fi",
+        "Impact": "An app may be able to read sensitive location information",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145385": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Apple Software Restore",
+        "Impact": "A malicious app may be able to break out of its sandbox",
+        "Description": "A buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145386": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AppKit",
         "Impact": "An app may be able to access sensitive user data",
         "Description": "A logic issue was addressed with improved file handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145387": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "SMB",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145389": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Xsan",
+        "Impact": "Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145390": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "udf",
+        "Impact": "Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145391": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "HFS",
+        "Impact": "A local user may be able to cause unexpected system termination or read kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145392": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "HFS",
+        "Impact": "Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds access issue was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145393": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "CUPS",
+        "Impact": "A remote user may cause an unexpected app termination or arbitrary code execution",
+        "Description": "A validation issue was addressed with improved input sanitization.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145396": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Secure Exclaves",
         "Impact": "An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections",
         "Description": "An integer overflow was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145397": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145398": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreGraphics",
         "Impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145400": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreMedia",
         "Impact": "Processing a maliciously crafted media file may lead to disclosure of process memory",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145401": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "BackBoardServices",
         "Impact": "An unprivileged app may be able to log keystrokes in other apps including those using secure input mode",
         "Description": "A logic issue was addressed with improved validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145402": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Secure Exclaves",
         "Impact": "An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections",
         "Description": "A memory corruption issue was addressed with improved memory handling.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145403": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Kernel",
         "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145404": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A type confusion issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145405": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145406": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "An app may be able to read sensitive location information",
         "Description": "This issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145407": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145409": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145410": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "A use-after-free issue was addressed with improved memory management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145411": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "MediaRemote",
+        "Impact": "A sandboxed app may be able to access the System Keychain",
+        "Description": "An authorization issue was addressed with improved entitlement checks.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145412": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "ColorSync",
+        "Impact": "Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145415": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "BOM",
+        "Impact": "Processing a maliciously crafted file may lead to heap corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved input validation.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145416": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "Maliciously crafted web content may violate iframe sandboxing policy",
         "Description": "A logic issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145417": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Spotlight",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional sandbox restrictions.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145419": {
@@ -24865,84 +26467,104 @@
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
       }
     },
+    "CVE-2026-145420": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "libcryptex",
+        "Impact": "An app may be able to cause unexpected process termination or disclose process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
     "CVE-2026-145421": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Secure Exclaves",
         "Impact": "An attacker may be able to elevate their privileges",
         "Description": "A permissions issue was addressed with additional restrictions.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145424": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "WebKit",
         "Impact": "A malicious website may exfiltrate data cross-origin",
         "Description": "A cross-origin issue was addressed with improved tracking of security origins.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145426": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AVEVideoEncoder",
         "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
         "Description": "An out-of-bounds write issue was addressed with improved input validation.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145427": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Audio",
         "Impact": "Processing a maliciously crafted audio file may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145430": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "Model I/O",
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
         "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145436": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreAnimation",
         "Impact": "An app may be able to capture a user's screen",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145439": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "CoreSpeech",
         "Impact": "An app may be able to bypass Privacy preferences",
         "Description": "An authorization issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-145441": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150141",
+        "Advisory": "APPLE-SA-150143",
         "Component": "AppleAVD",
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-145442": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150143",
+        "Component": "Security",
+        "Impact": "An app may bypass Gatekeeper checks",
+        "Description": "The issue was addressed with improved checks.",
+        "AvailableFor": "macOS Golden Gate"
       }
     },
     "CVE-2026-20648": {
@@ -26200,6 +27822,16 @@
         "Impact": "A remote attacker may cause an unexpected process termination",
         "Description": "An out-of-bounds read issue was addressed with improved input validation.",
         "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2026-65387": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "AppleFSCompression",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "An out-of-bounds read issue existed that led to the disclosure of kernel memory. This was addressed with improved input validation.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-65390": {
@@ -28462,6 +30094,16 @@
         "Impact": "An app may be able to access sensitive user data",
         "Description": "A privacy issue was addressed with improved checks.",
         "AvailableFor": "MacBook Neo (2026), MacBook Air with Apple silicon (2020 and later), MacBook Pro with Apple silicon (2020 and later), iMac with Apple silicon (2021 and later), Mac mini with Apple silicon (2020 and later), Mac Studio (2022 and later), and Mac Pro with Apple silicon (2023)"
+      }
+    },
+    "CVE-2026-86980": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150142",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in physical proximity may be able to corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
       }
     },
     "CVE-2026-86981": {
