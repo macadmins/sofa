@@ -328,12 +328,15 @@ body[data-dir=c] .dbar i{border-radius:4px 4px 2px 2px}
 @media(max-width:900px){.sgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.schart{grid-column:1/-1}}
 @media(max-width:600px){.sgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sgrid>.sfig:nth-child(3){grid-column:1/-1}.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dbar span{display:none}}
 /* friendly GitHub invitation */
-.hero-gh-row{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:4px}
-.hero-gh-note{font-size:15px;color:var(--mute)}
-.hero-gh{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 6px 0 16px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:15px;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:border-color .15s,box-shadow .15s}
+.hero-gh-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:8px}
+body[data-dir] .hero .copy p.hero-start{margin:-14px 0 0;font-size:15px;line-height:1.55;letter-spacing:normal;color:var(--mute)}
+.hero-start a{color:var(--acc);font-weight:500;text-decoration:none;white-space:nowrap}
+.hero-start a:hover{text-decoration:underline}
+.hero-gh-note{font-size:15px;line-height:1.55;color:var(--mute)}
+.hero-gh{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 4px 0 12px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:border-color .15s,box-shadow .15s}
 .hero-gh:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--rule));box-shadow:0 2px 10px color-mix(in srgb,var(--acc) 18%,transparent)}
-.hero-gh svg{width:18px;height:18px}
-.hero-gh-count{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;background:color-mix(in srgb,var(--acc) 12%,var(--bg));color:var(--acc);font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.hero-gh svg{width:15px;height:15px}
+.hero-gh-count{display:inline-flex;align-items:center;min-height:26px;padding:0 9px;border-radius:999px;background:color-mix(in srgb,var(--acc) 12%,var(--bg));color:var(--acc);font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
 /* synthetic demo switch */
 .demo-banner{position:relative;z-index:4;padding:10px clamp(16px,4vw,64px);background:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--acc) 14%,var(--bg)) 0 12px,color-mix(in srgb,var(--acc) 8%,var(--bg)) 12px 24px);border-bottom:1px solid color-mix(in srgb,var(--acc) 35%,var(--rule));font-size:14px;font-weight:600;text-align:center}
 .demo-banner[hidden]{display:none}
@@ -776,8 +779,6 @@ footer a{color:inherit}
 .start-cta{font-weight:600;text-decoration:none}
 .start-cta:hover{text-decoration:underline}
 @media(max-width:640px){.start-steps li{padding-left:44px}.start-steps li::before{width:30px;height:30px;font-size:14px}}
-.hero-gh-note a{color:var(--acc);font-weight:600;text-decoration:none;white-space:nowrap}
-.hero-gh-note a:hover{text-decoration:underline}
 .tour-btn{text-decoration:none;color:var(--ink);font-weight:600;box-shadow:0 2px 10px color-mix(in srgb,var(--ink) 10%,transparent)}
 .tour-btn span{background:color-mix(in srgb,var(--acc) 14%,var(--bg));color:var(--acc)}
 .tour-btn:hover{border-color:var(--acc)}
