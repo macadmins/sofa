@@ -65,7 +65,7 @@ const COMPONENTS=['WebKit','Kernel','ImageIO','CoreMedia','Safari','AppleMobileF
 function withDemo(src){
   const d=structuredClone(src);
   const ids=Array.from({length:240},(_,i)=>'CVE-2026-'+(138001+i));
-  KEV_IDS.forEach((id,i)=>{d.cves[id]={m:KEV_INFO[i].m,i:KEV_INFO[i].i,e:true,de:'Synthetic demo entry for design testing.',kp:KEV_INFO[i].kp,ka:DEMO_DATE,kd:'2027-01-02'}});
+  KEV_IDS.forEach((id,i)=>{d.cves[id]={m:KEV_INFO[i].m,i:KEV_INFO[i].i,e:true,a:i<2,de:'Synthetic demo entry for design testing.',kp:KEV_INFO[i].kp,ka:DEMO_DATE,kd:'2027-01-02'}});
   ids.forEach((id,i)=>{d.cves[id]={m:COMPONENTS[i%COMPONENTS.length],i:'Synthetic demo vulnerability for design testing',de:'Not a real CVE.'}});
   for(const p of d.platforms){
     const cfg=DEMO[p.key], v=p.versions[0]; if(!cfg||!v)continue;
@@ -111,7 +111,13 @@ function route(){
   if(hit)detail(hit.p,hit.v);else{$('#app').innerHTML=overviewHTML();bindOverview()}
 }
 
-function kevTag(r){return r.x&&r.x.length?`<span class="kev">${r.x.length} KEV</span>`:'<span class="mute mono">—</span>'}
+// Exploited CVEs come in two kinds: Apple's advisory says "may have been actively exploited"
+// (cves[id].a, red), or only CISA's KEV catalog lists it, often third-party code (orange).
+const KEV_A='Apple: may have been actively exploited',KEV_O="CISA KEV only: Apple's advisory doesn't say exploited";
+const appleX=id=>!!(D&&D.cves&&D.cves[id]&&D.cves[id].a);
+function kevSplit(x){x=x||[];const a=x.filter(appleX).length;return [a,x.length-a]}
+function kevBadges(x){const [a,o]=kevSplit(x);return (a?`<span class="kev" title="${KEV_A}">${a} KEV</span>`:'')+(o?`<span class="kev kev-o" title="${esc(KEV_O)}">${o} KEV</span>`:'')}
+function kevTag(r){return r.x&&r.x.length?kevBadges(r.x):'<span class="mute mono">—</span>'}
 
 const ago=d=>{const n=Math.round((now()-pd(d))/DAY);return n<=0?'today':n===1?'yesterday':`${n} days ago`};
 const short=d=>{const t=new Date(pd(d)),y=t.getUTCFullYear();return `${MON[t.getUTCMonth()]} ${t.getUTCDate()}${y!==new Date(now()).getUTCFullYear()?`, ${y}`:''}`}; // year only when not this year
@@ -147,7 +153,7 @@ function statsSection(){
 }
 const allReleases=()=>D.platforms.flatMap(p=>p.versions.flatMap(v=>v.rel.map(r=>({p,v,r})))).sort((a,b)=>b.r.d.localeCompare(a.r.d));
 const rfilt=all=>all.filter(({r})=>ui.rfilter==='all'||(ui.rfilter==='x'?r.x&&r.x.length:r.k>0));
-function recentHTML(all){return rfilt(all).slice(0,ui.recent).map(({p,v,r})=>`<a class="item" href="${link(p,v)}"><span class="mono">${fd(pd(r.d))}</span><span><b>${esc(r.n)}</b> <span class="mute">· ${esc(r.k??0)} CVEs</span>${r.x&&r.x.length?` <span class="kev">${r.x.length} KEV</span>`:''}</span></a>`).join('')}
+function recentHTML(all){return rfilt(all).slice(0,ui.recent).map(({p,v,r})=>`<a class="item" href="${link(p,v)}"><span class="mono">${fd(pd(r.d))}</span><span><b>${esc(r.n)}</b> <span class="mute">· ${esc(r.k??0)} CVEs</span>${r.x&&r.x.length?` ${kevBadges(r.x)}`:''}</span></a>`).join('')}
 const COMMUNITY=[
   {t:'GitHub Repository',n:'macadmins/sofa',d:gh=>gh?`${gh.stars} stars • Open source`:'Open source',cta:'View on GitHub',u:'https://github.com/macadmins/sofa'},
   {t:'MacAdmins Slack',n:'#macadmins-opensource',d:()=>'Join the conversation',cta:'Open Slack',u:'https://macadmins.slack.com/'},
@@ -189,9 +195,9 @@ function overviewHTML(){
     </div>
     ${pulse}
   </div></section>
-  <div class="wrap gwrap"><nav class="gauges" aria-label="Latest per platform">${D.platforms.map(p=>{const v=p.versions[0],l=v.latest;return `<a href="${link(p,v)}"><small>${picon(p.key)}${esc(p.label)}</small><b>${esc(l.v)}</b><span class="g-when" title="${l.d?fd(pd(l.d)):''}">${l.d?ago(l.d):''}</span><span class="g-cves">${esc(l.k??0)} CVEs${l.x&&l.x.length?` <span class="kev">${l.x.length} KEV</span>`:''}</span></a>`}).join('')}</nav></div>
+  <div class="wrap gwrap"><nav class="gauges" aria-label="Latest per platform">${D.platforms.map(p=>{const v=p.versions[0],l=v.latest;return `<a href="${link(p,v)}"><small>${picon(p.key)}${esc(p.label)}</small><b>${esc(l.v)}</b><span class="g-when" title="${l.d?fd(pd(l.d)):''}">${l.d?ago(l.d):''}</span><span class="g-cves">${esc(l.k??0)} CVEs${l.x&&l.x.length?` ${kevBadges(l.x)}`:''}</span></a>`}).join('')}</nav></div>
   <section><div class="wrap board">
-    <div class="secthead"><h2>Current releases</h2><span class="eyebrow"><span class="sq"></span>Latest major &nbsp; <span class="kev">KEV</span> actively exploited</span></div>
+    <div class="secthead"><h2>Current releases</h2><span class="eyebrow"><span class="sq"></span>Latest major &nbsp; <span class="kev" title="${KEV_A}">KEV</span> Apple &nbsp; <span class="kev kev-o" title="${esc(KEV_O)}">KEV</span> CISA</span></div>
     ${rows.map(({p,v,i})=>{const l=v.latest;return `${i?'':`<div class="grp"><b>${picon(p.key)}${esc(p.label)}</b>${['Version','Build','Released','CVEs closed'].map(t=>`<span class="gl" aria-hidden="true">${t}</span>`).join('')}${p.versions.length>keep(p)?`<a href="${link(p,p.versions[0])}" class="grp-all">All ${p.versions.length} versions →</a>`:'<span></span>'}</div>`}<a class="row ${i?'':'first'}" href="${link(p,v)}">
       <span>${i?'':'<span class="sq"></span>'}</span>
       <span class="plat"><b>${esc(p.label)}</b><small>${esc(v.name)}</small></span>
@@ -243,7 +249,7 @@ function deferral(v){
       <button class="step" data-step="1" ${ui.rel>=n-1?'disabled':''} aria-label="Older release">‹<span class="dn"> Older</span></button>
       <select id="relsel" aria-label="Release shown on the timeline">${v.rel.map((x,i)=>`<option value="${i}" ${i===ui.rel?'selected':''}>${esc(x.v)} · ${fd(pd(x.d))}${i?'':' · latest'}</option>`).join('')}</select>
       <button class="step" data-step="-1" ${ui.rel<=0?'disabled':''} aria-label="Newer release"><span class="dn">Newer </span>›</button>
-      <span class="cap">${ui.rel===0?'<b>Latest release</b>':`<b>Superseded</b> by ${esc(newer.v)} on ${fd(pd(newer.d))}`} · ${n?`${ui.rel+1} of ${n}`:''} · ${esc(r.k??0)} CVEs${r.x&&r.x.length?` <span class="kev">${r.x.length} KEV</span>`:''} <button class="link cap-jump" data-jump="${ui.rel}">Show in history ↓</button></span>
+      <span class="cap">${ui.rel===0?'<b>Latest release</b>':`<b>Superseded</b> by ${esc(newer.v)} on ${fd(pd(newer.d))}`} · ${n?`${ui.rel+1} of ${n}`:''} · ${esc(r.k??0)} CVEs${r.x&&r.x.length?` ${kevBadges(r.x)}`:''} <button class="link cap-jump" data-jump="${ui.rel}">Show in history ↓</button></span>
     </div>
     <div class="track">${segs}${marks}${age<=90&&age>=0?`<div class="today${pos>55?' flip':''}" style="left:${pos}%"><span>Today · day ${age}</span></div>`:''}${mine>0&&mine<=90?`<span class="mine-mark" style="left:${mine/90*100}%" title="Your ${mine}-day deferral"></span>`:''}</div>
     ${age>90?`<p class="mono mute">This release is ${age} days old; every deferral window has passed.</p>`:''}
@@ -255,8 +261,8 @@ const CVE_PREVIEW=24;
 function cveListHTML(r,i,hits=[]){
   const x=new Set(r.x||[]), h=new Set(hits), ids=[...r.c].sort((a,b)=>(h.has(b)-h.has(a))||(x.has(b)-x.has(a))||a.localeCompare(b,undefined,{numeric:true}));
   const all=ui.cveAll.has(i), shown=all||ids.length<=CVE_PREVIEW?ids:ids.slice(0,Math.max(CVE_PREVIEW,h.size));
-  return `<div class="cves-wrap"><div class="cves-head"><span>${ids.length} CVE${ids.length===1?'':'s'}${x.size?` · <b class="kev-n">${x.size} actively exploited</b>`:''}${h.size?` · <b class="hit-n">${h.size} match${h.size===1?'':'es'}</b>`:''}</span></div>
-    <div class="cves">${shown.map(c=>`<button class="chip ${x.has(c)?'x':''}${h.has(c)?' hit':''}" data-cve="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+  return `<div class="cves-wrap"><div class="cves-head"><span>${ids.length} CVE${ids.length===1?'':'s'}${(([a,o])=>(a?` · <b class="kev-n" title="${KEV_A}">${a+o} exploited</b>`:'')+(o?` · <b class="kev-n kev-o" title="${esc(KEV_O)}">${o} CISA KEV</b>`:''))(kevSplit([...x]))}${h.size?` · <b class="hit-n">${h.size} match${h.size===1?'':'es'}</b>`:''}</span></div>
+    <div class="cves">${shown.map(c=>`<button class="chip ${x.has(c)?appleX(c)?'x':'x kev-o':''}${h.has(c)?' hit':''}" data-cve="${esc(c)}">${esc(c)}</button>`).join('')}</div>
     ${ids.length>CVE_PREVIEW?`<button class="link cve-more" data-cveall="${i}">${all?'Show fewer':`Show all ${ids.length} CVEs`}</button>`:''}</div>`;
 }
 // "Installable until": GDMF expiration (Apple still offers the release, so MDM can install it)
@@ -280,7 +286,7 @@ function rowsHist(v){
   if(!rows.length)return `<p class="mute">No releases match${q?`. <a class="link" href="/cves/?q=${encodeURIComponent(ui.q.trim())}">Search all Apple CVEs for “${esc(ui.q.trim())}” →</a>`:'.'}</p>`;
   return rows.map(({r,i,hits})=>{const crit=r.p==='critical';return `<details id="rel-${i}" data-i="${i}" class="${!ui.noDefer&&i===ui.rel?'ontl':''}" ${ui.open.has(i)||hits.length?'open':''}><summary>
     <span class="v">${esc(r.v)}${!ui.noDefer&&i===ui.rel?'<span class="tl">On timeline</span>':''}${tilLine(r)}</span><span class="mono c-d">${fd(pd(r.d))}</span><span class="mono c-n">${esc(r.k??0)} CVEs</span>
-    <span class="meta">${r.x&&r.x.length?`<span class="kev">${r.x.length} KEV</span>`:''}${r.g===0&&i===v.rel.length-1?'<span class="mute">First release</span>':r.g!=null?`<span class="mute">${esc(r.g)} days after previous</span>`:''}</span></summary>
+    <span class="meta">${r.x&&r.x.length?kevBadges(r.x):''}${r.g===0&&i===v.rel.length-1?'<span class="mute">First release</span>':r.g!=null?`<span class="mute">${esc(r.g)} days after previous</span>`:''}</span></summary>
     <div class="body">
       ${r.r||r.s?`<div class="note ${crit?'crit':''}"><b>${esc(r.r||'')}</b><span class="mute">${esc(r.s||'')}</span></div>`:''}
       ${r.t?`<p style="margin:0;color:var(--soft)">${esc(r.t)}</p>`:''}
@@ -322,7 +328,7 @@ function detailHTML(p,v){
       <div class="ro-facts">
         ${(l.b||[]).length?`<div class="ro-bld"><small>${l.b.length===1?'Build':`Builds (${l.b.length})`}</small><span class="builds ro-builds">${l.b.map(b=>`<button class="chip" data-build="${esc(b)}" aria-pressed="${b===bsel}">${esc(b)}</button>`).join('')}</span>${bdev!=null?`<em>${esc(bsel)} · ${devN(p,+bdev)}</em>`:''}${hasDevices(l)?`<span class="ro-csv"><button class="link" data-csv="${l.bdl?esc(bsel):''}">${l.bdl?`Copy CSV (${esc(bsel)})`:'Copy CSV'}</button><button class="link" data-csvdl>${l.bdl&&l.b.length>1?'Download CSV (all builds)':'Download CSV'}</button></span>`:''}</div>`:''}
         <div><small>Released</small><b>${fd(pd(l.d))}</b></div>
-        <div><small>CVEs fixed</small><b>${esc(l.k??0)}</b>${kevN?`<em class="ro-kev">${kevN} actively exploited</em>`:''}</div>
+        <div><small>CVEs fixed</small><b>${esc(l.k??0)}</b>${kevN?(([a,o])=>(a?`<em class="ro-kev" title="${KEV_A}">${kevN} actively exploited</em>`:'')+(o?`<em class="ro-kev kev-o" title="${esc(KEV_O)}">${o} CISA KEV</em>`:''))(kevSplit(l.x)):''}</div>
         ${v.exp&&!ui.noDefer?(m=>`<div${m.tip?` title="${esc(m.tip)}"`:''}><small>Max deferral date</small><b>${m.t}</b></div>`)(maxDefer(v)):''}
       </div>
     </div>
@@ -349,7 +355,7 @@ function detailHTML(p,v){
       ${(l.b||[]).length?`<div class="kv"><span>Builds</span><span class="builds">${l.b.map(b=>`<button class="chip" data-build="${esc(b)}" aria-pressed="${b===bsel}">${esc(b)}</button>`).join('')}</span></div>`:''}
       ${bdev!=null?`<div class="kv"><span>${esc(bsel)}</span><span>${devN(p,+bdev)}</span></div>`:''}
       <div class="kv"><span>Released</span><span>${fd(pd(l.d))} · ${age} days</span></div>
-      <div class="kv"><span>CVEs fixed</span><span>${esc(l.k??0)} ${l.x&&l.x.length?`<span class="kev">${l.x.length} KEV</span>`:''}</span></div>
+      <div class="kv"><span>CVEs fixed</span><span>${esc(l.k??0)} ${l.x&&l.x.length?kevBadges(l.x):''}</span></div>
       ${v.exp&&!ui.noDefer?(m=>`<div class="kv"${m.tip?` title="${esc(m.tip)}"`:''}><span>Max deferral date</span><span>${m.t}</span></div>`)(maxDefer(v)):''}
     </div>
   </div></section>
@@ -542,7 +548,7 @@ function showCve(id){
       <div class="sk-stack" role="status" aria-busy="true" aria-label="Loading CVE details"><span class="sk" style="width:55%"></span><span class="sk" style="width:96%"></span><span class="sk" style="width:88%"></span><span class="sk" style="width:70%"></span><span class="sk" style="width:40%"></span></div>`;
   }else{pendingCve=null;const d=D.cves[id];
     $('#cve').innerHTML=`<button class="x" id="cvex" aria-label="Close">×</button>
-      <div class="eyebrow">${d&&d.e?'<span class="kev">Actively exploited</span>':'CVE'}</div>
+      <div class="eyebrow">${d&&d.a?`<span class="kev" title="${KEV_A}">Actively exploited</span>`:d&&(d.e||d.kp)?`<span class="kev kev-o" title="${esc(KEV_O)}">CISA KEV</span>`:'CVE'}</div>
       <h3 style="font:800 24px var(--disp);margin:10px 0 6px">${esc(id)}</h3>
       ${d?`<div class="kv"><span>Component</span><span>${esc(d.m||'—')}</span></div>
         <p style="margin:10px 0"><b>${esc(d.i||'')}</b></p><p class="mute" style="margin:0 0 10px">${esc(d.de||'')}</p>

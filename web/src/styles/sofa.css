@@ -345,18 +345,21 @@ body[data-dir=c] .dbar i{border-radius:4px 4px 2px 2px}
 .gauges{display:none}
 /* C · Combined: A's palette and type on B's ruled grid */
 /* C palettes: same values as the Paper tokens --{palette}-{light|dark}-{role} */
-body[data-dir=c]{--bg:#FFFFFF;--panel:#F4F4F4;--ink:#111111;--mute:#5C5C5C;--rule:#E1E1E1;--acc:#FFC700;--acc-ink:#111111;--kev:#D7261E;--on-kev:#FFFFFF;--off:#EBEBEB;
+body[data-dir=c]{--bg:#FFFFFF;--panel:#F4F4F4;--ink:#111111;--mute:#5C5C5C;--rule:#E1E1E1;--acc:#FFC700;--acc-ink:#111111;--kev:#D7261E;--kev-o:#B45309;--on-kev:#FFFFFF;--off:#EBEBEB;
   --soft:color-mix(in srgb,var(--ink) 80%,var(--bg));--faint:color-mix(in srgb,var(--mute) 60%,var(--bg));--strong:var(--ink);--num:var(--ink);--note:color-mix(in srgb,var(--acc) 16%,var(--bg));
   --disp:'Inter Tight',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--body:'Inter Tight',system-ui,sans-serif;--glow:none;color-scheme:light}
-body[data-dir=c][data-mode=dark]{--bg:#0E0E0E;--panel:#181818;--ink:#F2F2F2;--mute:#A3A3A3;--rule:#2C2C2C;--acc:#FFC700;--acc-ink:#111111;--kev:#FF4A3D;--on-kev:#0E0E0E;--off:#232323;color-scheme:dark}
+body[data-dir=c][data-mode=dark]{--bg:#0E0E0E;--panel:#181818;--ink:#F2F2F2;--mute:#A3A3A3;--rule:#2C2C2C;--acc:#FFC700;--acc-ink:#111111;--kev:#FF4A3D;--kev-o:#FF9F43;--on-kev:#0E0E0E;--off:#232323;color-scheme:dark}
 /* Cobalt light, warm: paper-white ground, warm greys, softer ink and rules, calmer cobalt */
-body[data-dir=c][data-pal=cobalt]{--bg:#FBFAF7;--panel:#F3F1EC;--ink:#1D1F27;--mute:#5E5F68;--rule:#E8E4DC;--acc:#2D55D6;--acc-ink:#FFFFFF;--kev:#A8392F;--on-kev:#FFFFFF;--off:#ECE8E0;--strong:color-mix(in srgb,var(--ink) 55%,var(--bg));--led-on:#B9C6EE;--note:color-mix(in srgb,var(--acc) 8%,var(--bg))}
-body[data-dir=c][data-pal=cobalt][data-mode=dark]{--bg:#0A0D18;--panel:#121729;--ink:#EEF1F8;--mute:#9AA3BA;--rule:#252C44;--acc:#7C98FF;--acc-ink:#0A0D18;--kev:#F08A7E;--on-kev:#0A0D18;--off:#1C2236;--strong:color-mix(in srgb,var(--ink) 45%,var(--bg));--led-on:#3D4E8C;--note:color-mix(in srgb,var(--acc) 10%,var(--bg))}
+body[data-dir=c][data-pal=cobalt]{--bg:#FBFAF7;--panel:#F3F1EC;--ink:#1D1F27;--mute:#5E5F68;--rule:#E8E4DC;--acc:#2D55D6;--acc-ink:#FFFFFF;--kev:#A8392F;--kev-o:#A35410;--on-kev:#FFFFFF;--off:#ECE8E0;--strong:color-mix(in srgb,var(--ink) 55%,var(--bg));--led-on:#B9C6EE;--note:color-mix(in srgb,var(--acc) 8%,var(--bg))}
+body[data-dir=c][data-pal=cobalt][data-mode=dark]{--bg:#0A0D18;--panel:#121729;--ink:#EEF1F8;--mute:#9AA3BA;--rule:#252C44;--acc:#7C98FF;--acc-ink:#0A0D18;--kev:#F08A7E;--kev-o:#F2B15E;--on-kev:#0A0D18;--off:#1C2236;--strong:color-mix(in srgb,var(--ink) 45%,var(--bg));--led-on:#3D4E8C;--note:color-mix(in srgb,var(--acc) 10%,var(--bg))}
 /* KEV as a tinted tag instead of a solid red block (Cobalt and Amethyst) */
+/* CISA KEV only (Apple's advisory doesn't say exploited): the same marks in orange */
+.kev-o{--kev:var(--kev-o,#d9822b)}
+.kev+.kev{margin-left:4px}
 body[data-dir=c] .kev,body[data-dir=c] .chip.x{background:color-mix(in srgb,var(--kev) 12%,var(--bg));color:var(--kev);border:1px solid color-mix(in srgb,var(--kev) 45%,var(--bg))}
 /* Amethyst light: slate-white ground, softened ink and rules, pale violet LED, muted KEV */
-body[data-dir=c][data-pal=amethyst]{--bg:#F7F6F9;--panel:#EEEDF2;--ink:#1E1C26;--mute:#5E5B6B;--rule:#E3E1EA;--acc:#6640CC;--acc-ink:#FFFFFF;--kev:#A63A35;--on-kev:#FFFFFF;--off:#E8E6EE;--strong:color-mix(in srgb,var(--ink) 55%,var(--bg));--led-on:#CDBFF0;--note:color-mix(in srgb,var(--acc) 8%,var(--bg))}
-body[data-dir=c][data-pal=amethyst][data-mode=dark]{--bg:#121118;--panel:#1B1A23;--ink:#EFEDF5;--mute:#A5A2B5;--rule:#2C2A38;--acc:#AE92FF;--acc-ink:#121118;--kev:#F08A7E;--on-kev:#121118;--off:#25232F;--strong:color-mix(in srgb,var(--ink) 45%,var(--bg));--led-on:#5E4E94;--note:color-mix(in srgb,var(--acc) 10%,var(--bg))}
+body[data-dir=c][data-pal=amethyst]{--bg:#F7F6F9;--panel:#EEEDF2;--ink:#1E1C26;--mute:#5E5B6B;--rule:#E3E1EA;--acc:#6640CC;--acc-ink:#FFFFFF;--kev:#A63A35;--kev-o:#A35410;--on-kev:#FFFFFF;--off:#E8E6EE;--strong:color-mix(in srgb,var(--ink) 55%,var(--bg));--led-on:#CDBFF0;--note:color-mix(in srgb,var(--acc) 8%,var(--bg))}
+body[data-dir=c][data-pal=amethyst][data-mode=dark]{--bg:#121118;--panel:#1B1A23;--ink:#EFEDF5;--mute:#A5A2B5;--rule:#2C2A38;--acc:#AE92FF;--acc-ink:#121118;--kev:#F08A7E;--kev-o:#F2B15E;--on-kev:#121118;--off:#25232F;--strong:color-mix(in srgb,var(--ink) 45%,var(--bg));--led-on:#5E4E94;--note:color-mix(in srgb,var(--acc) 10%,var(--bg))}
 body[data-dir=c] .dirs button[aria-pressed=true],body[data-dir=c] .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .themes{display:none;gap:6px;align-items:center}
 body[data-dir=c] .themes{display:flex}

@@ -227,6 +227,15 @@ function whatsNew(feed, data) {
 }
 
 // ---- releases ---------------------------------------------------------------------
+// CVEs of a release that Apple's advisory says may have been actively exploited.
+// ActivelyExploitedCVEs follows CISA's KEV catalog, which also lists third-party flaws
+// Apple never flagged; the site marks the two differently.
+function appleExploited(r) {
+  return Object.entries(get(r, 'CVEs') || {})
+    .filter(([, c]) => c && typeof c === 'object' && !Array.isArray(c) && truthy(c.AppleExploitationNotes))
+    .map(([cid]) => cid);
+}
+
 // Compact release; with refs, also keep device lists (latest releases only). With small,
 // keep the device lists of builds narrower than the release's widest build
 // (hardware-specific builds), so every release can name the devices they are for.
@@ -240,7 +249,8 @@ function release(r, used, { refs = null, small = null } = {}) {
     d: (get(r, 'ReleaseDate') || '').slice(0, 10),
     b: truthy(get(r, 'AllBuilds')) ? r.AllBuilds : (truthy(get(r, 'Build')) ? [r.Build] : []),
     c: ids,
-    x: get(r, 'ActivelyExploitedCVEs') || [],
+    // Apple's flag counts too, before CISA adds the CVE to KEV
+    x: [...new Set([...(get(r, 'ActivelyExploitedCVEs') || []), ...appleExploited(r)])],
     k: asInt('UniqueCVEsCount' in r ? r.UniqueCVEsCount : ids.length),
     g: asInt(get(r, 'DaysSincePreviousRelease')),
     p: get(summary, 'Priority'),
@@ -407,7 +417,7 @@ function daysUntil(iso) {
 // ---- build ---------------------------------------------------------------------------
 function build(feeds, gdmf) {
   const gb = gdmfBuilds(gdmf), offers = gdmfOffers(gdmf);
-  const cves = new Map(), used = new Set(), platforms = [];
+  const cves = new Map(), used = new Set(), apple = new Set(), platforms = [];
   const rel = (r, key, { newest = true, ...kw } = {}) => {
     const out = release(fillBuilds(r, key, gb), used, kw);
     // "installable until": only when GDMF loaded, so a missing file never hides dates
@@ -430,6 +440,7 @@ function build(feeds, gdmf) {
       let name = get(ov, 'OSVersion') || get(ov, 'AppVersion');
       // any Unicode decimal digits, like Python's str.isdigit() in the original script
       if (key === 'ios' && /^\p{Nd}+$/u.test(name)) name = `iOS ${name}`;
+      for (const r of [ov.Latest, ...(get(ov, 'SecurityReleases') || [])]) for (const cid of appleExploited(r)) apple.add(cid);
       const v = {
         name,
         latest: rel(ov.Latest, key, { refs }),
@@ -449,6 +460,11 @@ function build(feeds, gdmf) {
     }
     if (key === 'macos') Object.assign(p, macosExtras(f));
     platforms.push(p);
+  }
+  // a: Apple says exploited (red on the site); exploited without it is CISA KEV only (orange)
+  for (const cid of [...apple].filter(c => used.has(c)).sort()) {
+    if (!cves.has(cid)) cves.set(cid, {});
+    cves.get(cid).a = true;
   }
   return {
     check: platforms.map(p => p.check || '').reduce((a, b) => (b > a ? b : a), ''),

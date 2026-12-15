@@ -32,8 +32,10 @@ versions exist depends on the feed, not on this table.
 ## What a version page shows
 
 - **Readout**: the latest release with its builds, release date, CVEs fixed and actively exploited
-  CVEs, the release's age and when deferred devices will see it, the Apple security advisory, and
-  Apple's "What's new" articles (from `data/resources/version_links.json`).
+  CVEs (red when Apple's advisory says so, orange when only CISA's KEV catalog lists them, as with
+  many third-party components; the same colours mark them everywhere), the release's age and
+  when deferred devices will see it, the Apple security advisory, and Apple's "What's new"
+  articles (from `data/resources/version_links.json`).
 - **Deferral**: dates for 14, 30, 60 and 90 days, plus a deferral of the reader's own choosing.
   Safari and watchOS have no deferral section, because Apple's software update declaration does
   not cover them.

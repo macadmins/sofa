@@ -12,6 +12,9 @@ const URL = process.env.CVE_URL || 'https://sofa.macadmins.io/resources/apple_cv
 const FALLBACK = process.env.CVE_FALLBACK_URL ?? 'https://sofa.macadmins.io/cves.json';
 const REPO = process.env.SOFA_REPO || path.resolve(process.cwd(), '..');
 const REPO_FILE = path.join(REPO, 'data/resources/apple_cves_with_context.ndjson');
+// Apple's own "may have been actively exploited" statements, per CVE
+const APPLE_FILE = path.join(REPO, 'data/resources/apple_security_releases.json');
+const APPLE_URL = process.env.CVE_APPLE_URL || 'https://sofa.macadmins.io/resources/apple_security_releases.json';
 const PLATS = ['macOS', 'iOS', 'Safari', 'tvOS', 'watchOS', 'visionOS'];
 
 async function get(url, tries = 2) {
@@ -44,6 +47,7 @@ export async function loadCves() {
     return (cache = await fallback());
   }
   const details = loadData().cves || {};
+  const apple = await appleExploited();
   let generated = null;
   const list = [];
   for (const line of (text || '').split('\n')) {
@@ -59,7 +63,9 @@ export async function loadCves() {
       v: o.os_versions_with_fix || [],
       f: o.first_fix_date || null,
       l: o.last_fix_date || null,
-      x: !!(o.is_actively_exploited || o.is_in_kev_catalog),
+      // a: Apple says exploited (red); x without a: CISA KEV only (orange)
+      a: apple.has(o.cve_id) || !!d.a,
+      x: !!(o.is_actively_exploited || o.is_in_kev_catalog || apple.has(o.cve_id) || d.a),
       b: (o.apple_security_bulletin_urls || []).filter(u => /^https:\/\//.test(u)),
       e: o.exploitation_evidence || [],
       m: d.m, im: d.i, de: d.de, kp: d.kp, ka: d.ka, kd: d.kd,
@@ -73,6 +79,19 @@ export async function loadCves() {
   }
   cache = { generated, source, stale: false, error: null, list };
   return cache;
+}
+
+// CVE ids that Apple's advisories say may have been actively exploited. Optional: without
+// the file, the platform feeds' flags (data.json) still mark the CVEs they cover.
+async function appleExploited() {
+  const ids = new Set();
+  try {
+    const text = fs.existsSync(APPLE_FILE) ? fs.readFileSync(APPLE_FILE, 'utf8') : await get(APPLE_URL);
+    for (const r of JSON.parse(text).releases || []) {
+      for (const [id, c] of Object.entries(r.cve_context || {})) if (c && c.apple_statement) ids.add(id);
+    }
+  } catch (e) { console.warn(`[cves] Apple exploitation statements unavailable (${e.message})`); }
+  return ids;
 }
 
 // Our last published list, else an empty list with a note on the page.

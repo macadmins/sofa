@@ -24,7 +24,7 @@ export function filterCves(list, st) {
 
 const rowHTML = r => `<button class="cv-row" data-cv="${esc(r.i)}">
   <span class="cv-id mono">${esc(r.i)}</span>
-  <span class="cv-tag">${r.x ? '<span class="kev">KEV</span>' : ''}</span>
+  <span class="cv-tag">${r.x ? (r.a ? '<span class="kev" title="Apple: may have been actively exploited">KEV</span>' : '<span class="kev kev-o" title="CISA KEV only: Apple&#39;s advisory doesn&#39;t say exploited">KEV</span>') : ''}</span>
   <span class="cv-plat" aria-label="${esc((r.p || []).join(', '))}">${(r.p || []).map(p => picon(ICON[p])).join('')}</span>
   <span class="cv-what">${esc(r.m || (r.v || []).slice(0, 3).join(' · ') || '—')}</span>
   <span class="cv-date mono">${day(r.l)}</span></button>`;
@@ -44,7 +44,7 @@ export function panelHTML(r) {
     ...(r.x ? [['CISA KEV', 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog']] : []),
   ];
   return `<button class="x" id="cvex" aria-label="Close">×</button>
-    <div class="eyebrow">${r.x ? '<span class="kev">Actively exploited</span>' : 'CVE'}</div>
+    <div class="eyebrow">${r.x ? (r.a ? '<span class="kev">Actively exploited</span>' : '<span class="kev kev-o">CISA KEV</span>') : 'CVE'}</div>
     <h3 style="font:800 24px var(--disp);margin:10px 0 6px">${esc(r.i)}</h3>
     ${r.m ? `<div class="kv"><span>Component</span><span>${esc(r.m)}</span></div>` : ''}
     ${r.im ? `<p style="margin:10px 0"><b>${esc(r.im)}</b></p>` : ''}${r.de ? `<p class="mute" style="margin:0 0 10px">${esc(r.de)}</p>` : ''}
@@ -69,7 +69,7 @@ export function statsHTML(list, today = new Date()) {
   const wave = newest ? list.filter(r => r.f && r.f <= newest && r.f >= iso(new Date(Date.parse(newest) - 6 * DAY))) : [];
   const waveX = wave.filter(r => r.x).length;
   const since = list.reduce((m, r) => (r.f && r.f < m ? r.f : m), '9999').slice(0, 4);
-  const kev = list.filter(r => r.x).length, kevY = list.filter(r => r.x && (r.f || '').startsWith(String(y))).length, kevP = list.filter(r => r.x && (r.l || '').startsWith(String(y))).length;
+  const kev = list.filter(r => r.x).length, kevA = list.filter(r => r.x && r.a).length, kevY = list.filter(r => r.x && (r.f || '').startsWith(String(y))).length, kevP = list.filter(r => r.x && (r.l || '').startsWith(String(y))).length;
   const pct = lytd ? Math.round(((ytd - lytd) / lytd) * 1000) / 10 : null;
   const ago = newest ? Math.round((t - Date.parse(newest)) / DAY) : null;
   const n = v => v.toLocaleString('en-US');
@@ -78,7 +78,7 @@ export function statsHTML(list, today = new Date()) {
     ${tile('Apple CVEs', n(list.length), `Total since ${since}`)}
     ${tile('Fixed this year', n(ytd), pct == null ? `${y - 1}: none` : `<em>${pct >= 0 ? '+' : ''}${pct}%</em> vs ${n(lytd)} by this date in ${y - 1}`)}
     ${newest ? tile('Latest fixes', newest.startsWith(String(y)) ? day(newest).replace(`, ${y}`, '') : day(newest), `${ago === 0 ? 'Today' : `${ago} ${ago === 1 ? 'day' : 'days'} ago`}<br>${n(wave.length)} new ${wave.length === 1 ? 'CVE' : 'CVEs'} that week${waveX ? `, ${n(waveX)} exploited` : ''}`) : ''}
-    ${tile('Exploited in the wild', n(kev), `Total since ${since}, on CISA's KEV list<br>${n(kevP)} patched in ${y}${kevY ? ` (${n(kevY)} new)` : ''}`)}
+    ${tile('Exploited in the wild', n(kev), `Since ${since}: ${n(kevA)} Apple · ${n(kev - kevA)} CISA KEV<br>${n(kevP)} patched in ${y}${kevY ? ` (${n(kevY)} new)` : ''}`)}
   </div>`;
 }
 
