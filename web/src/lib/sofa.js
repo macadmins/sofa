@@ -248,7 +248,16 @@ const tilTip=r=>r.roll?`Newest release in its line: Apple keeps it installable f
 const tilLine=r=>{const t=tilText(r);return t?`<small class="til-l${tilSoon(r)?' soon':''}" title="${esc(tilTip(r))}">${t}</small>`:''};
 // a CVE matches by id, or by the component / impact the feed gives for it
 const cveHit=(c,q)=>{if(c.toLowerCase().includes(q))return true;const d=D.cves&&D.cves[c];return !!d&&((d.m||'').toLowerCase().includes(q)||(d.i||'').toLowerCase().includes(q))};
+// the devices of a release whose own device list is in the data (a newer release only some devices
+// get, e.g. iOS 26.7.4 for 14 iPads), with CSV copies per build and a download of all builds
+function relDevHTML(p,r,i){
+  const ids=p&&relIds(r);if(!ids||!ids.length)return '';
+  return `<details class="rel-devs" id="rel-devs-${i}"><summary>Supported devices <em>${ids.length}</em></summary>
+    <div class="models rel-models">${famGroups(p,ids).map(m=>`<h4><span>${esc(m.f)}</span><em>${Object.keys(m.ids).length}</em></h4>${Object.entries(m.ids).map(([id,n])=>`<div><span>${esc(n)}</span><span class="mono">${esc(id)}</span></div>`).join('')}`).join('')}</div>
+    <div class="rel-csv">${Object.keys(r.bdl||{}).map(b=>`<button class="link" data-relcsv="${i}" data-b="${esc(b)}">Copy CSV (${esc(b)})</button>`).join('')}<button class="link" data-reldl="${i}">Download CSV${r.bdl?' (all builds)':''}</button></div></details>`;
+}
 function rowsHist(v){
+  const p=D.platforms.find(x=>x.versions.includes(v));
   const q=ui.q.trim().toLowerCase();
   const rows=v.rel.map((r,i)=>({r,i,hits:q?(r.c||[]).filter(c=>cveHit(c,q)):[]})).filter(({r,hits})=>(ui.filter==='all'||(ui.filter==='x'?r.x&&r.x.length:r.k>0))&&(!q||r.v.toLowerCase().includes(q)||hits.length));
   if(!rows.length)return `<p class="mute">No releases match${q?`. <a class="link" href="/cves/?q=${encodeURIComponent(ui.q.trim())}">Search all Apple CVEs for “${esc(ui.q.trim())}” →</a>`:'.'}</p>`;
@@ -260,6 +269,7 @@ function rowsHist(v){
       ${r.t?`<p style="margin:0;color:var(--soft)">${esc(r.t)}</p>`:''}
       ${r.u?`<div class="rel-actions"><a class="adv-btn" href="${esc(safeUrl(r.u,'https://support.apple.com/en-us/100100'))}" target="_blank" rel="noopener">Apple security advisory <svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="mute">support.apple.com</span></div>`:''}
       ${(r.b||[]).length?`<div class="mono mute" style="font-size:13px">Builds ${esc(r.b.join(' · '))}</div>`:''}
+      ${relDevHTML(p,r,i)}
       ${(r.c||[]).length?cveListHTML(r,i,hits):'<span class="mute">No published CVE entries.</span>'}
       ${ui.noDefer||i===ui.rel?'':`<button class="link" data-tl="${i}" style="align-self:flex-start">Show ${esc(r.v)} on the deferral timeline ↑</button>`}
     </div></details>`}).join('');
@@ -275,6 +285,11 @@ function deviceCSV(p,l,build){
   return '';
 }
 const hasDevices=l=>!!(l.bdl||l.dvl);
+function dlCSV(text,name){
+  const url=URL.createObjectURL(new Blob([text],{type:'text/csv'}));
+  const a=Object.assign(document.createElement('a'),{href:url,download:name});
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 // Platforms without MDM/DDM update deferrals: Safari has none, and Apple's SoftwareUpdateSettings
 // declaration (where Deferrals live) covers iOS, iPadOS, macOS, tvOS and visionOS, not watchOS.
 const NO_DEFER=new Set(['safari','watchos']);
@@ -288,11 +303,17 @@ function detailHTML(p,v){
   const next=ui.noDefer?null:[14,30,60,90].map(n=>({n,dd:n-age})).find(t=>t.dd>0);
   const mineLine=ui.noDefer?'':myDefer()!=null?yourLine(l.d,l.v):yourLine(l.d,l.v,DEFAULT_DEFER,true);
   const nextLine=ui.noDefer?'':mineLine?mineLine:next?`${next.n}-day deferred devices get it in <b>${next.dd} ${next.dd===1?'day':'days'}</b>.`:'Every deferral window has passed: all managed devices can see it.';
+  // a newer release only some devices get (feed DeviceScope "device-specific", e.g. iOS 26.7.4 for
+  // iPads that can't run iOS 27) is not the feed's Latest; say it exists, next to the Latest
+  const r0=v.rel[0], newer=r0&&r0.v!==l.v&&pd(r0.d)>pd(l.d)?r0:null;
+  const nDev=newer?(newer.dv??(newer.bd?Math.max(...Object.values(newer.bd)):null)):null;
+  const newerLine=newer?`<div class="ro-newer" role="note"><i aria-hidden="true"></i><div><span><b>${esc(newer.v)}</b> is out for ${nDev?`${nDev} ${nDev===1?'device':'devices'}`:'some devices'} only · ${fd(pd(newer.d))}</span>${relIds(newer)?`<button class="link" data-jump="0" data-to="rel-devs-0">See which ${nDev?`${nDev} `:''}devices ↓</button>`:'<button class="link" data-jump="0">See it in the history ↓</button>'}</div></div>`:'';
   const say=[l.s,l.r].filter(Boolean).map(t=>esc(t.replace(/ - /,': '))+'.').join(' ');
   const readout=`<section class="readout"><div class="wrap"><div class="ro">
     <div class="ro-main">
       <div class="ro-eye"><span>${esc(p.label)} · ${esc(v.name)} · ${first?'Latest':'Current for this version'}</span>${first?'<span class="ro-badge">Recommended</span>':''}</div>
       <div class="ro-ver">${picon(p.key)}<span>${esc(l.v)}</span></div>
+      ${newerLine}
       <div class="ro-facts">
         ${(l.b||[]).length?`<div class="ro-bld"><small>${l.b.length===1?'Build':`Builds (${l.b.length})`}</small><span class="builds ro-builds">${l.b.map(b=>`<button class="chip" data-build="${esc(b)}" aria-pressed="${b===bsel}">${esc(b)}</button>`).join('')}</span>${bdev!=null?`<em>${esc(bsel)} · ${devN(p,+bdev)}</em>`:''}${hasDevices(l)?`<span class="ro-csv"><button class="link" data-csv="${l.bdl?esc(bsel):''}">${l.bdl?`Copy CSV (${esc(bsel)})`:'Copy CSV'}</button><button class="link" data-csvdl>${l.bdl&&l.b.length>1?'Download CSV (all builds)':'Download CSV'}</button></span>`:''}</div>`:''}
         <div><small>Released</small><b>${fd(pd(l.d))}</b></div>
@@ -391,6 +412,11 @@ const ID_FAM={iPhone:'iPhone',iPad:'iPad',iPod:'iPod touch',AppleTV:'Apple TV',W
 function modelsOf(p,v){
   if(v.models)return v.models;
   const ids=v.latest&&v.latest.dvl;if(!ids||!ids.length)return null;
+  return famGroups(p,ids);
+}
+// device ids grouped by model family (iPad Pro, iPhone …), for any release's device list
+const relIds=r=>r.dvl||(r.bdl?[...new Set(Object.values(r.bdl).flat())]:null);
+function famGroups(p,ids){
   const dev=p.devices||{},groups=new Map();
   for(const id of ids){const n=(dev[id]||[])[1]||id,f=(FAM_RX.find(([rx])=>rx.test(n))||[])[1]||ID_FAM[id.replace(/[\d,]+$/,'')]||'Other';
     if(!groups.has(f))groups.set(f,{});groups.get(f)[id]=n}
@@ -456,10 +482,7 @@ function bindDetail(p,v){
   for(const b of document.querySelectorAll('[data-csv]'))b.onclick=async()=>{const t=b.textContent;
     try{await navigator.clipboard.writeText(deviceCSV(p,l0,b.dataset.csv||null));b.textContent='Copied'}catch(e){b.textContent='Copy blocked'}
     setTimeout(()=>{b.textContent=t},1600)};
-  for(const b of document.querySelectorAll('[data-csvdl]'))b.onclick=()=>{
-    const url=URL.createObjectURL(new Blob([deviceCSV(p,l0,null)],{type:'text/csv'}));
-    const a=Object.assign(document.createElement('a'),{href:url,download:`sofa-${p.key}-${l0.v}-devices.csv`});
-    document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+  for(const b of document.querySelectorAll('[data-csvdl]'))b.onclick=()=>dlCSV(deviceCSV(p,l0,null),`sofa-${p.key}-${l0.v}-devices.csv`);
   const hist=()=>{$('#hist').innerHTML=rowsHist(v)};
   for(const b of document.querySelectorAll('[data-build]'))b.onclick=()=>{ui.build=b.dataset.build;detail(p,v)};
   const setRel=i=>{if(!$('#defer'))return;ui.rel=Math.min(Math.max(i,0),v.rel.length-1);$('#defer').innerHTML=deferral(v);bindDefer();hist()};
@@ -478,8 +501,12 @@ function bindDetail(p,v){
     if(ca){const i=+ca.dataset.cveall;ui.cveAll.has(i)?ui.cveAll.delete(i):ui.cveAll.add(i);hist();return}
     const t=e.target.closest('[data-tl]');
     if(t){setRel(+t.dataset.tl);$('#defer').scrollIntoView({block:'start'});return}
+    const rc=e.target.closest('[data-relcsv]');
+    if(rc){const t=rc.textContent;navigator.clipboard.writeText(deviceCSV(p,v.rel[+rc.dataset.relcsv],rc.dataset.b)).then(()=>{rc.textContent='Copied'},()=>{rc.textContent='Copy blocked'});setTimeout(()=>{rc.textContent=t},1600);return}
+    const rd=e.target.closest('[data-reldl]');
+    if(rd){const r=v.rel[+rd.dataset.reldl];dlCSV(deviceCSV(p,r,null),`sofa-${p.key}-${r.v}-devices.csv`);return}
     const j=e.target.closest('[data-jump]');
-    if(j){const i=+j.dataset.jump;ui.filter='all';ui.q='';ui.open.add(i);hist();for(const x of document.querySelectorAll('[data-f]'))x.setAttribute('aria-pressed',x.dataset.f==='all');$('#q').value='';$('#rel-'+i)?.scrollIntoView({block:'center'})}
+    if(j){const i=+j.dataset.jump;ui.filter='all';ui.q='';ui.open.add(i);hist();for(const x of document.querySelectorAll('[data-f]'))x.setAttribute('aria-pressed',x.dataset.f==='all');$('#q').value='';const to=j.dataset.to&&$('#'+j.dataset.to);if(to&&to.tagName==='DETAILS')to.open=true;(to||$('#rel-'+i))?.scrollIntoView({block:'center'})}
   };
   for(const b of document.querySelectorAll('[data-f]'))b.onclick=()=>{ui.filter=b.dataset.f;for(const x of document.querySelectorAll('[data-f]'))x.setAttribute('aria-pressed',x===b);hist()};
   $('#q').oninput=e=>{ui.q=e.target.value;hist()};
