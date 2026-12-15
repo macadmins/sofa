@@ -1,7 +1,7 @@
 {
   "title": "CISA Catalog of Known Exploited Vulnerabilities",
-  "catalogVersion": "2026.12.11",
-  "dateReleased": "2026-12-11T20:18:40.5654Z",
+  "catalogVersion": "2026.12.15",
+  "dateReleased": "2026-12-15T16:08:28.1474Z",
   "count": 1826,
   "vulnerabilities": [
     {
@@ -13068,7 +13068,7 @@
       "shortDescription": "VMware Tools contains an authentication bypass vulnerability in the vgauth module. A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine. An attacker must have root access over ESXi to exploit this vulnerability.",
       "requiredAction": "Apply updates per vendor instructions.",
       "dueDate": "2023-07-14",
-      "knownRansomwareCampaignUse": "Unknown",
+      "knownRansomwareCampaignUse": "Known",
       "notes": "https://www.vmware.com/security/advisories/VMSA-2023-0013.html;  https://nvd.nist.gov/vuln/detail/CVE-2023-20867",
       "cwes": [
         "CWE-287"
@@ -27182,5 +27182,5 @@
       ]
     }
   ],
-  "fetchTimestamp": "2026-12-15T12:43:41.908254243Z"
+  "fetchTimestamp": "2026-12-15T17:11:02.315649227Z"
 }
