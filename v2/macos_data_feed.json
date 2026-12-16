@@ -1,8 +1,8 @@
 {
   "SchemaVersion": "2026.11.15.1",
   "Version": "2.0",
-  "UpdateHash": "87023a1ee966317da26e1f22bcbd14f97d7bec2acf9eff6b3de53a5408163f6d",
-  "LastCheck": "2026-12-16T18:13:14.829031971+00:00",
+  "UpdateHash": "7a7cedb813232e4112b74a6fe85c5820953ba5338192fd0642db1d841f6dccc8",
+  "LastCheck": "2026-12-16T19:08:03.028321919+00:00",
   "OSVersions": [
     {
       "OSVersion": "Golden Gate 27",
@@ -17256,7 +17256,7 @@
           "ReleaseDate": "2022-07-20T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/kb/HT213345",
-          "SecurityInfoContext": "macOS 12.5 was released on July 20, 2022. This release addressed 71 security issues (including one actively exploited, and one exploited in other products per CISA KEV). Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "macOS 12.5 was released on July 20, 2022. This release addressed 71 security issues (including 2 actively exploited, and one exploited in other products per CISA KEV). Newer updates are now available, so please check to see if they apply to your devices.",
           "CVEs": {
             "CVE-2021-28544": {},
             "CVE-2022-2294": {
@@ -17274,7 +17274,11 @@
             "CVE-2022-32788": {},
             "CVE-2022-32789": {},
             "CVE-2022-32792": {},
-            "CVE-2022-32793": {},
+            "CVE-2022-32793": {
+              "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+              "ActivelyExploited": true,
+              "InKEV": true
+            },
             "CVE-2022-32796": {},
             "CVE-2022-32797": {},
             "CVE-2022-32798": {},
@@ -17340,6 +17344,7 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2022-48503",
+            "CVE-2022-32793",
             "CVE-2022-2294"
           ],
           "UniqueCVEsCount": 71,
@@ -17353,10 +17358,10 @@
           },
           "UpdateSummary": {
             "Priority": "critical",
-            "Summary": "Contains 1 actively exploited vulnerability and 1 vulnerability exploited in other products (CISA KEV: WebRTC)",
+            "Summary": "Contains 2 actively exploited vulnerabilities and 1 vulnerability exploited in other products (CISA KEV: WebRTC)",
             "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 2,
+              "Exploited": 3,
               "ExploitedElsewhere": 1,
               "Critical": 0,
               "High": 0,
@@ -20457,13 +20462,13 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-16T18:13:14.299251125Z"
+      "Retrieved": "2026-12-16T19:08:02.349559975Z"
     },
     "KEV": {
       "Layer": 2,
       "Name": "CISA Known Exploited Vulnerabilities",
       "URL": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "Version": "2026.12.15"
+      "Version": "2026.12.16"
     }
   },
   "CVEDetails": {
@@ -20596,6 +20601,19 @@
         "Impact": "An app may be able to gain elevated privileges",
         "Description": "A validation issue existed in the handling of symlinks. This issue was addressed with improved validation of symlinks.",
         "AvailableFor": "macOS Golden Gate"
+      }
+    },
+    "CVE-2022-32793": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "KEV"
+      ],
+      "KEV": {
+        "DateAdded": "2026-12-16",
+        "DueDate": "2026-12-19",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
       }
     },
     "CVE-2022-32893": {
