@@ -229,7 +229,7 @@ const CVE_PREVIEW=24;
 function cveListHTML(r,i,hits=[]){
   const x=new Set(r.x||[]), h=new Set(hits), ids=[...r.c].sort((a,b)=>(h.has(b)-h.has(a))||(x.has(b)-x.has(a))||a.localeCompare(b,undefined,{numeric:true}));
   const all=ui.cveAll.has(i), shown=all||ids.length<=CVE_PREVIEW?ids:ids.slice(0,Math.max(CVE_PREVIEW,h.size));
-  return `<div class="cves-wrap"><div class="cves-head"><span>${ids.length} CVE${ids.length===1?'':'s'}${(([a,o])=>(a?` · <b class="kev-n" title="${KEV_A}">${a+o} exploited</b>`:'')+(o?` · <b class="kev-n kev-o" title="${esc(KEV_O)}">${o} CISA KEV</b>`:''))(kevSplit([...x]))}${h.size?` · <b class="hit-n">${h.size} match${h.size===1?'':'es'}</b>`:''}</span></div>
+  return `<div class="cves-wrap"><div class="cves-head"><span>${ids.length} CVE${ids.length===1?'':'s'}${(([a,o])=>(a?` · <b class="kev-n" title="${KEV_A}">${a+o} exploited</b>`:'')+(o?` · <b class="kev-n kev-o" title="${esc(KEV_O)}">${o} CISA KEV</b>`:''))(kevSplit([...x]))} addressed in this release${h.size?` · <b class="hit-n">${h.size} match${h.size===1?'':'es'}</b>`:''}</span></div>
     <div class="cves">${shown.map(c=>`<button class="chip ${x.has(c)?appleX(c)?'x':'x kev-o':''}${h.has(c)?' hit':''}" data-cve="${esc(c)}">${esc(c)}</button>`).join('')}</div>
     ${ids.length>CVE_PREVIEW?`<button class="link cve-more" data-cveall="${i}">${all?'Show fewer':`Show all ${ids.length} CVEs`}</button>`:''}</div>`;
 }
