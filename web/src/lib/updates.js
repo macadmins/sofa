@@ -47,6 +47,18 @@ export function planIndex(D) {
 // ---- rendering (browser) ----
 const json = o => JSON.stringify(o, null, 2);
 const DEFER_PRESETS = [7, 14, 30, 60, 90];
+// same default as the platform pages ("Default 14 days") when no deferral is saved
+const DEFAULT_DEFER = 14;
+// days between the end of the deferral (when Macs are offered the update) and the deadline
+const DEADLINE_GRACE = 7;
+// deadline from the deferral: offered on release date + deferral, deadline DEADLINE_GRACE days
+// later at 18:00 device time; never sooner than DEADLINE_GRACE days from today
+export function autoDue(r, defer, now = Date.now()) {
+  const rel = r && r.d ? Date.parse(r.d.slice(0, 10)) : now;
+  const t = new Date(Math.max(rel + ((defer || 0) + DEADLINE_GRACE) * 864e5, now + DEADLINE_GRACE * 864e5));
+  const pad = n => String(n).padStart(2, '0');
+  return `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}T18:00:00`;
+}
 const codeBlock = (title, text, note = '', extra = '') => `<div class="up-code"><div class="up-code-h"><b>${esc(title)}</b><button class="btn-quiet" data-copy="${esc(text)}" data-label="Copy">Copy</button></div><pre><code>${esc(text)}</code></pre>${note ? `<p class="fb-note">${note}</p>` : ''}${extra}</div>`;
 // small info piece for the background-check trigger
 const NOTIFYUTIL = `<details class="up-info"><summary>What's <code>notifyutil</code>?</summary>
@@ -81,6 +93,7 @@ export function plannerHTML(ix, st) {
   const warn = [];
   if (r.newer) warn.push(`<b>${esc(r.v)} has been replaced by ${esc(r.newer)}.</b> Install-tonight keys for a replaced release never arm, and a declaration for it pins Macs to it once removed. <button class="link" data-uprel="${esc(r.newer)}">Plan ${esc(r.newer)} instead</button>`);
   if (build.narrow) { const uni = r.builds.find(x => !x.narrow); warn.push(`Build <b>${esc(build.b)}</b> is only for specific hardware${uni ? `; most Macs get <button class="link" data-upb="${esc(uni.b)}">${esc(uni.b)}</button>` : ''}. The install-tonight command below already includes every build's keys.`); }
+  if (st.due && seen && st.dueSet && st.due.slice(0, 10) < new Date(Date.parse(r.d.slice(0, 10)) + defer * 864e5).toISOString().slice(0, 10)) warn.push(`Your deadline is before ${seen}, when the ${defer}-day deferral ends: Macs install at the deadline, so the deferral has no effect.`);
   if (st.due && Date.parse(st.due) < Date.now()) warn.push('Your deadline is in the past: Macs below the target would install right away.');
   if (st.due && r.til && !r.roll && st.due.slice(0, 10) > r.til) warn.push(`Your deadline is after ${day(r.til)}, when Apple stops offering ${esc(r.v)}.`);
 
@@ -101,6 +114,7 @@ export function plannerHTML(ix, st) {
     <p><b>macOS ${esc(r.v)}</b> (${esc(r.name)})${r.d ? `, released ${day(r.d)}` : ''}. ${esc(til)}</p>
     <p>Build <span class="mono">${esc(build.b)}</span> is for ${esc(build.who || 'these Macs')}. ${path === 'major' ? `These keys upgrade Macs on ${esc(from)}.x to ${esc(r.v)}.` : `These keys update Macs already on ${esc(from)}.x.`}</p>
     ${seen ? `<p>With a ${defer}-day deferral, Macs are offered it from <b>${seen}</b>. Install-tonight scripts key what the Mac is offered, so they pick it up from then; a deadline overrides the deferral.</p>` : ''}
+    ${st.due && !st.dueSet ? `<p>The deadline is set ${DEADLINE_GRACE} days after ${seen ? 'the deferral ends' : 'release'}${Date.parse(autoDue(r, defer, 0)) < Date.now() + DEADLINE_GRACE * 864e5 ? ' (or a week from today, if that is later)' : ''}. Change it if you need a different date; it then stays as you set it.</p>` : ''}
     ${warn.map(w => `<p class="up-warn">${w}</p>`).join('')}
   </div>
   <div class="up-grid">
@@ -116,16 +130,19 @@ export function bootUpdates() {
   const el = $('#planner'); if (!el) return;
   const ix = JSON.parse($('#updata').textContent);
   const pad = n => String(n).padStart(2, '0');
-  const d = new Date(Date.now() + 7 * 864e5);
-  const st = { rel: ix.releases[0]?.v, build: null, path: 'minor', defer: null, custom: false, due: `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T18:00:00` };
+  // due: the deadline; dueSet: the reader typed one, so it no longer follows the deferral
+  const st = { rel: ix.releases[0]?.v, build: null, path: 'minor', defer: DEFAULT_DEFER, custom: false, due: '', dueSet: false };
   const q = new URLSearchParams(location.search);
   if (q.get('v')) st.rel = q.get('v'); if (q.get('b')) st.build = q.get('b'); if (q.get('from') === 'major') st.path = 'major';
-  // deferral: ?d= from a shared link, else "Your deferral" saved on the platform pages (0 means none)
+  // deferral: ?d= from a shared link, else "Your deferral" saved on the platform pages (0 means none),
+  // else the site default of 14 days
   const okDays = n => Number.isInteger(n) && n >= 1 && n <= 90;
   const qd = Number(q.get('d'));
-  if (okDays(qd)) st.defer = qd;
-  else { try { const s = JSON.parse(localStorage.getItem('sofa-proto') || '{}'); if (okDays(s.defer)) st.defer = s.defer; } catch (e) {} }
+  if (q.get('d') === '0') st.defer = null;
+  else if (okDays(qd)) st.defer = qd;
+  else { try { const s = JSON.parse(localStorage.getItem('sofa-proto') || '{}'); if (s.defer === 0) st.defer = null; else if (okDays(s.defer)) st.defer = s.defer; } catch (e) {} }
   const draw = () => {
+    if (!st.dueSet) st.due = autoDue(plan(ix, st).r, st.defer);
     el.innerHTML = plannerHTML(ix, st);
     $('#uprel').onchange = e => { st.rel = e.target.value; st.build = null; draw(); };
     $('#updef').onchange = e => {
@@ -137,11 +154,11 @@ export function bootUpdates() {
       const n = Math.round(Number(e.target.value));
       if (okDays(n)) { st.defer = n; draw(); } else e.target.setAttribute('aria-invalid', 'true');
     };
-    $('#updue').onchange = e => { st.due = e.target.value ? `${e.target.value.slice(0, 16)}:00` : ''; draw(); };
+    $('#updue').onchange = e => { st.due = e.target.value ? `${e.target.value.slice(0, 16)}:00` : ''; st.dueSet = true; draw(); };
     for (const b of el.querySelectorAll('[data-upb]')) b.onclick = () => { st.build = b.dataset.upb; draw(); };
     for (const b of el.querySelectorAll('[data-uppath]')) b.onclick = () => { st.path = b.dataset.uppath; draw(); };
     for (const b of el.querySelectorAll('[data-uprel]')) b.onclick = () => { st.rel = b.dataset.uprel; st.build = null; draw(); };
-    const u = new URLSearchParams(); u.set('v', st.rel); if (st.build) u.set('b', st.build); if (st.path === 'major') u.set('from', 'major'); if (st.defer) u.set('d', st.defer);
+    const u = new URLSearchParams(); u.set('v', st.rel); if (st.build) u.set('b', st.build); if (st.path === 'major') u.set('from', 'major'); u.set('d', st.defer || 0);
     history.replaceState(null, '', `${location.pathname}?${u}`);
   };
   draw();

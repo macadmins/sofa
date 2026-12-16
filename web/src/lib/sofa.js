@@ -429,7 +429,8 @@ function famGroups(p,ids){
   const rank=f=>{const i=FAM_RX.findIndex(([,n])=>n===f);return i<0?99:i};
   return [...groups].sort((a,b)=>rank(a[0])-rank(b[0])).map(([f,ids])=>({f,ids}));
 }
-// MDM ScheduleOSUpdate product keys. The card has its own release and build pickers,
+// macOS product keys, for AutoInstallProductKeys (install tonight) and the legacy MDM
+// ScheduleOSUpdate command. The card has its own release and build pickers,
 // so older releases of this major stay reachable after a newer one ships.
 const PK_RX=/^MSU_UPDATE_([0-9A-Za-z]+)_(patch|full)_([0-9.]+)_(minor|major)$/;
 const vdesc=(a,b)=>{const x=a.split('.').map(Number),y=b.split('.').map(Number);for(let i=0;i<3;i++){const d=(y[i]||0)-(x[i]||0);if(d)return d}return 0};
@@ -458,8 +459,8 @@ function pkInner(all,p,v){
   const groups=new Map();
   for(const x of inRel.filter(x=>x.b===bld)){const g=`${x.path}|${x.from}`;if(!groups.has(g))groups.set(g,[]);groups.get(g).push(x)}
   const order=[...groups.keys()].sort((a,b)=>{const[pa,fa]=a.split('|'),[pb,fb]=b.split('|');return pa===pb?Number(fb)-Number(fa):pa==='minor'?-1:1});
-  return `<h3>MDM product keys</h3>
-    <p class="fb-note">For the <span class="mono">ScheduleOSUpdate</span> command, or for install tonight. <a href="/updates/?v=${esc(rel)}&amp;b=${esc(bld)}">Plan it →</a></p>
+  return `<h3>Product keys</h3>
+    <p class="fb-note">Write them to <span class="mono">AutoInstallProductKeys</span> to install tonight. Legacy MDM: the <span class="mono">ScheduleOSUpdate</span> command. <a href="/updates/?v=${esc(rel)}&amp;b=${esc(bld)}">Plan it →</a></p>
     <div class="pk-ctl"><select id="pkrel" aria-label="Release">${rels.map((r,i)=>`<option value="${esc(r)}" ${r===rel?'selected':''}>${esc(r)}${i?'':' · latest'}</option>`).join('')}</select>
       ${builds.length>1?`<div class="seg" role="group" aria-label="Build">${builds.map(x=>`<button data-pkb="${esc(x)}" aria-pressed="${x===bld}" class="mono">${esc(x)}</button>`).join('')}</div>`:`<span class="pk-b mono">Build ${esc(bld)}</span>`}</div>
     ${(w=>w?`<p class="pk-who">For ${w}</p>`:'')(pkWho(p,v,rel,bld))}

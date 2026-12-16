@@ -61,7 +61,7 @@ SOFA is free and community-run, served from a cache. A few habits keep it that w
 | `Models` / `Devices` | Model identifiers and board IDs with their names |
 | `XProtectPlistConfigData`, `XProtectPayloads` | Current XProtect versions (macOS) |
 | `InstallationApps` | macOS installers (UMA) and the latest IPSW |
-| `ProductKeys` | `MSU_UPDATE_…` keys for the MDM `ScheduleOSUpdate` command (macOS) |
+| `ProductKeys` | `MSU_UPDATE_…` keys for `AutoInstallProductKeys` (install tonight) and the legacy MDM `ScheduleOSUpdate` command (macOS) |
 | `UpdateHash`, `LastCheck` | Change detection and freshness |
 
 The JSON Schema for each feed is in the repository under
