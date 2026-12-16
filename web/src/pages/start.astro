@@ -21,15 +21,15 @@ const steps = [
     text: 'On any platform page, set Your deferral to match your DDM settings. The timeline shows when deferred devices get each release, and how long a deferral can hold it.' },
   { id: 'devices', title: 'Check what a device can run', href: '/devices/', cta: 'Look up a device',
     text: 'Enter a model identifier, name or board ID to see the newest OS a Mac, iPhone, iPad, Apple TV, Apple Watch or Vision Pro runs.' },
-  { id: 'product-keys', title: 'Get MDM product keys', href: `${mac}#pk`, cta: 'Open macOS keys', more: { href: '/updates/', label: 'Plan an update with these keys' },
-    text: 'On a macOS page, pick a release and build to copy the keys for the ScheduleOSUpdate command. The card says which Macs each build is for and how long it stays installable.' },
+  { id: 'product-keys', title: 'Get product keys', href: `${mac}#pk`, cta: 'Open macOS keys', more: { href: '/updates/', label: 'Plan an update with these keys' },
+    text: 'On a macOS page, pick a release and build to copy the keys that install it tonight via AutoInstallProductKeys (or, on legacy MDM, the ScheduleOSUpdate command). The card says which Macs each build is for and how long it stays installable.' },
   { id: 'cve-search', title: 'Look up a CVE', href: '/cves/', cta: 'Search CVEs',
     text: 'Search by CVE, OS version or component. The panel shows which releases fixed it, CISA KEV dates, and links to NVD and Cloudflare Radar for CVSS and EPSS.' },
   { id: 'feed', title: 'Use the feed in your tools', href: '/feed/', cta: 'Feed URLs and examples',
     text: 'Every page is built from the SOFA JSON feeds. Point your scripts, Nudge or osquery at them, or subscribe to the RSS feed.' },
 ].map((s) => ({ ...s, video: clip(s.id) }));
 ---
-<Base description="Seven things you can do with SOFA: see what needs updating, read security histories, plan deferrals, look up CVEs and devices, get MDM product keys and use the feed." title="Getting started" page="start" nav={nav}>
+<Base description="Seven things you can do with SOFA: see what needs updating, read security histories, plan deferrals, look up CVEs and devices, get product keys and use the feed." title="Getting started" page="start" nav={nav}>
   <section><div class="wrap doc start">
     <h1>Getting started</h1>
     <p class="start-lede">SOFA tracks every Apple software update: versions, builds, CVEs and actively exploited vulnerabilities, for macOS, iOS and iPadOS, Safari, tvOS, watchOS and visionOS. Seven things you can do here:</p>
