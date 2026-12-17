@@ -8,6 +8,9 @@ name: 07 - CSAF update
 # - plus one advisory per run in rotation (every advisory about every 12 days)
 # - at most 5 requests, 120 s apart, none after the first 429
 # The main pipeline (01) only scrapes the HTML pages that provide these signals.
+# With the SOFA_CSAF_STORE secret set, copies with a newer revision come from that
+# snapshot store first; each is compared with Apple's page right away and confirmed
+# against Apple's own JSON in a later run (logged either way).
 # Two jobs: `fetch` takes its time without holding the lock; `apply` merges the result
 # into the latest main inside the lock shared with 01 (seconds), rebuilds and deploys
 # only when Apple's content changed. A rotation 304 changes no file, so no commit.
@@ -48,7 +51,13 @@ jobs:
           ./bin/sofa-fetch --version
 
       - name: Fetch Apple's CSAF JSON
-        run: ./bin/sofa-fetch csaf --budget "${{ github.event.inputs.budget || '900' }}"
+        env:
+          # Snapshot store of Apple's CSAF files: newer copies are taken from it, the rest
+          # comes from Apple. Unset or unreachable: Apple only, as before.
+          SOFA_CSAF_STORE: ${{ secrets.SOFA_CSAF_STORE }}
+        run: |
+          ./bin/sofa-fetch csaf --budget "${{ github.event.inputs.budget || '900' }}" \
+            ${SOFA_CSAF_STORE:+--store "$SOFA_CSAF_STORE"}
 
       - uses: actions/upload-artifact@v6
         with:
