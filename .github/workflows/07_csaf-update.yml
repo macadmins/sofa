@@ -1,22 +1,25 @@
 name: 07 - CSAF update
 
-# Apple's CSAF JSON per advisory, requested separately from the main pipeline: Apple
-# throttles these requests per IP (from GitHub runners about one every ~2 min), and
-# publishing a new bulletin must not wait for them.
-# - the main pipeline (01) requests JSON only for new advisories, within 60 s
-# - this workflow re-checks known advisories and completes what 01 had no time for,
-#   twice a day, outside Apple's release window (weekdays 18:00-22:00 CET, when 01 runs
-#   hourly): 23:15 UTC catches the evening's releases, 11:15 UTC re-checks
+# Apple's CSAF JSON per advisory, requested separately from the main pipeline. Apple
+# throttles these requests per IP; from GitHub runners the first or second request is
+# often answered with 429, so each run asks only where there is a reason:
+# - new advisories, advisories whose page changed (fingerprint of Apple's text, or CVEs
+#   the stored copy lacks), and one follow-up 4 days after publishing
+# - plus one advisory per run in rotation (every advisory about every 12 days)
+# - at most 5 requests, 120 s apart, none after the first 429
+# The main pipeline (01) only scrapes the HTML pages that provide these signals.
+# With the SOFA_CSAF_STORE secret set, copies with a newer revision come from that
+# snapshot store first; each is compared with Apple's page right away and confirmed
+# against Apple's own JSON in a later run (logged either way).
 # Two jobs: `fetch` takes its time without holding the lock; `apply` merges the result
 # into the latest main inside the lock shared with 01 (seconds), rebuilds and deploys
-# only when Apple's content changed, otherwise commits just the check times.
+# only when Apple's content changed. A rotation 304 changes no file, so no commit.
 
 on:
   schedule:
-    # UTC. Busy window is 16:00-21:59 UTC (18-22 CET/CEST); 01 also runs at :30 every 6 h.
-    # The fetch takes up to 15 min, so both runs finish before 01's next run.
-    - cron: "15 23 * * *"
-    - cron: "15 11 * * *"
+    # UTC, outside Apple's release window 16:00-21:59 UTC (18-22 CET/CEST) and away from
+    # 01's runs at :30. A run takes at most ~10 min.
+    - cron: "15 5,11,14,23 * * *"
   workflow_dispatch:
     inputs:
       budget:
@@ -48,7 +51,13 @@ jobs:
           ./bin/sofa-fetch --version
 
       - name: Fetch Apple's CSAF JSON
-        run: ./bin/sofa-fetch csaf --budget "${{ github.event.inputs.budget || '900' }}"
+        env:
+          # Snapshot store of Apple's CSAF files: newer copies are taken from it, the rest
+          # comes from Apple. Unset or unreachable: Apple only, as before.
+          SOFA_CSAF_STORE: ${{ secrets.SOFA_CSAF_STORE }}
+        run: |
+          ./bin/sofa-fetch csaf --budget "${{ github.event.inputs.budget || '900' }}" \
+            ${SOFA_CSAF_STORE:+--store "$SOFA_CSAF_STORE"}
 
       - uses: actions/upload-artifact@v6
         with:
