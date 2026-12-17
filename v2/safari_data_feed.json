@@ -1,6 +1,6 @@
 {
   "Version": "2.0",
-  "UpdateHash": "834ec2744c94c986f41b40ee2e287a517e2e0728e21255079a221b611cf53be5",
+  "UpdateHash": "bde26c1f461dfd4e840d29063f5e07fa0bf5ded6a65fe61b4657e1d3fd0def62",
   "AppVersions": [
     {
       "AppVersion": "Safari 27",
@@ -140,8 +140,8 @@
             "URL": "https://support.apple.com/en-us/149527",
             "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149527.json",
             "Severity": "Medium",
-            "Revision": "1",
-            "Updated": "2026-10-26T00:00:00Z",
+            "Revision": "3",
+            "Updated": "2026-12-14T16:03:52Z",
             "AvailableFor": "macOS Sequoia and macOS Tahoe",
             "Source": "Apple"
           },
@@ -819,7 +819,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-17T00:43:42.257362080Z"
+      "Retrieved": "2026-12-17T06:40:40.437144027Z"
     },
     "KEV": {
       "Layer": 2,
@@ -1173,11 +1173,11 @@
     "CVE-2026-112702": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150142",
+        "Advisory": "APPLE-SA-149527",
         "Component": "WebKit",
         "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
         "Description": "A type confusion issue was addressed with improved checks.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+        "AvailableFor": "macOS Sequoia and macOS Tahoe"
       }
     },
     "CVE-2026-113897": {
