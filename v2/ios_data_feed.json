@@ -1,36 +1,25 @@
 {
   "SchemaVersion": "2026.11.15.1",
   "Version": "2.0",
-  "UpdateHash": "ddc7453c4a672c8bc347673dcdff451aed299809941a953470eaa354a91b9180",
-  "LastCheck": "2026-12-21T19:09:21.628029956+00:00",
+  "UpdateHash": "544777e32e5d591e3c0537935bc857938419ffebd1a625c217ea2855fa63d8b1",
+  "LastCheck": "2026-12-21T20:10:47.801695334+00:00",
   "OSVersions": [
     {
       "OSVersion": "27",
       "Latest": {
-        "UpdateName": "iOS 27.3 and iPadOS 27.3",
+        "UpdateName": "iOS 27.3.1 and iPadOS 27.3.1",
         "ProductName": "iOS and iPadOS",
-        "ProductVersion": "27.3",
-        "Build": "24C69",
+        "ProductVersion": "27.3.1",
+        "Build": "24C6101",
         "AllBuilds": [
-          "24C69",
-          "24C6069"
+          "24C6101",
+          "24C101"
         ],
-        "ReleaseDate": "2026-12-14T00:00:00Z",
+        "ReleaseDate": "2026-12-21T00:00:00Z",
         "ExpirationDate": "2027-03-21",
         "ReleaseType": "OS",
-        "SecurityInfo": "https://support.apple.com/en-us/150141",
-        "Advisory": {
-          "ID": "APPLE-SA-150141",
-          "Number": "150141",
-          "URL": "https://support.apple.com/en-us/150141",
-          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150141.json",
-          "Severity": "Medium",
-          "Revision": "1",
-          "Updated": "2026-12-14T00:00:00Z",
-          "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later",
-          "Source": "Apple"
-        },
-        "SecurityInfoContext": "iOS has been updated to version 27.3, released on December 14, 2026. This update addresses 137 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
+        "SecurityInfo": "https://support.apple.com/en-us/150281",
+        "SecurityInfoContext": "iOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses 3 security issues (including one actively exploited vulnerability) and is the most recent approved version.",
         "SupportedDevices": [
           "iPad12,1",
           "iPad12,2",
@@ -121,171 +110,167 @@
           "iPhone19,7"
         ],
         "CVEs": {
-          "CVE-2026-112411": {},
-          "CVE-2026-113882": {},
-          "CVE-2026-113893": {},
-          "CVE-2026-113919": {},
-          "CVE-2026-113920": {},
-          "CVE-2026-113923": {},
-          "CVE-2026-113925": {},
-          "CVE-2026-113926": {},
-          "CVE-2026-113927": {},
-          "CVE-2026-113928": {},
-          "CVE-2026-113931": {},
-          "CVE-2026-113959": {},
-          "CVE-2026-113962": {},
-          "CVE-2026-113973": {},
-          "CVE-2026-113975": {},
-          "CVE-2026-113977": {},
-          "CVE-2026-113999": {},
-          "CVE-2026-114001": {},
-          "CVE-2026-114016": {},
-          "CVE-2026-125350": {
-            "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
+          "CVE-2026-114015": {},
+          "CVE-2026-145443": {},
+          "CVE-2026-145459": {
             "ActivelyExploited": true,
-            "InKEV": true
-          },
-          "CVE-2026-132305": {},
-          "CVE-2026-132313": {},
-          "CVE-2026-132314": {},
-          "CVE-2026-132323": {},
-          "CVE-2026-132330": {},
-          "CVE-2026-132349": {},
-          "CVE-2026-132350": {},
-          "CVE-2026-132369": {},
-          "CVE-2026-132377": {},
-          "CVE-2026-132382": {},
-          "CVE-2026-132385": {},
-          "CVE-2026-132386": {},
-          "CVE-2026-132400": {},
-          "CVE-2026-132401": {},
-          "CVE-2026-132402": {},
-          "CVE-2026-132403": {},
-          "CVE-2026-132404": {},
-          "CVE-2026-132406": {},
-          "CVE-2026-132408": {},
-          "CVE-2026-132409": {},
-          "CVE-2026-132411": {},
-          "CVE-2026-132413": {},
-          "CVE-2026-132415": {},
-          "CVE-2026-132416": {},
-          "CVE-2026-132417": {},
-          "CVE-2026-132418": {},
-          "CVE-2026-132423": {},
-          "CVE-2026-132424": {},
-          "CVE-2026-132426": {},
-          "CVE-2026-132427": {},
-          "CVE-2026-132430": {},
-          "CVE-2026-132434": {},
-          "CVE-2026-132436": {},
-          "CVE-2026-132437": {},
-          "CVE-2026-132438": {},
-          "CVE-2026-132439": {},
-          "CVE-2026-132441": {},
-          "CVE-2026-132442": {},
-          "CVE-2026-132443": {},
-          "CVE-2026-132445": {},
-          "CVE-2026-132447": {},
-          "CVE-2026-132450": {},
-          "CVE-2026-132452": {},
-          "CVE-2026-132459": {},
-          "CVE-2026-132460": {},
-          "CVE-2026-132463": {},
-          "CVE-2026-132465": {},
-          "CVE-2026-132466": {},
-          "CVE-2026-132467": {},
-          "CVE-2026-132470": {},
-          "CVE-2026-132471": {},
-          "CVE-2026-132483": {},
-          "CVE-2026-132485": {},
-          "CVE-2026-132489": {},
-          "CVE-2026-132490": {},
-          "CVE-2026-132508": {},
-          "CVE-2026-132509": {},
-          "CVE-2026-132510": {},
-          "CVE-2026-132511": {},
-          "CVE-2026-132512": {},
-          "CVE-2026-132513": {},
-          "CVE-2026-132514": {},
-          "CVE-2026-132515": {},
-          "CVE-2026-132517": {},
-          "CVE-2026-132518": {},
-          "CVE-2026-132519": {},
-          "CVE-2026-132520": {},
-          "CVE-2026-132521": {},
-          "CVE-2026-132522": {},
-          "CVE-2026-132523": {},
-          "CVE-2026-132524": {},
-          "CVE-2026-132525": {},
-          "CVE-2026-132526": {},
-          "CVE-2026-132528": {},
-          "CVE-2026-132530": {},
-          "CVE-2026-132531": {},
-          "CVE-2026-132534": {},
-          "CVE-2026-132537": {},
-          "CVE-2026-132539": {},
-          "CVE-2026-132541": {},
-          "CVE-2026-132546": {},
-          "CVE-2026-132547": {},
-          "CVE-2026-132548": {},
-          "CVE-2026-132549": {},
-          "CVE-2026-132551": {},
-          "CVE-2026-132552": {},
-          "CVE-2026-132553": {},
-          "CVE-2026-132555": {},
-          "CVE-2026-132557": {},
-          "CVE-2026-145377": {},
-          "CVE-2026-145386": {},
-          "CVE-2026-145387": {},
-          "CVE-2026-145396": {},
-          "CVE-2026-145397": {},
-          "CVE-2026-145398": {},
-          "CVE-2026-145399": {},
-          "CVE-2026-145400": {},
-          "CVE-2026-145401": {},
-          "CVE-2026-145402": {},
-          "CVE-2026-145403": {},
-          "CVE-2026-145404": {},
-          "CVE-2026-145405": {},
-          "CVE-2026-145406": {},
-          "CVE-2026-145407": {},
-          "CVE-2026-145409": {},
-          "CVE-2026-145410": {},
-          "CVE-2026-145416": {},
-          "CVE-2026-145419": {},
-          "CVE-2026-145421": {},
-          "CVE-2026-145423": {},
-          "CVE-2026-145424": {},
-          "CVE-2026-145426": {},
-          "CVE-2026-145427": {},
-          "CVE-2026-145430": {},
-          "CVE-2026-145436": {},
-          "CVE-2026-145439": {},
-          "CVE-2026-145441": {}
+            "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+          }
         },
         "ActivelyExploitedCVEs": [
-          "CVE-2026-125350"
+          "CVE-2026-145459"
         ],
-        "UniqueCVEsCount": 137,
-        "DaysSincePreviousRelease": 35,
+        "UniqueCVEsCount": 3,
+        "DaysSincePreviousRelease": 7,
         "DeviceScope": "universal",
         "UpdateSummary": {
-          "Priority": "high",
-          "Summary": "Fixes 1 vulnerability exploited in other products (CISA KEV: Google Chromium)",
-          "Recommendation": "Update soon - Apple reports no attacks on iOS",
+          "Priority": "critical",
+          "Summary": "Contains 1 actively exploited vulnerability",
+          "Recommendation": "Update immediately - actively exploited vulnerabilities",
           "Stats": {
             "Exploited": 1,
-            "ExploitedElsewhere": 1,
             "Critical": 0,
             "High": 0,
             "Medium": 0,
             "Low": 0,
             "Remote": 0,
-            "Total": 137
+            "Total": 3
           }
         }
       },
       "SecurityReleases": [
+        {
+          "UpdateName": "iOS 27.3.1 and iPadOS 27.3.1",
+          "ProductName": "iOS and iPadOS",
+          "ProductVersion": "27.3.1",
+          "Build": "24C6101",
+          "AllBuilds": [
+            "24C6101",
+            "24C101"
+          ],
+          "ReleaseDate": "2026-12-21T00:00:00Z",
+          "ExpirationDate": "2027-03-21",
+          "ReleaseType": "OS",
+          "SecurityInfo": "https://support.apple.com/en-us/150281",
+          "SecurityInfoContext": "iOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses 3 security issues (including one actively exploited vulnerability) and is the most recent approved version.",
+          "SupportedDevices": [
+            "iPad12,1",
+            "iPad12,2",
+            "iPad13,1",
+            "iPad13,10",
+            "iPad13,11",
+            "iPad13,16",
+            "iPad13,17",
+            "iPad13,18",
+            "iPad13,19",
+            "iPad13,2",
+            "iPad13,4",
+            "iPad13,5",
+            "iPad13,6",
+            "iPad13,7",
+            "iPad13,8",
+            "iPad13,9",
+            "iPad14,1",
+            "iPad14,10",
+            "iPad14,11",
+            "iPad14,2",
+            "iPad14,3",
+            "iPad14,4",
+            "iPad14,5",
+            "iPad14,6",
+            "iPad14,8",
+            "iPad14,9",
+            "iPad15,3",
+            "iPad15,4",
+            "iPad15,5",
+            "iPad15,6",
+            "iPad15,7",
+            "iPad15,8",
+            "iPad16,1",
+            "iPad16,10",
+            "iPad16,11",
+            "iPad16,2",
+            "iPad16,3",
+            "iPad16,4",
+            "iPad16,5",
+            "iPad16,6",
+            "iPad16,8",
+            "iPad16,9",
+            "iPad17,1",
+            "iPad17,2",
+            "iPad17,3",
+            "iPad17,4",
+            "iPad19,1",
+            "iPad19,2",
+            "iPad8,10",
+            "iPad8,11",
+            "iPad8,12",
+            "iPad8,9",
+            "iPhone12,1",
+            "iPhone12,3",
+            "iPhone12,5",
+            "iPhone12,8",
+            "iPhone13,1",
+            "iPhone13,2",
+            "iPhone13,3",
+            "iPhone13,4",
+            "iPhone14,2",
+            "iPhone14,3",
+            "iPhone14,4",
+            "iPhone14,5",
+            "iPhone14,6",
+            "iPhone14,7",
+            "iPhone14,8",
+            "iPhone15,2",
+            "iPhone15,3",
+            "iPhone15,4",
+            "iPhone15,5",
+            "iPhone16,1",
+            "iPhone16,2",
+            "iPhone17,1",
+            "iPhone17,2",
+            "iPhone17,3",
+            "iPhone17,4",
+            "iPhone17,5",
+            "iPhone18,1",
+            "iPhone18,2",
+            "iPhone18,3",
+            "iPhone18,4",
+            "iPhone18,5",
+            "iPhone19,2",
+            "iPhone19,3",
+            "iPhone19,4",
+            "iPhone19,7"
+          ],
+          "CVEs": {
+            "CVE-2026-114015": {},
+            "CVE-2026-145443": {},
+            "CVE-2026-145459": {
+              "ActivelyExploited": true,
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+            }
+          },
+          "ActivelyExploitedCVEs": [
+            "CVE-2026-145459"
+          ],
+          "UniqueCVEsCount": 3,
+          "DaysSincePreviousRelease": 7,
+          "DeviceScope": "universal",
+          "UpdateSummary": {
+            "Priority": "critical",
+            "Summary": "Contains 1 actively exploited vulnerability",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
+            "Stats": {
+              "Exploited": 1,
+              "Critical": 0,
+              "High": 0,
+              "Medium": 0,
+              "Low": 0,
+              "Remote": 0,
+              "Total": 3
+            }
+          }
+        },
         {
           "UpdateName": "iOS 27.3 and iPadOS 27.3",
           "ProductName": "iOS and iPadOS",
@@ -310,7 +295,7 @@
             "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "iOS has been updated to version 27.3, released on December 14, 2026. This update addresses 137 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
+          "SecurityInfoContext": "iOS 27.3 was released on December 14, 2026. This release addressed 137 security issues (including one exploited in other products, per CISA KEV). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -549,6 +534,12 @@
           "UniqueCVEsCount": 137,
           "DaysSincePreviousRelease": 35,
           "DeviceScope": "universal",
+          "SupersededBy": {
+            "ProductVersion": "27.3.1",
+            "Build": "24C6101",
+            "ReleaseDate": "2026-12-21T00:00:00Z",
+            "DaysLater": 7
+          },
           "UpdateSummary": {
             "Priority": "high",
             "Summary": "Fixes 1 vulnerability exploited in other products (CISA KEV: Google Chromium)",
@@ -1718,6 +1709,58 @@
       },
       "SecurityReleases": [
         {
+          "UpdateName": "iPadOS 26.7.5",
+          "ProductName": "iOS and iPadOS",
+          "ProductVersion": "26.7.5",
+          "Build": "23H6250",
+          "AllBuilds": [
+            "23H6250",
+            "23H250"
+          ],
+          "ReleaseDate": "2026-12-21T00:00:00Z",
+          "ExpirationDate": "2027-03-21",
+          "ReleaseType": "OS",
+          "SecurityInfo": "https://support.apple.com/en-us/150282",
+          "SecurityInfoContext": "iOS 26.7.5 was released on December 21, 2026. This release addressed one security issue. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SupportedDevices": [
+            "iPad11,1",
+            "iPad11,2",
+            "iPad11,3",
+            "iPad11,4",
+            "iPad11,6",
+            "iPad11,7",
+            "iPad8,1",
+            "iPad8,2",
+            "iPad8,3",
+            "iPad8,4",
+            "iPad8,5",
+            "iPad8,6",
+            "iPad8,7",
+            "iPad8,8"
+          ],
+          "CVEs": {
+            "CVE-2026-114015": {}
+          },
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 7,
+          "DeviceScope": "device-specific",
+          "UpdateSummary": {
+            "Priority": "medium",
+            "Summary": "Addresses 1 security issue",
+            "Recommendation": "Update to stay secure - security fixes available",
+            "Stats": {
+              "Exploited": 0,
+              "Critical": 0,
+              "High": 0,
+              "Medium": 0,
+              "Low": 0,
+              "Remote": 0,
+              "Total": 1
+            }
+          }
+        },
+        {
           "UpdateName": "iPadOS 26.7.4",
           "ProductName": "iOS and iPadOS",
           "ProductVersion": "26.7.4",
@@ -1861,6 +1904,12 @@
           "UniqueCVEsCount": 97,
           "DaysSincePreviousRelease": 35,
           "DeviceScope": "device-specific",
+          "SupersededBy": {
+            "ProductVersion": "26.7.5",
+            "Build": "23H6250",
+            "ReleaseDate": "2026-12-21T00:00:00Z",
+            "DaysLater": 7
+          },
           "UpdateSummary": {
             "Priority": "high",
             "Summary": "Addresses 97 security issues",
@@ -3856,30 +3905,19 @@
     {
       "OSVersion": "18",
       "Latest": {
-        "UpdateName": "iOS 18.7.12 and iPadOS 18.7.12",
+        "UpdateName": "iOS 18.7.13 and iPadOS 18.7.13",
         "ProductName": "iOS and iPadOS",
-        "ProductVersion": "18.7.12",
-        "Build": "22H6390",
+        "ProductVersion": "18.7.13",
+        "Build": "22H6401",
         "AllBuilds": [
-          "22H6390",
-          "22H390"
+          "22H6401",
+          "22H401"
         ],
-        "ReleaseDate": "2026-11-09T00:00:00Z",
+        "ReleaseDate": "2026-12-21T00:00:00Z",
         "ExpirationDate": "2027-03-21",
         "ReleaseType": "OS",
-        "SecurityInfo": "https://support.apple.com/en-us/149717",
-        "Advisory": {
-          "ID": "APPLE-SA-149717",
-          "Number": "149717",
-          "URL": "https://support.apple.com/en-us/149717",
-          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149717.json",
-          "Severity": "Medium",
-          "Revision": "1",
-          "Updated": "2026-11-09T00:00:00Z",
-          "AvailableFor": "iPhone XS, iPhone XS Max, iPhone XR, iPad 7th generation",
-          "Source": "Apple"
-        },
-        "SecurityInfoContext": "iOS has been updated to version 18.7.12, released on November 09, 2026. This update addresses 6 security issues and is the most recent approved version.",
+        "SecurityInfo": "https://support.apple.com/en-us/150283",
+        "SecurityInfoContext": "iOS has been updated to version 18.7.13, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
         "SupportedDevices": [
           "iPad7,11",
           "iPad7,12",
@@ -3889,20 +3927,15 @@
           "iPhone11,8"
         ],
         "CVEs": {
-          "CVE-2026-113964": {},
-          "CVE-2026-113965": {},
-          "CVE-2026-113968": {},
-          "CVE-2026-113969": {},
-          "CVE-2026-113970": {},
-          "CVE-2026-113971": {}
+          "CVE-2026-114015": {}
         },
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 6,
-        "DaysSincePreviousRelease": 14,
+        "UniqueCVEsCount": 1,
+        "DaysSincePreviousRelease": 42,
         "DeviceScope": "universal",
         "UpdateSummary": {
           "Priority": "medium",
-          "Summary": "Addresses 6 security issues",
+          "Summary": "Addresses 1 security issue",
           "Recommendation": "Update to stay secure - security fixes available",
           "Stats": {
             "Exploited": 0,
@@ -3911,11 +3944,55 @@
             "Medium": 0,
             "Low": 0,
             "Remote": 0,
-            "Total": 6
+            "Total": 1
           }
         }
       },
       "SecurityReleases": [
+        {
+          "UpdateName": "iOS 18.7.13 and iPadOS 18.7.13",
+          "ProductName": "iOS and iPadOS",
+          "ProductVersion": "18.7.13",
+          "Build": "22H6401",
+          "AllBuilds": [
+            "22H6401",
+            "22H401"
+          ],
+          "ReleaseDate": "2026-12-21T00:00:00Z",
+          "ExpirationDate": "2027-03-21",
+          "ReleaseType": "OS",
+          "SecurityInfo": "https://support.apple.com/en-us/150283",
+          "SecurityInfoContext": "iOS has been updated to version 18.7.13, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
+          "SupportedDevices": [
+            "iPad7,11",
+            "iPad7,12",
+            "iPhone11,2",
+            "iPhone11,4",
+            "iPhone11,6",
+            "iPhone11,8"
+          ],
+          "CVEs": {
+            "CVE-2026-114015": {}
+          },
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 42,
+          "DeviceScope": "universal",
+          "UpdateSummary": {
+            "Priority": "medium",
+            "Summary": "Addresses 1 security issue",
+            "Recommendation": "Update to stay secure - security fixes available",
+            "Stats": {
+              "Exploited": 0,
+              "Critical": 0,
+              "High": 0,
+              "Medium": 0,
+              "Low": 0,
+              "Remote": 0,
+              "Total": 1
+            }
+          }
+        },
         {
           "UpdateName": "iOS 18.7.12 and iPadOS 18.7.12",
           "ProductName": "iOS and iPadOS",
@@ -3940,7 +4017,7 @@
             "AvailableFor": "iPhone XS, iPhone XS Max, iPhone XR, iPad 7th generation",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "iOS has been updated to version 18.7.12, released on November 09, 2026. This update addresses 6 security issues and is the most recent approved version.",
+          "SecurityInfoContext": "iOS 18.7.12 was released on November 09, 2026. This release addressed 6 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "iPad7,11",
             "iPad7,12",
@@ -3961,6 +4038,12 @@
           "UniqueCVEsCount": 6,
           "DaysSincePreviousRelease": 14,
           "DeviceScope": "universal",
+          "SupersededBy": {
+            "ProductVersion": "18.7.13",
+            "Build": "22H6401",
+            "ReleaseDate": "2026-12-21T00:00:00Z",
+            "DaysLater": 42
+          },
           "UpdateSummary": {
             "Priority": "medium",
             "Summary": "Addresses 6 security issues",
@@ -6299,7 +6382,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-21T19:09:21.047705633Z"
+      "Retrieved": "2026-12-21T20:10:46.874533148Z"
     },
     "KEV": {
       "Layer": 2,
@@ -8618,6 +8701,16 @@
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
       }
     },
+    "CVE-2026-114015": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150145",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Sequoia"
+      }
+    },
     "CVE-2026-114016": {
       "Exploited": false,
       "Apple": {
@@ -9886,6 +9979,15 @@
         "Impact": "Processing maliciously crafted web content may lead to memory corruption",
         "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+      }
+    },
+    "CVE-2026-145459": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
       }
     },
     "CVE-2026-20649": {

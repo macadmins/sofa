@@ -2,36 +2,25 @@
   "SchemaVersion": "2026.11.15.1",
   "OSName": "watchOS",
   "Version": "2.0",
-  "UpdateHash": "88ea33af15d6266441d835e41b0c4674df7a9d599c8c7b4628db07896f7ddc01",
-  "LastCheck": "2026-12-21T19:09:21.799967424+00:00",
+  "UpdateHash": "45b20672c21295973f827bb525714d1fb79b7d2d3e520074d86ef20743f21732",
+  "LastCheck": "2026-12-21T20:10:47.963725261+00:00",
   "OSVersions": [
     {
       "OSVersion": "watchOS 27",
       "Latest": {
-        "UpdateName": "watchOS 27.3",
+        "UpdateName": "watchOS 27.3.1",
         "ProductName": "watchOS",
-        "ProductVersion": "27.3",
-        "Build": "24S6310",
+        "ProductVersion": "27.3.1",
+        "Build": "24S6320",
         "AllBuilds": [
-          "24S6310",
-          "24S310"
+          "24S6320",
+          "24S320"
         ],
-        "ReleaseDate": "2026-12-14T00:00:00Z",
+        "ReleaseDate": "2026-12-21T00:00:00Z",
         "ExpirationDate": "2027-03-21",
         "ReleaseType": "OS",
-        "SecurityInfo": "https://support.apple.com/en-us/150147",
-        "Advisory": {
-          "ID": "APPLE-SA-150147",
-          "Number": "150147",
-          "URL": "https://support.apple.com/en-us/150147",
-          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150147.json",
-          "Severity": "Medium",
-          "Revision": "1",
-          "Updated": "2026-12-14T00:00:00Z",
-          "AvailableFor": "Apple Watch Series 9 and later",
-          "Source": "Apple"
-        },
-        "SecurityInfoContext": "watchOS has been updated to version 27.3, released on December 14, 2026. This update addresses 61 security issues and is the most recent approved version.",
+        "SecurityInfo": "https://support.apple.com/en-us/150290",
+        "SecurityInfoContext": "watchOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
         "SupportedDevices": [
           "Watch7,1",
           "Watch7,10",
@@ -58,74 +47,14 @@
           "Watch8,5"
         ],
         "CVEs": {
-          "CVE-2026-112411": {},
-          "CVE-2026-113882": {},
-          "CVE-2026-113920": {},
-          "CVE-2026-113926": {},
-          "CVE-2026-113927": {},
-          "CVE-2026-113928": {},
-          "CVE-2026-113931": {},
-          "CVE-2026-113973": {},
-          "CVE-2026-113975": {},
-          "CVE-2026-113977": {},
-          "CVE-2026-114001": {},
-          "CVE-2026-132313": {},
-          "CVE-2026-132330": {},
-          "CVE-2026-132349": {},
-          "CVE-2026-132350": {},
-          "CVE-2026-132369": {},
-          "CVE-2026-132386": {},
-          "CVE-2026-132402": {},
-          "CVE-2026-132408": {},
-          "CVE-2026-132409": {},
-          "CVE-2026-132416": {},
-          "CVE-2026-132418": {},
-          "CVE-2026-132427": {},
-          "CVE-2026-132439": {},
-          "CVE-2026-132441": {},
-          "CVE-2026-132442": {},
-          "CVE-2026-132445": {},
-          "CVE-2026-132463": {},
-          "CVE-2026-132465": {},
-          "CVE-2026-132467": {},
-          "CVE-2026-132470": {},
-          "CVE-2026-132490": {},
-          "CVE-2026-132509": {},
-          "CVE-2026-132512": {},
-          "CVE-2026-132514": {},
-          "CVE-2026-132515": {},
-          "CVE-2026-132521": {},
-          "CVE-2026-132524": {},
-          "CVE-2026-132526": {},
-          "CVE-2026-132530": {},
-          "CVE-2026-132531": {},
-          "CVE-2026-132534": {},
-          "CVE-2026-132537": {},
-          "CVE-2026-132549": {},
-          "CVE-2026-132552": {},
-          "CVE-2026-132555": {},
-          "CVE-2026-132557": {},
-          "CVE-2026-145386": {},
-          "CVE-2026-145396": {},
-          "CVE-2026-145398": {},
-          "CVE-2026-145400": {},
-          "CVE-2026-145401": {},
-          "CVE-2026-145402": {},
-          "CVE-2026-145403": {},
-          "CVE-2026-145410": {},
-          "CVE-2026-145421": {},
-          "CVE-2026-145424": {},
-          "CVE-2026-145427": {},
-          "CVE-2026-145436": {},
-          "CVE-2026-145439": {},
-          "CVE-2026-145441": {}
+          "CVE-2026-114015": {}
         },
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 61,
-        "DaysSincePreviousRelease": 35,
+        "UniqueCVEsCount": 1,
+        "DaysSincePreviousRelease": 7,
         "UpdateSummary": {
-          "Priority": "high",
-          "Summary": "Addresses 61 security issues",
+          "Priority": "medium",
+          "Summary": "Addresses 1 security issue",
           "Recommendation": "Update to stay secure - security fixes available",
           "Stats": {
             "Exploited": 0,
@@ -134,11 +63,71 @@
             "Medium": 0,
             "Low": 0,
             "Remote": 0,
-            "Total": 61
+            "Total": 1
           }
         }
       },
       "SecurityReleases": [
+        {
+          "UpdateName": "watchOS 27.3.1",
+          "ProductName": "watchOS",
+          "ProductVersion": "27.3.1",
+          "Build": "24S6320",
+          "AllBuilds": [
+            "24S6320",
+            "24S320"
+          ],
+          "ReleaseDate": "2026-12-21T00:00:00Z",
+          "ExpirationDate": "2027-03-21",
+          "ReleaseType": "OS",
+          "SecurityInfo": "https://support.apple.com/en-us/150290",
+          "SecurityInfoContext": "watchOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
+          "SupportedDevices": [
+            "Watch7,1",
+            "Watch7,10",
+            "Watch7,11",
+            "Watch7,12",
+            "Watch7,13",
+            "Watch7,14",
+            "Watch7,15",
+            "Watch7,16",
+            "Watch7,17",
+            "Watch7,18",
+            "Watch7,19",
+            "Watch7,2",
+            "Watch7,20",
+            "Watch7,3",
+            "Watch7,4",
+            "Watch7,5",
+            "Watch7,8",
+            "Watch7,9",
+            "Watch8,1",
+            "Watch8,2",
+            "Watch8,3",
+            "Watch8,4",
+            "Watch8,5"
+          ],
+          "CVEs": {
+            "CVE-2026-114015": {}
+          },
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 7,
+          "UpdateSummary": {
+            "Priority": "medium",
+            "Summary": "Addresses 1 security issue",
+            "Recommendation": "Update to stay secure - security fixes available",
+            "Stats": {
+              "Exploited": 0,
+              "Critical": 0,
+              "High": 0,
+              "Medium": 0,
+              "Low": 0,
+              "Remote": 0,
+              "Total": 1
+            }
+          }
+        },
         {
           "UpdateName": "watchOS 27.3",
           "ProductName": "watchOS",
@@ -163,7 +152,7 @@
             "AvailableFor": "Apple Watch Series 9 and later",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "watchOS has been updated to version 27.3, released on December 14, 2026. This update addresses 61 security issues and is the most recent approved version.",
+          "SecurityInfoContext": "watchOS 27.3 was released on December 14, 2026. This release addressed 61 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "Watch7,1",
             "Watch7,10",
@@ -255,6 +244,12 @@
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 61,
           "DaysSincePreviousRelease": 35,
+          "SupersededBy": {
+            "ProductVersion": "27.3.1",
+            "Build": "24S6320",
+            "ReleaseDate": "2026-12-21T00:00:00Z",
+            "DaysLater": 7
+          },
           "UpdateSummary": {
             "Priority": "high",
             "Summary": "Addresses 61 security issues",
@@ -828,30 +823,19 @@
     {
       "OSVersion": "watchOS 26",
       "Latest": {
-        "UpdateName": "watchOS 26.6.1",
+        "UpdateName": "watchOS 26.6.2",
         "ProductName": "watchOS",
-        "ProductVersion": "26.6.1",
-        "Build": "23U95",
+        "ProductVersion": "26.6.2",
+        "Build": "23U6101",
         "AllBuilds": [
-          "23U95",
-          "23U6095"
+          "23U6101",
+          "23U101"
         ],
-        "ReleaseDate": "2026-11-09T00:00:00Z",
+        "ReleaseDate": "2026-12-21T00:00:00Z",
         "ExpirationDate": "2027-03-21",
         "ReleaseType": "OS",
-        "SecurityInfo": "https://support.apple.com/en-us/149723",
-        "Advisory": {
-          "ID": "APPLE-SA-149723",
-          "Number": "149723",
-          "URL": "https://support.apple.com/en-us/149723",
-          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149723.json",
-          "Severity": "Medium",
-          "Revision": "2",
-          "Updated": "2026-11-09T23:50:39Z",
-          "AvailableFor": "Apple Watch Series 6, Apple Watch Series 7, Apple Watch Series 8, Apple Watch SE (2nd generation), and Apple Watch Ultra",
-          "Source": "Apple"
-        },
-        "SecurityInfoContext": "watchOS has been updated to version 26.6.1, released on November 09, 2026. This update addresses 5 security issues and is the most recent approved version.",
+        "SecurityInfo": "https://support.apple.com/en-us/150291",
+        "SecurityInfoContext": "watchOS has been updated to version 26.6.2, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
         "SupportedDevices": [
           "Watch6,1",
           "Watch6,10",
@@ -872,18 +856,14 @@
           "Watch6,9"
         ],
         "CVEs": {
-          "CVE-2026-113964": {},
-          "CVE-2026-113965": {},
-          "CVE-2026-113968": {},
-          "CVE-2026-113969": {},
-          "CVE-2026-113970": {}
+          "CVE-2026-114015": {}
         },
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 5,
-        "DaysSincePreviousRelease": 105,
+        "UniqueCVEsCount": 1,
+        "DaysSincePreviousRelease": 42,
         "UpdateSummary": {
           "Priority": "medium",
-          "Summary": "Addresses 5 security issues",
+          "Summary": "Addresses 1 security issue",
           "Recommendation": "Update to stay secure - security fixes available",
           "Stats": {
             "Exploited": 0,
@@ -892,11 +872,65 @@
             "Medium": 0,
             "Low": 0,
             "Remote": 0,
-            "Total": 5
+            "Total": 1
           }
         }
       },
       "SecurityReleases": [
+        {
+          "UpdateName": "watchOS 26.6.2",
+          "ProductName": "watchOS",
+          "ProductVersion": "26.6.2",
+          "Build": "23U6101",
+          "AllBuilds": [
+            "23U6101",
+            "23U101"
+          ],
+          "ReleaseDate": "2026-12-21T00:00:00Z",
+          "ExpirationDate": "2027-03-21",
+          "ReleaseType": "OS",
+          "SecurityInfo": "https://support.apple.com/en-us/150291",
+          "SecurityInfoContext": "watchOS has been updated to version 26.6.2, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
+          "SupportedDevices": [
+            "Watch6,1",
+            "Watch6,10",
+            "Watch6,11",
+            "Watch6,12",
+            "Watch6,13",
+            "Watch6,14",
+            "Watch6,15",
+            "Watch6,16",
+            "Watch6,17",
+            "Watch6,18",
+            "Watch6,2",
+            "Watch6,3",
+            "Watch6,4",
+            "Watch6,6",
+            "Watch6,7",
+            "Watch6,8",
+            "Watch6,9"
+          ],
+          "CVEs": {
+            "CVE-2026-114015": {}
+          },
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 42,
+          "UpdateSummary": {
+            "Priority": "medium",
+            "Summary": "Addresses 1 security issue",
+            "Recommendation": "Update to stay secure - security fixes available",
+            "Stats": {
+              "Exploited": 0,
+              "Critical": 0,
+              "High": 0,
+              "Medium": 0,
+              "Low": 0,
+              "Remote": 0,
+              "Total": 1
+            }
+          }
+        },
         {
           "UpdateName": "watchOS 26.6.1",
           "ProductName": "watchOS",
@@ -921,7 +955,7 @@
             "AvailableFor": "Apple Watch Series 6, Apple Watch Series 7, Apple Watch Series 8, Apple Watch SE (2nd generation), and Apple Watch Ultra",
             "Source": "Apple"
           },
-          "SecurityInfoContext": "watchOS has been updated to version 26.6.1, released on November 09, 2026. This update addresses 5 security issues and is the most recent approved version.",
+          "SecurityInfoContext": "watchOS 26.6.1 was released on November 09, 2026. This release addressed 5 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -951,6 +985,12 @@
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 5,
           "DaysSincePreviousRelease": 105,
+          "SupersededBy": {
+            "ProductVersion": "26.6.2",
+            "Build": "23U6101",
+            "ReleaseDate": "2026-12-21T00:00:00Z",
+            "DaysLater": 42
+          },
           "UpdateSummary": {
             "Priority": "medium",
             "Summary": "Addresses 5 security issues",
@@ -1811,7 +1851,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-21T19:09:21.047705633Z"
+      "Retrieved": "2026-12-21T20:10:46.874533148Z"
     },
     "KEV": {
       "Layer": 2,
@@ -2719,6 +2759,16 @@
         "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
         "Description": "An integer overflow was addressed with improved input validation.",
         "AvailableFor": "Apple Watch Series 9 and later"
+      }
+    },
+    "CVE-2026-114015": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-150145",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Sequoia"
       }
     },
     "CVE-2026-114024": {

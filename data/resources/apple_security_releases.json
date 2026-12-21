@@ -85,7 +85,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "285131aa768e",
@@ -108,7 +108,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "83d9d1670fc0",
@@ -418,7 +418,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "839858d77951",
@@ -566,6 +566,28 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/121012",
+      "parser_version": 2
+    },
+    {
+      "id": "771cbede5511",
+      "name": "HomePod Software Version 27.3.1",
+      "url": "https://support.apple.com/en-us/150298",
+      "os_type": "other",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -1063,6 +1085,31 @@
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150186.json",
       "page_sig": "d1cb2cc0feeb42e4",
+      "parser_version": 2
+    },
+    {
+      "id": "dcc1b253fa0e",
+      "name": "HomeView Software Version 27.3.1",
+      "url": "https://support.apple.com/en-us/150294",
+      "os_type": "other",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145443",
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-145443": {
+          "severity": "medium",
+          "matched_pattern": "severity: information disclosure",
+          "tags": [
+            "info-disclosure",
+            "webkit"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -4243,7 +4290,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "76d17d671b60",
@@ -4300,7 +4347,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "00c044739ea6",
@@ -30560,6 +30607,28 @@
       "parser_version": 2
     },
     {
+      "id": "44a9d69d651c",
+      "name": "iOS 18.7.13 and iPadOS 18.7.13",
+      "url": "https://support.apple.com/en-us/150283",
+      "os_type": "ios",
+      "version": "18.7.13",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "f8df7014e8de",
       "name": "iOS 18.7.2 and iPadOS 18.7.2",
       "url": "https://support.apple.com/en-us/125633",
@@ -39079,6 +39148,43 @@
       "parser_version": 2
     },
     {
+      "id": "57d16f2a5f5f",
+      "name": "iOS 27.3.1 and iPadOS 27.3.1",
+      "url": "https://support.apple.com/en-us/150281",
+      "os_type": "ios",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145459",
+        "CVE-2026-145443",
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-145443": {
+          "severity": "medium",
+          "matched_pattern": "severity: information disclosure",
+          "tags": [
+            "info-disclosure",
+            "webkit"
+          ]
+        },
+        "CVE-2026-145459": {
+          "apple_statement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+          "exploited": true,
+          "severity": "high",
+          "remote": true,
+          "matched_pattern": "exploit: apple is aware of a report that this issue may have been exploited; severity: arbitrary code execution; remote: maliciously crafted",
+          "tags": [
+            "actively-exploited",
+            "arbitrary-code"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "d38d37275c82",
       "name": "iPadOS 14.7",
       "url": "https://support.apple.com/kb/HT212601",
@@ -39383,6 +39489,28 @@
       "cve_context": {
         "CVE-2026-28950": {
           "exploited": false
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
+      "id": "3e31acd131e9",
+      "name": "iPadOS 17.7.12",
+      "url": "https://support.apple.com/en-us/150284",
+      "os_type": "ios",
+      "version": "17.7.12",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
@@ -40675,6 +40803,28 @@
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150142.json",
       "page_sig": "969b2d3476a6e56c",
+      "parser_version": 2
+    },
+    {
+      "id": "0bf1de6a9f4d",
+      "name": "iPadOS 26.7.5",
+      "url": "https://support.apple.com/en-us/150282",
+      "os_type": "ios",
+      "version": "26.7.5",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -55135,6 +55285,31 @@
       "parser_version": 2
     },
     {
+      "id": "06c821c4e6bc",
+      "name": "macOS Golden Gate 27.3.1",
+      "url": "https://support.apple.com/en-us/150285",
+      "os_type": "macos",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145443",
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-145443": {
+          "severity": "medium",
+          "matched_pattern": "severity: information disclosure",
+          "tags": [
+            "info-disclosure",
+            "webkit"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "e1bd69a8f6b1",
       "name": "macOS Monterey 12.0",
       "url": null,
@@ -61044,7 +61219,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "1d1d80ac6a30",
@@ -61733,7 +61908,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "9c0060e6b94c",
@@ -62338,7 +62513,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "59e893a1aed1",
@@ -67734,6 +67909,28 @@
       "parser_version": 2
     },
     {
+      "id": "5f854a2940f0",
+      "name": "macOS Sequoia 15.8.5",
+      "url": "https://support.apple.com/en-us/150287",
+      "os_type": "macos",
+      "version": "15.8.5",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "b952d70b7c8f",
       "name": "macOS Server 5.11",
       "url": "https://support.apple.com/kb/HT211932",
@@ -70262,7 +70459,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "574c864dcbfe",
@@ -70951,7 +71148,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "52104f825607",
@@ -71869,6 +72066,28 @@
           "matched_pattern": "remote: maliciously crafted",
           "tags": [
             "out-of-bounds"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
+      "id": "c209f3fabc8c",
+      "name": "macOS Sonoma 14.8.10",
+      "url": "https://support.apple.com/en-us/150288",
+      "os_type": "macos",
+      "version": "14.8.10",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
           ]
         }
       },
@@ -80069,6 +80288,28 @@
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150144.json",
       "page_sig": "40015110fb9ba604",
+      "parser_version": 2
+    },
+    {
+      "id": "5e88b3805c8e",
+      "name": "macOS Tahoe 26.7.5",
+      "url": "https://support.apple.com/en-us/150286",
+      "os_type": "macos",
+      "version": "26.7.5",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -92504,7 +92745,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "04fc2ba4691e",
@@ -97271,6 +97512,28 @@
       "parser_version": 2
     },
     {
+      "id": "6576440f8b91",
+      "name": "tvOS 27.3.1",
+      "url": "https://support.apple.com/en-us/150289",
+      "os_type": "tvos",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "85bdd5eaf21a",
       "name": "visionOS 1.0.2",
       "url": "https://support.apple.com/en-us/118479",
@@ -97690,7 +97953,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "edacbe79f3ef",
@@ -103942,6 +104205,31 @@
       "parser_version": 2
     },
     {
+      "id": "4bfec746d536",
+      "name": "visionOS 27.3.1",
+      "url": "https://support.apple.com/en-us/150292",
+      "os_type": "visionos",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145443",
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-145443": {
+          "severity": "medium",
+          "matched_pattern": "severity: information disclosure",
+          "tags": [
+            "info-disclosure",
+            "webkit"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "c4152cbcafb1",
       "name": "watchOS 10",
       "url": "https://support.apple.com/kb/HT213937",
@@ -108213,6 +108501,28 @@
       "parser_version": 2
     },
     {
+      "id": "473d5707e432",
+      "name": "watchOS 26.6.2",
+      "url": "https://support.apple.com/en-us/150291",
+      "os_type": "watchos",
+      "version": "26.6.2",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "parser_version": 2
+    },
+    {
       "id": "aa7119755265",
       "name": "watchOS 27",
       "url": "https://support.apple.com/en-us/149037",
@@ -109656,6 +109966,28 @@
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150147.json",
       "page_sig": "45de7f7498cd9fea",
+      "parser_version": 2
+    },
+    {
+      "id": "624d48d8f0c5",
+      "name": "watchOS 27.3.1",
+      "url": "https://support.apple.com/en-us/150290",
+      "os_type": "watchos",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-114015": {
+          "exploited": false,
+          "tags": [
+            "security"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
       "parser_version": 2
     },
     {
@@ -116525,21 +116857,13 @@
     }
   ],
   "metadata": {
-    "fetch_timestamp": "2026-12-21T19:09:21.047705633Z",
-    "total_releases": 767,
+    "fetch_timestamp": "2026-12-21T20:10:46.874533148Z",
+    "total_releases": 781,
     "cached": 129,
-    "fetched": 638,
+    "fetched": 652,
     "errors": [
-      "Compressor 4.11.1: detail fetch failed, carried forward 1 CVEs",
-      "macOS Sequoia 15.4: detail fetch failed, carried forward 165 CVEs",
-      "macOS Sequoia 15.3: detail fetch failed, carried forward 72 CVEs",
-      "macOS Sonoma 14.7.3: detail fetch failed, carried forward 48 CVEs",
-      "Safari 18.1: detail fetch failed, carried forward 5 CVEs",
-      "macOS Sequoia 15.1: detail fetch failed, carried forward 82 CVEs",
-      "Apple Music 1.5.0.152 for Windows: detail fetch failed, carried forward 1 CVEs",
-      "macOS Sonoma 14.6: detail fetch failed, carried forward 80 CVEs",
-      "visionOS 1.2: detail fetch failed, carried forward 24 CVEs",
-      "tvOS 17.5: detail fetch failed, carried forward 28 CVEs"
+      "App Store Connect 3.0: detail fetch failed, carried forward 1 CVEs",
+      "Safari 18: detail fetch failed, carried forward 7 CVEs"
     ],
     "archive_fetched_at": "2026-12-20T18:36:00.938268190Z"
   }
