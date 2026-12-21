@@ -1,49 +1,49 @@
 {
   "version": "3.0",
-  "generated": "2026-12-21T18:34:39Z",
+  "generated": "2026-12-21T19:09:22Z",
   "data_repo": {
-    "commit": "76de11dfcec05055b85a3aba6823d8e02f09fca0",
-    "commit_short": "76de11d",
+    "commit": "900d28f47ced45c1779c1b68a89162655d58f879",
+    "commit_short": "900d28f",
     "branch": "main",
-    "commit_date": "2026-12-21T18:18:52Z",
+    "commit_date": "2026-12-21T18:48:06Z",
     "dirty": true
   },
   "pipeline": {
     "gather": {
-      "last_run": "2026-12-21T18:34:27Z",
+      "last_run": "2026-12-21T19:08:57Z",
       "sources": {
         "beta": {
-          "last_fetch": "2026-12-21T18:34:25Z",
-          "current_hash": "38f18ca221a877f598fea0431c5642815a98622c3fac7230f179756004003e58",
-          "previous_hash": "18fca182b2ad42e7b68bc78708c6463827f6dc2e2294741029b3738fc8cb3bdd",
+          "last_fetch": "2026-12-21T19:08:54Z",
+          "current_hash": "b9cc00b9df2e7d9b7633fd6fc01aa13d35d44933027fc3f8ae2a608dccc9baae",
+          "previous_hash": "38f18ca221a877f598fea0431c5642815a98622c3fac7230f179756004003e58",
           "changed": true
         },
         "gdmf": {
-          "last_fetch": "2026-12-21T18:34:23Z",
-          "current_hash": "8ee883663e47567b2618d1de4bf1f32e8108315cb8c6f746e44a8250cea16564",
+          "last_fetch": "2026-12-21T19:08:52Z",
+          "current_hash": "68f0ef7be34ae6c7d255e786068808b055307ca73a313c795ad62fd3852c5168",
           "previous_hash": "8ee883663e47567b2618d1de4bf1f32e8108315cb8c6f746e44a8250cea16564",
-          "changed": false
+          "changed": true
         },
         "ipsw": {
-          "last_fetch": "2026-12-21T18:34:24Z",
-          "current_hash": "0752a351fcb640d66b574e8658ba1bcd96f380ad009f17a3f4fd0a870aa5c787",
-          "previous_hash": "652c7a73f81efb62bc6187514ce3994f72a2a608e493ea95142b2bf0b3560874",
+          "last_fetch": "2026-12-21T19:08:54Z",
+          "current_hash": "d1e808d7a0035c80095216b4e96cf460d96cb77a504f31b8c83e7aed101c69fc",
+          "previous_hash": "0752a351fcb640d66b574e8658ba1bcd96f380ad009f17a3f4fd0a870aa5c787",
           "changed": true
         },
         "kev": {
-          "last_fetch": "2026-12-21T18:34:22Z",
-          "current_hash": "8b3ebca5a8bcba2f08e66eb1e494daf86fee6fa6f0b0c11ff001a6ac8f9ba8af",
-          "previous_hash": "1ba0b729a0d69ba23374367da7a02e0ea0afe8851366921bc8ee2f9af005c468",
+          "last_fetch": "2026-12-21T19:08:52Z",
+          "current_hash": "6908b6c75753871016dc4487ed226b2685cccc0c148f107387df374a74b8a141",
+          "previous_hash": "8b3ebca5a8bcba2f08e66eb1e494daf86fee6fa6f0b0c11ff001a6ac8f9ba8af",
           "changed": true
         },
         "uma": {
-          "last_fetch": "2026-12-21T18:34:26Z",
-          "current_hash": "9f9c87794217a740962b26edad2a8082356f60e0e0cf0cb436b7b9df5dd75e0e",
-          "previous_hash": "f8760ee51a825212eda74c11aea7ff3fea84683a7406864841ecb2ecad150f70",
+          "last_fetch": "2026-12-21T19:08:55Z",
+          "current_hash": "f8760ee51a825212eda74c11aea7ff3fea84683a7406864841ecb2ecad150f70",
+          "previous_hash": "9f9c87794217a740962b26edad2a8082356f60e0e0cf0cb436b7b9df5dd75e0e",
           "changed": true
         },
         "xprotect": {
-          "last_fetch": "2026-12-21T18:34:27Z",
+          "last_fetch": "2026-12-21T19:08:57Z",
           "current_hash": "65383da5d7e825bb0d9e1e7b7cbaebee1ff9b14618ea8cb9b097f504978b63f2",
           "previous_hash": "65383da5d7e825bb0d9e1e7b7cbaebee1ff9b14618ea8cb9b097f504978b63f2",
           "changed": false
@@ -51,124 +51,125 @@
       },
       "changes_detected": [
         "beta",
+        "gdmf",
         "ipsw",
         "kev",
         "uma"
       ]
     },
     "fetch": {
-      "last_run_start": "2026-12-21T18:34:27Z",
-      "last_run_end": "2026-12-21T18:34:37Z",
+      "last_run_start": "2026-12-21T19:08:58Z",
+      "last_run_end": "2026-12-21T19:09:21Z",
       "mode": "online",
       "releases_fetched": 767,
-      "current_hash": "94b7e4e64335e31bc5788d95f2b020c39c6860f64b79150cfeee3f07a5f44736",
-      "previous_hash": "b401061ea7e6ffd26abc8ccdd441951f2867a1ac0d4b73c21c63c9c0ba87a092",
-      "performance_stats": "74.58 releases/sec"
+      "current_hash": "8e137887073a589b82c69eedff30413e54e923d47cb9d2f599db80bf939bac75",
+      "previous_hash": "94b7e4e64335e31bc5788d95f2b020c39c6860f64b79150cfeee3f07a5f44736",
+      "performance_stats": "32.59 releases/sec"
     },
     "build": {
-      "last_run": "2026-12-21T18:34:38Z",
+      "last_run": "2026-12-21T19:09:21Z",
       "v1": {
-        "last_run": "2026-12-21T18:34:38Z",
+        "last_run": "2026-12-21T19:09:21Z",
         "platforms": {
           "ios": {
             "current_hash": "cde8dbfc5c1e54b9891a25c429d9214bfc2eb20ea46528b064e390e73bd1e2cd",
             "previous_hash": null,
             "entries": 3,
             "size_bytes": 136611,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "macos": {
             "current_hash": "44402e822de0b79c49f437e7e88e4bce7528f6a7fa77d37142bd750de3969243",
             "previous_hash": null,
             "entries": 6,
-            "size_bytes": 643066,
-            "last_updated": "2026-12-21T18:34:37Z"
+            "size_bytes": 643070,
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "safari": {
             "current_hash": "bde26c1f461dfd4e840d29063f5e07fa0bf5ded6a65fe61b4657e1d3fd0def62",
             "previous_hash": null,
             "entries": 3,
             "size_bytes": 71586,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "tvos": {
             "current_hash": "77f31ddba00d8b8683d59dfe7aaff589a99bb117cd0ef9af7b0716120ec9d1be",
             "previous_hash": null,
             "entries": 2,
             "size_bytes": 32994,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "visionos": {
             "current_hash": "c5c950cdcdceed000c0cec29d388daccc1d1dab2492781914f31b2b1282bffca",
             "previous_hash": null,
             "entries": 2,
             "size_bytes": 42442,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "watchos": {
             "current_hash": "dfdcea7228fa55500e48520056d4cb14ffea61ed80b414a986f45f98026a8e29",
             "previous_hash": null,
             "entries": 0,
             "size_bytes": 126,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           }
         }
       },
       "v2": {
-        "last_run": "2026-12-21T18:34:38Z",
+        "last_run": "2026-12-21T19:09:21Z",
         "platforms": {
           "ios": {
             "current_hash": "ddc7453c4a672c8bc347673dcdff451aed299809941a953470eaa354a91b9180",
             "previous_hash": null,
             "entries": 3,
             "size_bytes": 545226,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "macos": {
             "current_hash": "bf49610abbe9311f797beb61bdde7ef63bed9f22b0e35c3b17c059024fcc8ee5",
             "previous_hash": null,
             "entries": 6,
-            "size_bytes": 1135469,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "size_bytes": 1135473,
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "safari": {
             "current_hash": "bde26c1f461dfd4e840d29063f5e07fa0bf5ded6a65fe61b4657e1d3fd0def62",
             "previous_hash": null,
             "entries": 3,
             "size_bytes": 71586,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "tvos": {
             "current_hash": "345eca9ae4e83b545f3bb621fc9e7ee65a2bf708302d8d5d2993f78ec44b489c",
             "previous_hash": null,
             "entries": 2,
             "size_bytes": 166375,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "visionos": {
             "current_hash": "83907f49a9d97f6a5c95c8b1749f5eb661c72775e5585dbe8ebd316bda36fbee",
             "previous_hash": null,
             "entries": 3,
             "size_bytes": 267111,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           },
           "watchos": {
             "current_hash": "88ea33af15d6266441d835e41b0c4674df7a9d599c8c7b4628db07896f7ddc01",
             "previous_hash": null,
             "entries": 2,
             "size_bytes": 170629,
-            "last_updated": "2026-12-21T18:34:38Z"
+            "last_updated": "2026-12-21T19:09:21Z"
           }
         }
       }
     },
     "bulletin": {
-      "last_run": "2026-12-21T18:34:39Z",
+      "last_run": "2026-12-21T19:09:22Z",
       "bulletin_count": 1,
       "cve_count": 284,
       "status": "completed",
-      "current_hash": "a72ea4c67cbe67107ec4d498648524fbbafb0c024fec75a646827b9e9d545267",
-      "previous_hash": "166409b9e3c073bb8837ad0cba87f05b018877d1af3c249eafe5dfe0ea488c08",
+      "current_hash": "fe542ee487108c14f0d6da73f6c43b5d62c1145a8cb1c92b0f3e145e2e7dbad8",
+      "previous_hash": "b0a6ef92fd1fce1db5d637466d5b055938c5a3e8d249c7fa4d085937f3932766",
       "live_check_enabled": false
     },
     "enrich": null
