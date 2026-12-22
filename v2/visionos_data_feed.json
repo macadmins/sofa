@@ -3,7 +3,7 @@
   "OSName": "visionOS",
   "Version": "2.0",
   "UpdateHash": "e205af36d5917dff8e223131167dea50859ccbbccc4ef7f90edc293c1f413838",
-  "LastCheck": "2026-12-22T06:42:14.508224813+00:00",
+  "LastCheck": "2026-12-22T11:25:49.764033575+00:00",
   "OSVersions": [
     {
       "OSVersion": "visionOS 27",
@@ -20,6 +20,17 @@
         "ExpirationDate": "2027-03-22",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/150292",
+        "Advisory": {
+          "ID": "APPLE-SA-150292",
+          "Number": "150292",
+          "URL": "https://support.apple.com/en-us/150292",
+          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150292.json",
+          "Severity": "Medium",
+          "Revision": "1",
+          "Updated": "2026-12-21T00:00:00Z",
+          "AvailableFor": "Apple Vision Pro (all models)",
+          "Source": "Apple"
+        },
         "SecurityInfoContext": "visionOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses 2 security issues and is the most recent approved version.",
         "SupportedDevices": [
           "RealityDevice14,1",
@@ -61,6 +72,17 @@
           "ExpirationDate": "2027-03-22",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/150292",
+          "Advisory": {
+            "ID": "APPLE-SA-150292",
+            "Number": "150292",
+            "URL": "https://support.apple.com/en-us/150292",
+            "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150292.json",
+            "Severity": "Medium",
+            "Revision": "1",
+            "Updated": "2026-12-21T00:00:00Z",
+            "AvailableFor": "Apple Vision Pro (all models)",
+            "Source": "Apple"
+          },
           "SecurityInfoContext": "visionOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses 2 security issues and is the most recent approved version.",
           "SupportedDevices": [
             "RealityDevice14,1",
@@ -4085,11 +4107,11 @@
     "CVE-2026-114015": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150145",
-        "Component": "ImageIO",
-        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
-        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "macOS Sequoia"
+        "Advisory": "APPLE-SA-150292",
+        "Component": "boringssl",
+        "Impact": "An attacker in a privileged network position may be able to intercept network traffic",
+        "Description": "A certificate validation issue was addressed with improved certificate validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
     "CVE-2026-114024": {
@@ -5165,11 +5187,11 @@
     "CVE-2026-145443": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150281",
+        "Advisory": "APPLE-SA-150292",
         "Component": "WebKit",
         "Impact": "A website may be able to determine a user's IP address with Private Relay turned on",
         "Description": "An information disclosure issue was addressed with improved state management.",
-        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later"
+        "AvailableFor": "Apple Vision Pro (all models)"
       }
     },
     "CVE-2026-20683": {

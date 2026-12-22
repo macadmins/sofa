@@ -3,7 +3,7 @@
   "OSName": "tvOS",
   "Version": "2.0",
   "UpdateHash": "0242020ebcdd5da5ae0b75a2d927f413b4e29cde71c0af3d9894fcc58abb0b71",
-  "LastCheck": "2026-12-22T06:42:14.349715458+00:00",
+  "LastCheck": "2026-12-22T11:25:49.661539369+00:00",
   "OSVersions": [
     {
       "OSVersion": "tvOS 27",
@@ -20,6 +20,17 @@
         "ExpirationDate": "2027-03-22",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/150289",
+        "Advisory": {
+          "ID": "APPLE-SA-150289",
+          "Number": "150289",
+          "URL": "https://support.apple.com/en-us/150289",
+          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150289.json",
+          "Severity": "Medium",
+          "Revision": "1",
+          "Updated": "2026-12-21T00:00:00Z",
+          "AvailableFor": "Apple TV 4K 2nd generation and later",
+          "Source": "Apple"
+        },
         "SecurityInfoContext": "tvOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
         "SupportedDevices": [
           "AppleTV11,1",
@@ -61,6 +72,17 @@
           "ExpirationDate": "2027-03-22",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/150289",
+          "Advisory": {
+            "ID": "APPLE-SA-150289",
+            "Number": "150289",
+            "URL": "https://support.apple.com/en-us/150289",
+            "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150289.json",
+            "Severity": "Medium",
+            "Revision": "1",
+            "Updated": "2026-12-21T00:00:00Z",
+            "AvailableFor": "Apple TV 4K 2nd generation and later",
+            "Source": "Apple"
+          },
           "SecurityInfoContext": "tvOS has been updated to version 27.3.1, released on December 21, 2026. This update addresses one security issue and is the most recent approved version.",
           "SupportedDevices": [
             "AppleTV11,1",
@@ -2338,11 +2360,11 @@
     "CVE-2026-114015": {
       "Exploited": false,
       "Apple": {
-        "Advisory": "APPLE-SA-150145",
-        "Component": "ImageIO",
-        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
-        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
-        "AvailableFor": "macOS Sequoia"
+        "Advisory": "APPLE-SA-150289",
+        "Component": "boringssl",
+        "Impact": "An attacker in a privileged network position may be able to intercept network traffic",
+        "Description": "A certificate validation issue was addressed with improved certificate validation.",
+        "AvailableFor": "Apple TV 4K 2nd generation and later"
       }
     },
     "CVE-2026-114025": {
