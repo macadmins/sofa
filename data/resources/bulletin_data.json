@@ -1,7 +1,7 @@
 {
-  "content_hash": "710587ed4fad1b4c7ebf8f78b82db638658c908bd5ec8aeea4283a1b755afed0",
+  "content_hash": "89bddf8519b565834e19ba0eefb53b9868fad30c9194d2939d5ba042a4ec0f63",
   "content_changed": true,
-  "generated_at": "2026-12-21T20:10:48.496108999Z",
+  "generated_at": "2026-12-22T00:44:31.795568445Z",
   "latest_releases": {
     "macos": {
       "version": "27.3.1",
@@ -94,61 +94,25 @@
       "updates_link": null
     },
     "safari": {
-      "version": "27.3",
-      "build": "27.3",
-      "release_date": "2026-12-14T00:00:00Z",
-      "url": "https://support.apple.com/en-us/150149",
+      "version": "27.3.1",
+      "build": "27.3.1",
+      "release_date": "2026-12-21T00:00:00Z",
+      "url": "https://support.apple.com/en-us/150293",
       "cves_fixed": [
-        "CVE-2026-125350",
-        "CVE-2026-132361",
-        "CVE-2026-132374",
-        "CVE-2026-132406",
-        "CVE-2026-132408",
-        "CVE-2026-132411",
-        "CVE-2026-132415",
-        "CVE-2026-132452",
-        "CVE-2026-132509",
-        "CVE-2026-132512",
-        "CVE-2026-132513",
-        "CVE-2026-132514",
-        "CVE-2026-132515",
-        "CVE-2026-132517",
-        "CVE-2026-132518",
-        "CVE-2026-132519",
-        "CVE-2026-132520",
-        "CVE-2026-132521",
-        "CVE-2026-132522",
-        "CVE-2026-132525",
-        "CVE-2026-132528",
-        "CVE-2026-145377",
-        "CVE-2026-145397",
-        "CVE-2026-145404",
-        "CVE-2026-145405",
-        "CVE-2026-145406",
-        "CVE-2026-145407",
-        "CVE-2026-145409",
-        "CVE-2026-145410",
-        "CVE-2026-145416",
-        "CVE-2026-145424"
+        "CVE-2026-114015",
+        "CVE-2026-145443"
       ],
-      "actively_exploited_count": 1,
-      "total_cve_count": 31,
+      "actively_exploited_count": 0,
+      "total_cve_count": 2,
       "enterprise_link": null,
-      "updates_link": null,
-      "actively_exploited_cves": [
-        "CVE-2026-125350"
-      ],
-      "advisory_id": "APPLE-SA-150149",
-      "apple_severity": "Medium"
+      "updates_link": null
     }
   },
   "security_summary": {
-    "unique_cves_fixed": 34,
-    "kev_matches": 1,
+    "unique_cves_fixed": 3,
+    "kev_matches": 0,
     "latest_wave_date": "2026-12-21T00:00:00Z",
-    "kev_cve_list": [
-      "CVE-2026-125350"
-    ]
+    "kev_cve_list": []
   },
   "beta_releases": {
     "latest_wave": "2026-12-15",
@@ -200,6 +164,13 @@
     },
     {
       "release_date": "2026-12-21",
+      "name": "Safari 27.3.1",
+      "platform": "safari",
+      "version": "27.3.1",
+      "url": "https://support.apple.com/en-us/150293"
+    },
+    {
+      "release_date": "2026-12-21",
       "name": "iOS 18.7.13 and iPadOS 18.7.13",
       "platform": "ios",
       "version": "18.7.13",
@@ -246,13 +217,6 @@
       "platform": "macos",
       "version": "14.8.10",
       "url": "https://support.apple.com/en-us/150288"
-    },
-    {
-      "release_date": "2026-12-21",
-      "name": "macOS Tahoe 26.7.5",
-      "platform": "macos",
-      "version": "26.7.5",
-      "url": "https://support.apple.com/en-us/150286"
     }
   ]
 }

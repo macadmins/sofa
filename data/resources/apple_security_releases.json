@@ -85,7 +85,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "285131aa768e",
@@ -588,6 +588,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150298.json",
+      "page_sig": "27323d22489b70b7",
       "parser_version": 2
     },
     {
@@ -1110,6 +1112,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150294.json",
+      "page_sig": "686b4919ac02425e",
       "parser_version": 2
     },
     {
@@ -4290,7 +4294,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "76d17d671b60",
@@ -7125,6 +7129,33 @@
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150149.json",
       "page_sig": "2c57df7fa49eb6c1",
+      "parser_version": 2
+    },
+    {
+      "id": "94d6fe0386c1",
+      "name": "Safari 27.3.1",
+      "url": "https://support.apple.com/en-us/150293",
+      "os_type": "safari",
+      "version": "27.3.1",
+      "release_date": "2026-12-21",
+      "has_cves": true,
+      "cves": [
+        "CVE-2026-145443",
+        "CVE-2026-114015"
+      ],
+      "cve_context": {
+        "CVE-2026-145443": {
+          "severity": "medium",
+          "matched_pattern": "severity: information disclosure",
+          "tags": [
+            "info-disclosure",
+            "webkit"
+          ]
+        }
+      },
+      "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150293.json",
+      "page_sig": "3e131b771660c2c4",
       "parser_version": 2
     },
     {
@@ -30626,6 +30657,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150283.json",
+      "page_sig": "c50a3ef806c9401a",
       "parser_version": 2
     },
     {
@@ -39182,6 +39215,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150281.json",
+      "page_sig": "d4b8e0f1c0452c48",
       "parser_version": 2
     },
     {
@@ -39514,6 +39549,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150284.json",
+      "page_sig": "178e1380446f63f9",
       "parser_version": 2
     },
     {
@@ -40825,6 +40862,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150282.json",
+      "page_sig": "bd9476f0c3acc8eb",
       "parser_version": 2
     },
     {
@@ -55307,6 +55346,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150285.json",
+      "page_sig": "8a3a6061dbd5bf77",
       "parser_version": 2
     },
     {
@@ -66968,6 +67009,7 @@
       "release_date": "2026-12-14",
       "has_cves": true,
       "cves": [
+        "CVE-2026-145449",
         "CVE-2026-145426",
         "CVE-2026-145421",
         "CVE-2026-145419",
@@ -67484,13 +67526,6 @@
             "out-of-bounds"
           ]
         },
-        "CVE-2026-114015": {
-          "remote": true,
-          "matched_pattern": "remote: maliciously crafted",
-          "tags": [
-            "out-of-bounds"
-          ]
-        },
         "CVE-2026-114017": {
           "severity": "critical",
           "matched_pattern": "severity: gain root privileges"
@@ -67880,6 +67915,13 @@
             "out-of-bounds"
           ]
         },
+        "CVE-2026-145449": {
+          "remote": true,
+          "matched_pattern": "remote: maliciously crafted",
+          "tags": [
+            "out-of-bounds"
+          ]
+        },
         "CVE-2026-84557": {
           "severity": "high",
           "remote": true,
@@ -67905,7 +67947,7 @@
       },
       "source_url": "https://support.apple.com/en-us/100100",
       "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150145.json",
-      "page_sig": "407e4f3a48e7ce96",
+      "page_sig": "52ef1131f88c73d8",
       "parser_version": 2
     },
     {
@@ -67928,6 +67970,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150287.json",
+      "page_sig": "7624539219599f0a",
       "parser_version": 2
     },
     {
@@ -72092,6 +72136,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150288.json",
+      "page_sig": "964a5ec2b20972ab",
       "parser_version": 2
     },
     {
@@ -80310,6 +80356,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150286.json",
+      "page_sig": "5fa9c0bcaceb50f5",
       "parser_version": 2
     },
     {
@@ -97531,6 +97579,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150289.json",
+      "page_sig": "769eb1a2ad570459",
       "parser_version": 2
     },
     {
@@ -104227,6 +104277,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150292.json",
+      "page_sig": "fa4c8bc4a48f4a81",
       "parser_version": 2
     },
     {
@@ -108520,6 +108572,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150291.json",
+      "page_sig": "2abb0017a7b55c9f",
       "parser_version": 2
     },
     {
@@ -109988,6 +110042,8 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
+      "csaf_url": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/150290.json",
+      "page_sig": "675108fdfd7ade31",
       "parser_version": 2
     },
     {
@@ -116857,13 +116913,12 @@
     }
   ],
   "metadata": {
-    "fetch_timestamp": "2026-12-21T20:10:46.874533148Z",
-    "total_releases": 781,
+    "fetch_timestamp": "2026-12-22T00:44:30.409769354Z",
+    "total_releases": 782,
     "cached": 129,
-    "fetched": 652,
+    "fetched": 653,
     "errors": [
-      "App Store Connect 3.0: detail fetch failed, carried forward 1 CVEs",
-      "Safari 18: detail fetch failed, carried forward 7 CVEs"
+      "macOS Sequoia 15.8.4: CVE lists differ (only in CSAF: [CVE-2026-114015], only in HTML: [CVE-2026-145449]); kept both"
     ],
     "archive_fetched_at": "2026-12-20T18:36:00.938268190Z"
   }

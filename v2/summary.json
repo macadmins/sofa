@@ -1,23 +1,25 @@
 {
   "SchemaVersion": "2026.11.15.1",
-  "ContentHash": "83f3d1cdc1a0481039e7e742a74db668072a4ca8eda2dc76d49a58085ed46c2f",
-  "GeneratedAt": "2026-12-21T20:10:48.102197938+00:00",
+  "ContentHash": "3e067da9d7597ec4c47d16c2b1b25acd9c2165c855ac682acf00f1d35bb56363",
+  "GeneratedAt": "2026-12-22T00:44:31.332586506+00:00",
   "Platforms": {
     "Safari": {
       "Majors": [
         {
           "Major": 27,
           "Latest": {
-            "Version": "27.3",
-            "ReleaseDate": "2026-12-14",
-            "CVEs": 31,
-            "ExploitedCVEs": [
-              "CVE-2026-125350"
-            ],
-            "Priority": "critical",
-            "SecurityInfoURL": "https://support.apple.com/en-us/150149"
+            "Version": "27.3.1",
+            "ReleaseDate": "2026-12-21",
+            "CVEs": 2,
+            "ExploitedCVEs": [],
+            "Priority": "security",
+            "SecurityInfoURL": "https://support.apple.com/en-us/150293"
           },
           "Releases": [
+            {
+              "Version": "27.3.1",
+              "ReleaseDate": "2026-12-21"
+            },
             {
               "Version": "27.3",
               "ReleaseDate": "2026-12-14"
@@ -641,31 +643,6 @@
       ]
     },
     {
-      "CVE": "CVE-2026-125350",
-      "InKEV": true,
-      "Sources": [
-        "KEV"
-      ],
-      "FixedIn": [
-        {
-          "Platform": "macOS",
-          "Version": "27.3"
-        },
-        {
-          "Platform": "iOS",
-          "Version": "27.3"
-        },
-        {
-          "Platform": "visionOS",
-          "Version": "27.3"
-        },
-        {
-          "Platform": "Safari",
-          "Version": "27.3"
-        }
-      ]
-    },
-    {
       "CVE": "CVE-2026-145459",
       "InKEV": false,
       "Sources": [
@@ -723,6 +700,13 @@
     },
     {
       "Date": "2026-12-21",
+      "Platform": "safari",
+      "Name": "Safari 27.3.1",
+      "Version": "27.3.1",
+      "URL": "https://support.apple.com/en-us/150293"
+    },
+    {
+      "Date": "2026-12-21",
       "Platform": "ios",
       "Name": "iOS 18.7.13 and iPadOS 18.7.13",
       "Version": "18.7.13",
@@ -769,13 +753,6 @@
       "Name": "macOS Sonoma 14.8.10",
       "Version": "14.8.10",
       "URL": "https://support.apple.com/en-us/150288"
-    },
-    {
-      "Date": "2026-12-21",
-      "Platform": "macos",
-      "Name": "macOS Tahoe 26.7.5",
-      "Version": "26.7.5",
-      "URL": "https://support.apple.com/en-us/150286"
     }
   ]
 }
