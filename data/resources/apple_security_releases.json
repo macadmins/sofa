@@ -39205,9 +39205,11 @@
         "CVE-2026-145459": {
           "apple_statement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
           "exploited": true,
+          "kev": true,
           "severity": "high",
           "remote": true,
-          "matched_pattern": "exploit: apple is aware of a report that this issue may have been exploited; severity: arbitrary code execution; remote: maliciously crafted",
+          "matched_pattern": "CISA KEV catalog; exploit: apple is aware of a report that this issue may have been exploited; severity: arbitrary code execution; remote: maliciously crafted",
+          "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
           "tags": [
             "actively-exploited",
             "arbitrary-code"
@@ -83588,7 +83590,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "ab19f33c8bed",
@@ -83886,7 +83888,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "bc894e025b2c",
@@ -93761,7 +93763,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "a3e230848976",
@@ -93988,7 +93990,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "1ca7f6978180",
@@ -105557,7 +105559,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "19821c2e86f4",
@@ -106056,7 +106058,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 0
+      "parser_version": 2
     },
     {
       "id": "4da042e25bd3",
@@ -116912,18 +116914,11 @@
     }
   ],
   "metadata": {
-    "fetch_timestamp": "2026-12-22T18:35:05.422720467Z",
+    "fetch_timestamp": "2026-12-22T19:09:00.311495221Z",
     "total_releases": 782,
     "cached": 129,
     "fetched": 653,
-    "errors": [
-      "tvOS 18.5: detail fetch failed, carried forward 27 CVEs",
-      "tvOS 18.4: detail fetch failed, carried forward 47 CVEs",
-      "watchOS 11.3.1: detail fetch failed, carried forward 1 CVEs",
-      "watchOS 11: detail fetch failed, carried forward 16 CVEs",
-      "macOS Ventura 13.6.7: detail fetch failed, carried forward 22 CVEs",
-      "macOS Ventura 13.6.4: detail fetch failed, carried forward 13 CVEs"
-    ],
+    "errors": [],
     "archive_fetched_at": "2026-12-20T18:36:00.938268190Z"
   }
 }

@@ -1,8 +1,8 @@
 {
   "SchemaVersion": "2026.11.15.1",
   "Version": "2.0",
-  "UpdateHash": "a8eec9a40c9bf3b3850728ad2e7b927e213bf14d7765bd4907178a013a96af5a",
-  "LastCheck": "2026-12-22T18:35:06.177004951+00:00",
+  "UpdateHash": "e6afd605dea2166702e6f3275bcad1df33b526861b2ec3bc3bf525ae6908e2c3",
+  "LastCheck": "2026-12-22T19:09:00.890199173+00:00",
   "OSVersions": [
     {
       "OSVersion": "27",
@@ -124,7 +124,9 @@
           "CVE-2026-114015": {},
           "CVE-2026-145443": {},
           "CVE-2026-145459": {
+            "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
             "ActivelyExploited": true,
+            "InKEV": true,
             "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
           }
         },
@@ -268,7 +270,9 @@
             "CVE-2026-114015": {},
             "CVE-2026-145443": {},
             "CVE-2026-145459": {
+              "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
               "ActivelyExploited": true,
+              "InKEV": true,
               "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
             }
           },
@@ -6437,7 +6441,7 @@
       "Name": "Apple Product Security",
       "URL": "https://support.apple.com/en-us/100100",
       "Format": "CSAF 2.1 + HTML",
-      "Retrieved": "2026-12-22T18:35:05.422720467Z"
+      "Retrieved": "2026-12-22T19:09:00.311495221Z"
     },
     "KEV": {
       "Layer": 2,
@@ -10049,7 +10053,8 @@
     "CVE-2026-145459": {
       "Exploited": true,
       "ExploitedSources": [
-        "Apple"
+        "Apple",
+        "KEV"
       ],
       "Apple": {
         "Advisory": "APPLE-SA-150281",
@@ -10058,6 +10063,13 @@
         "Description": "The issue was addressed by restricting folders where SQLite databases are processed during backup.",
         "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later",
         "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+      },
+      "KEV": {
+        "DateAdded": "2026-12-22",
+        "DueDate": "2026-12-25",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "iOS and iPadOS"
       }
     },
     "CVE-2026-20649": {
