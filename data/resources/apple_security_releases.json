@@ -6,7 +6,7 @@
       "url": "https://support.apple.com/en-us/122403",
       "os_type": "other",
       "version": "2.7.1",
-      "release_date": "2025-04-29",
+      "release_date": "2025-03-31",
       "has_cves": true,
       "cves": [
         "CVE-2025-30422",
@@ -22,7 +22,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "8a39823663e0",
@@ -379,7 +379,7 @@
       "url": "https://support.apple.com/en-us/122403",
       "os_type": "other",
       "version": "18.1",
-      "release_date": "2025-04-29",
+      "release_date": "2025-04-04",
       "has_cves": true,
       "cves": [
         "CVE-2025-30422",
@@ -395,7 +395,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "30e926d73365",
@@ -4105,7 +4105,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "bd75aab7f8ec",
@@ -60378,7 +60378,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "9ef06599754c",
@@ -62598,7 +62598,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "d03f1995ee24",
@@ -84635,7 +84635,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "6702dd1dc7ee",
@@ -99543,7 +99543,7 @@
         }
       },
       "source_url": "https://support.apple.com/en-us/100100",
-      "parser_version": 2
+      "parser_version": 0
     },
     {
       "id": "2e3eac8fb5e9",
@@ -116914,11 +116914,19 @@
     }
   ],
   "metadata": {
-    "fetch_timestamp": "2026-12-23T00:45:42.739235625Z",
+    "fetch_timestamp": "2026-12-23T06:41:35.172364881Z",
     "total_releases": 782,
     "cached": 129,
     "fetched": 653,
-    "errors": [],
+    "errors": [
+      "visionOS 2.6: detail fetch failed, carried forward 26 CVEs",
+      "macOS Sequoia 15.4.1: detail fetch failed, carried forward 2 CVEs",
+      "CarPlay Communication Plug-in R18.1 Updates: detail fetch failed, carried forward 2 CVEs",
+      "AirPlay audio SDK 2.7.1 and AirPlay video SDK 3.6.0.126: detail fetch failed, carried forward 2 CVEs",
+      "macOS Ventura 13.7.4: detail fetch failed, carried forward 1 CVEs",
+      "Safari 17.5: detail fetch failed, carried forward 10 CVEs",
+      "macOS Monterey 12.7.5: detail fetch failed, carried forward 19 CVEs"
+    ],
     "archive_fetched_at": "2026-12-20T18:36:00.938268190Z"
   }
 }
