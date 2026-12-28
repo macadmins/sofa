@@ -25,7 +25,7 @@ Three data sources combine to resolve and validate devices:
 
 ## When Apple ships new Mac hardware
 
-### 1. Pull latest AppleDB fro validation and chcek board ID mapping
+### 1. Pull latest AppleDB for validation and check board ID mapping
 
 ```bash
 cd /path/to/appledb
