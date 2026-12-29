@@ -1,9 +1,71 @@
 {
   "title": "CISA Catalog of Known Exploited Vulnerabilities",
-  "catalogVersion": "2026.12.28",
-  "dateReleased": "2026-12-28T18:50:03.3861Z",
-  "count": 1870,
+  "catalogVersion": "2026.12.29",
+  "dateReleased": "2026-12-29T17:48:43.0698Z",
+  "count": 1874,
   "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-161211",
+      "vendorProject": "Validator",
+      "product": "Nu.Validator",
+      "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2027-01-01",
+      "knownRansomwareCampaignUse": "Unknown",
+      "notes": "https://github.com/validator/validator/releases/tag/26.12.22 ; https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "cwes": [
+        "CWE-73",
+        "CWE-94"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-52728",
+      "vendorProject": "pluginsGLPI",
+      "product": "GenericObject",
+      "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2027-01-01",
+      "knownRansomwareCampaignUse": "Unknown",
+      "notes": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "cwes": [
+        "CWE-78",
+        "CWE-94"
+      ]
+    },
+    {
+      "cveID": "CVE-2020-15175",
+      "vendorProject": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2027-01-01",
+      "knownRansomwareCampaignUse": "Unknown",
+      "notes": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "cwes": [
+        "CWE-552"
+      ]
+    },
+    {
+      "cveID": "CVE-2026-149358",
+      "vendorProject": "CAREL",
+      "product": "boss Supervisors",
+      "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "dateAdded": "2026-12-29",
+      "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2027-01-01",
+      "knownRansomwareCampaignUse": "Unknown",
+      "notes": "https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "cwes": [
+        "CWE-1391"
+      ]
+    },
     {
       "cveID": "CVE-2026-152654",
       "vendorProject": "SonicWall",
@@ -27847,5 +27909,5 @@
       ]
     }
   ],
-  "fetchTimestamp": "2026-12-29T18:13:08.377888138Z"
+  "fetchTimestamp": "2026-12-29T18:36:10.593808026Z"
 }
